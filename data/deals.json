@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T16:41:27.425808+00:00",
+  "last_updated": "2026-11-29T01:05:13.935468+00:00",
   "total_deals": 300,
   "sources": {
     "v2ex": 285,
@@ -959,7 +959,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-11-28T16:39:17.138774+00:00",
+      "fetched_at": "2026-11-29T01:02:47.344941+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -976,16 +976,16 @@
         "API Deal"
       ],
       "products": [
-        "Cursor",
-        "Copilot"
+        "Copilot",
+        "Cursor"
       ],
       "companies": [
-        "Cursor",
-        "Microsoft"
+        "Microsoft",
+        "Cursor"
       ],
       "tags": [
-        "Cursor",
         "Copilot",
+        "Cursor",
         "拼车/合租",
         "学生/教育",
         "免费/试用",
@@ -1318,49 +1318,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1260484",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "Claude / ChatGPT Plus 批量货源：可过 Persona，带 API 自动化",
-      "body": "各位 V 友，晚上好。\r\n\r\n最近社区里不少兄弟在愁 AI 账号的事：买来的号用不了几天就挂了，或者卡在 Persona 验证那一步，怎么都过不去，折腾得挺心累。\r\n\r\n我这边有一批稳定的渠道，主要做 Claude 和 ChatGPT Plus 的批量供应。不是零售拼车那种，主要找有持续大量需求的买家。\r\n\r\n说点硬核的，我们这批货有两个核心优势：\r\n\r\n身份验证：很多权重不错的号，最后都卡在 Persona 这一步。你只需要把验证入口的链接发过来，验证由我们来完成，不需要你提供账号密码。\r\n\r\nAPI 自动化：不用一个个手动登网页。我们自带 API，你可以直接拿去做自动分发、批量开通，或者接自己的业务后台。\r\n\r\n发在这里就是想精准找有量的老板。如果你自己在跑项目、做自动化，或者工作室在批量出货，成本肯定比到处收散号划算得多，稳定性也不是一个级别。\r\n\r\n详细的价格阶梯和接入方式，可以自己去看：subai.zip/wholesale\r\n\r\nPS：小批量的 V 友也可以在评论区留言或者私信，我先免费发几个测试额度，跑一跑看稳定性再决定。大家交个朋友，顺便交流下现在 API 自动化的玩法",
-      "url": "https://www.v2ex.com/t/1260484",
-      "author": "jinglaef",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-11-27T21:20:57",
-      "fetched_at": "2026-11-28T16:38:46.391242+00:00",
-      "relevance_score": 50,
-      "deal_types": [
-        "拼车/合租",
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Group Buy",
-        "Free/Trial",
-        "Price Drop",
-        "API Deal"
-      ],
-      "products": [
-        "ChatGPT",
-        "Claude"
-      ],
-      "companies": [
-        "Anthropic",
-        "OpenAI"
-      ],
-      "tags": [
-        "ChatGPT",
-        "Claude",
-        "拼车/合租",
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1256629",
       "source": "v2ex",
       "subreddit": 864,
@@ -1517,6 +1474,49 @@
         "Claude",
         "Cursor",
         "ChatGPT",
+        "免费/试用",
+        "降价/折扣",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1260484",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "Claude / ChatGPT Plus 批量货源：可过 Persona，带 API 自动化",
+      "body": "各位 V 友，晚上好。\r\n\r\n最近社区里不少兄弟在愁 AI 账号的事：买来的号用不了几天就挂了，或者卡在 Persona 验证那一步，怎么都过不去，折腾得挺心累。\r\n\r\n我这边有一批稳定的渠道，主要做 Claude 和 ChatGPT Plus 的批量供应。不是零售拼车那种，主要找有持续大量需求的买家。\r\n\r\n说点硬核的，我们这批货有两个核心优势：\r\n\r\n身份验证：很多权重不错的号，最后都卡在 Persona 这一步。你只需要把验证入口的链接发过来，验证由我们来完成，不需要你提供账号密码。\r\n\r\nAPI 自动化：不用一个个手动登网页。我们自带 API，你可以直接拿去做自动分发、批量开通，或者接自己的业务后台。\r\n\r\n发在这里就是想精准找有量的老板。如果你自己在跑项目、做自动化，或者工作室在批量出货，成本肯定比到处收散号划算得多，稳定性也不是一个级别。\r\n\r\n详细的价格阶梯和接入方式，可以自己去看：subai.zip/wholesale\r\n\r\nPS：小批量的 V 友也可以在评论区留言或者私信，我先免费发几个测试额度，跑一跑看稳定性再决定。大家交个朋友，顺便交流下现在 API 自动化的玩法",
+      "url": "https://www.v2ex.com/t/1260484",
+      "author": "jinglaef",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-11-27T21:20:57",
+      "fetched_at": "2026-11-29T01:02:18.585805+00:00",
+      "relevance_score": 48,
+      "deal_types": [
+        "拼车/合租",
+        "免费/试用",
+        "降价/折扣",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Group Buy",
+        "Free/Trial",
+        "Price Drop",
+        "API Deal"
+      ],
+      "products": [
+        "Claude",
+        "ChatGPT"
+      ],
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "tags": [
+        "Claude",
+        "ChatGPT",
+        "拼车/合租",
         "免费/试用",
         "降价/折扣",
         "API优惠"
@@ -1805,7 +1805,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-10-24T03:46:16",
-      "fetched_at": "2026-11-28T16:39:17.138797+00:00",
+      "fetched_at": "2026-11-29T01:02:47.344959+00:00",
       "relevance_score": 47,
       "deal_types": [
         "拼车/合租",
@@ -5435,7 +5435,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-27T16:11:46",
-      "fetched_at": "2026-11-28T16:38:46.391248+00:00",
+      "fetched_at": "2026-11-29T01:02:18.585810+00:00",
       "relevance_score": 38,
       "deal_types": [
         "免费/试用",
@@ -5448,19 +5448,19 @@
         "API Deal"
       ],
       "products": [
-        "ChatGPT",
+        "Claude",
         "Gemini",
-        "Claude"
+        "ChatGPT"
       ],
       "companies": [
+        "Google",
         "Anthropic",
-        "OpenAI",
-        "Google"
+        "OpenAI"
       ],
       "tags": [
-        "ChatGPT",
-        "Gemini",
         "Claude",
+        "Gemini",
+        "ChatGPT",
         "免费/试用",
         "降价/折扣",
         "API优惠"
@@ -7370,7 +7370,7 @@
       "score": 0,
       "num_comments": 2,
       "created_at": "2026-11-28T01:31:17",
-      "fetched_at": "2026-11-28T16:38:48.877788+00:00",
+      "fetched_at": "2026-11-29T01:02:20.905833+00:00",
       "relevance_score": 36,
       "deal_types": [
         "区域套利"
@@ -7379,16 +7379,16 @@
         "Regional Pricing"
       ],
       "products": [
-        "Gemini",
-        "Claude"
+        "Claude",
+        "Gemini"
       ],
       "companies": [
         "Google",
         "Anthropic"
       ],
       "tags": [
-        "Gemini",
         "Claude",
+        "Gemini",
         "区域套利"
       ],
       "is_deal": true
@@ -7404,7 +7404,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-26T02:26:42",
-      "fetched_at": "2026-11-28T16:38:46.391269+00:00",
+      "fetched_at": "2026-11-29T01:02:18.585826+00:00",
       "relevance_score": 36,
       "deal_types": [
         "拼车/合租",
@@ -7417,19 +7417,19 @@
         "Free/Trial"
       ],
       "products": [
-        "ChatGPT",
+        "Claude",
         "Gemini",
-        "Claude"
+        "ChatGPT"
       ],
       "companies": [
+        "Google",
         "Anthropic",
-        "OpenAI",
-        "Google"
+        "OpenAI"
       ],
       "tags": [
-        "ChatGPT",
-        "Gemini",
         "Claude",
+        "Gemini",
+        "ChatGPT",
         "拼车/合租",
         "礼品卡",
         "免费/试用"
@@ -7530,7 +7530,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-22T03:10:22",
-      "fetched_at": "2026-11-28T16:38:56.636215+00:00",
+      "fetched_at": "2026-11-29T01:02:28.444095+00:00",
       "relevance_score": 36,
       "deal_types": [
         "区域套利",
@@ -7567,7 +7567,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-11-28T16:39:09.703445+00:00",
+      "fetched_at": "2026-11-29T01:02:40.528213+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -10090,7 +10090,7 @@
       "score": 0,
       "num_comments": 18,
       "created_at": "2026-11-27T03:59:58+00:00",
-      "fetched_at": "2026-11-28T16:38:39.361079+00:00",
+      "fetched_at": "2026-11-29T01:02:12.102432+00:00",
       "relevance_score": 34,
       "deal_types": [
         "免费/试用",
@@ -10101,19 +10101,19 @@
         "API Deal"
       ],
       "products": [
-        "ChatGPT",
+        "Claude",
         "Gemini",
-        "Claude"
+        "ChatGPT"
       ],
       "companies": [
+        "Google",
         "Anthropic",
-        "OpenAI",
-        "Google"
+        "OpenAI"
       ],
       "tags": [
-        "ChatGPT",
-        "Gemini",
         "Claude",
+        "Gemini",
+        "ChatGPT",
         "免费/试用",
         "API优惠"
       ],
@@ -11208,7 +11208,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-27T07:50:38",
-      "fetched_at": "2026-11-28T16:38:51.366482+00:00",
+      "fetched_at": "2026-11-29T01:02:23.229232+00:00",
       "relevance_score": 33,
       "deal_types": [
         "拼车/合租",
@@ -11301,49 +11301,6 @@
         "Claude",
         "Gemini",
         "免费/试用",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1258834",
-      "source": "v2ex",
-      "subreddit": 300,
-      "title": "Gemini 从美区学生 Pro 入正黑五半价了，顺道聊聊当前 Gemini 优惠情况和我个人 AI 使用心得分享",
-      "body": "白嫖谷歌学生 Pro 挺久，说人话是最大的特色，前两个月因为 ChatGPT 狂砍 plus 额度那时就停掉了，现在这时间点再看，停掉 ChatGPT 是对的，新模型拉了额度也烧得非常快。\r\n\r\n以前的流程是：ChatGPT 做开发写脚本写逻辑，Antigravity 挂自动化用 3.8 Flash 定时跑流程执行。\r\n\r\n停掉 ChatGPT 后：DeepSeek Flash 在 ChatGPT 的开发上迭代，Antigravity 保持不变。\r\n\r\n说来也赶巧，恰逢：\r\n\r\n1. Google One 要再次核验学生身份了，又恰逢社区里很多人都倒在了这次核验上。\r\n2. 又恰逢谷歌开启了黑五的半价 Pro 年付活动。\r\n3. 更恰逢 Gemini 4 Neon 在我试过写作后，比之前 3.8Flash 还要符合我的验收要求。\r\n\r\n索性就从学生 Pro 转正到美区黑五优惠了。我写了篇博文配了点图，想转的各位可以参考看看：https://imsxx.com/posts/google-one-black-friday-pro/\r\n\r\n另外，当前这个时间节点订阅 Gemini 的方案有两",
-      "url": "https://www.v2ex.com/t/1258834",
-      "author": "Msxx",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-11-21T19:31:42",
-      "fetched_at": "2026-11-28T16:39:17.138768+00:00",
-      "relevance_score": 33,
-      "deal_types": [
-        "学生/教育",
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Student/Edu",
-        "Free/Trial",
-        "Price Drop",
-        "API Deal"
-      ],
-      "products": [
-        "ChatGPT",
-        "Gemini"
-      ],
-      "companies": [
-        "Google",
-        "OpenAI"
-      ],
-      "tags": [
-        "ChatGPT",
-        "Gemini",
-        "学生/教育",
-        "免费/试用",
-        "降价/折扣",
         "API优惠"
       ],
       "is_deal": true
@@ -11498,7 +11455,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-04T06:05:28",
-      "fetched_at": "2026-11-28T16:39:14.388515+00:00",
+      "fetched_at": "2026-11-29T01:02:44.736805+00:00",
       "relevance_score": 33,
       "deal_types": [
         "拼车/合租",
@@ -11598,6 +11555,43 @@
         "Claude",
         "免费/试用",
         "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1243743",
+      "source": "v2ex",
+      "subreddit": 285,
+      "title": "[换] 三个月 GPT team 会员 换一个教育优惠资格（mac mini m6）",
+      "body": "这板块真冷清，我来搞个活动吧。\r\n\r\n这个活动只有学生仔才能参与哦。\r\n我需要在京东购买一个 mac mini m6 ，需要国补叠加教育优惠。\r\n\r\ngpt team 会员其实就是 gpt plus ，一个月价值官网是 140 ，\r\n有优惠码拼车的话，价值大概也是 90 元一个月。\r\n\r\n三个月 GPT 会员换一个代购资格买 mac mini m6  [ 16g 512G/24g 512G ] 这两个规格都可以。\r\n\r\n截止日期到国庆节结束我就不要了哈。",
+      "url": "https://www.v2ex.com/t/1243743",
+      "author": "yinjun622",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-09-21T12:30:28",
+      "fetched_at": "2026-11-29T01:02:47.344963+00:00",
+      "relevance_score": 33,
+      "deal_types": [
+        "拼车/合租",
+        "优惠码",
+        "学生/教育"
+      ],
+      "deal_types_en": [
+        "Group Buy",
+        "Promo Code",
+        "Student/Edu"
+      ],
+      "products": [
+        "ChatGPT"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ChatGPT",
+        "拼车/合租",
+        "优惠码",
+        "学生/教育"
       ],
       "is_deal": true
     }

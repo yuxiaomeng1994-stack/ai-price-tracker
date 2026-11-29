@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-11-29T13:00:11.976869+00:00",
+  "last_updated": "2026-11-29T22:31:28.261967+00:00",
   "total_deals": 300,
   "sources": {
-    "v2ex": 285,
+    "v2ex": 284,
     "reddit": 5,
     "smzdm": 2,
-    "hackernews": 8
+    "hackernews": 9
   },
   "llm_filtered": false,
   "deals": [
@@ -959,7 +959,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-11-29T12:58:07.974494+00:00",
+      "fetched_at": "2026-11-29T22:29:30.256528+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -976,16 +976,16 @@
         "API Deal"
       ],
       "products": [
-        "Cursor",
-        "Copilot"
+        "Copilot",
+        "Cursor"
       ],
       "companies": [
-        "Cursor",
-        "Microsoft"
+        "Microsoft",
+        "Cursor"
       ],
       "tags": [
-        "Cursor",
         "Copilot",
+        "Cursor",
         "拼车/合租",
         "学生/教育",
         "免费/试用",
@@ -1328,7 +1328,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-29T02:04:41",
-      "fetched_at": "2026-11-29T12:57:42.277580+00:00",
+      "fetched_at": "2026-11-29T22:29:03.265348+00:00",
       "relevance_score": 50,
       "deal_types": [
         "拼车/合租",
@@ -1347,8 +1347,8 @@
         "ChatGPT"
       ],
       "companies": [
-        "OpenAI",
-        "Anthropic"
+        "Anthropic",
+        "OpenAI"
       ],
       "tags": [
         "Claude",
@@ -1534,7 +1534,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-27T21:20:57",
-      "fetched_at": "2026-11-29T12:57:42.277588+00:00",
+      "fetched_at": "2026-11-29T22:29:03.265359+00:00",
       "relevance_score": 48,
       "deal_types": [
         "拼车/合租",
@@ -1553,8 +1553,8 @@
         "ChatGPT"
       ],
       "companies": [
-        "OpenAI",
-        "Anthropic"
+        "Anthropic",
+        "OpenAI"
       ],
       "tags": [
         "Claude",
@@ -1848,7 +1848,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-10-24T03:46:16",
-      "fetched_at": "2026-11-29T12:58:07.974514+00:00",
+      "fetched_at": "2026-11-29T22:29:30.256550+00:00",
       "relevance_score": 47,
       "deal_types": [
         "拼车/合租",
@@ -5478,7 +5478,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-27T16:11:46",
-      "fetched_at": "2026-11-29T12:57:42.277597+00:00",
+      "fetched_at": "2026-11-29T22:29:03.265363+00:00",
       "relevance_score": 38,
       "deal_types": [
         "免费/试用",
@@ -5492,18 +5492,18 @@
       ],
       "products": [
         "Claude",
-        "ChatGPT",
-        "Gemini"
+        "Gemini",
+        "ChatGPT"
       ],
       "companies": [
-        "OpenAI",
         "Anthropic",
-        "Google"
+        "Google",
+        "OpenAI"
       ],
       "tags": [
         "Claude",
-        "ChatGPT",
         "Gemini",
+        "ChatGPT",
         "免费/试用",
         "降价/折扣",
         "API优惠"
@@ -7403,6 +7403,46 @@
       "is_deal": true
     },
     {
+      "id": "hn_50689366",
+      "source": "hackernews",
+      "subreddit": "",
+      "title": "Google account banned due to Gemini usage?",
+      "body": "This tracks with my ban - this ban reason seems to be correlated with promotional abuse detection. I signed up for the free Gemini for Students promotion in the US, while living in Canada. (Canada was not eligible for the offer at the time). I am a distance education student at a US college and qualified for the offer with my .edu email and proof of enrollment, but Google&#x27;s mechanisms must have assumed I had obtained the discount fraudulently because of the country-mismatch. I appealed on t",
+      "url": "https://news.ycombinator.com/item?id=50687973",
+      "author": "wmchen",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-11-29T16:22:44Z",
+      "fetched_at": "2026-11-29T22:29:55.478027+00:00",
+      "relevance_score": 36,
+      "deal_types": [
+        "优惠码",
+        "学生/教育",
+        "免费/试用",
+        "降价/折扣"
+      ],
+      "deal_types_en": [
+        "Promo Code",
+        "Student/Edu",
+        "Free/Trial",
+        "Price Drop"
+      ],
+      "products": [
+        "Gemini"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "tags": [
+        "Gemini",
+        "优惠码",
+        "学生/教育",
+        "免费/试用",
+        "降价/折扣"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1259544",
       "source": "v2ex",
       "subreddit": 864,
@@ -7496,7 +7536,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-11-29T12:58:01.658156+00:00",
+      "fetched_at": "2026-11-29T22:29:23.862859+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -8857,7 +8897,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-22T03:10:22",
-      "fetched_at": "2026-11-29T12:57:50.896734+00:00",
+      "fetched_at": "2026-11-29T22:29:12.758588+00:00",
       "relevance_score": 35,
       "deal_types": [
         "区域套利",
@@ -10046,6 +10086,43 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1260752",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "[福利] 送 10 张 5 刀兑换码",
+      "body": "注册即送 5 美刀，共 10 次兑换，先到先得\r\n\r\nhttps://api.niansi.com.cn/register?promo=5ADF482E982E5F34\r\n\r\n## 模型\r\n\r\n- GPT\r\n- Claude",
+      "url": "https://www.v2ex.com/t/1260752",
+      "author": "nianniansi",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-11-29T13:03:10",
+      "fetched_at": "2026-11-29T22:29:43.019653+00:00",
+      "relevance_score": 34,
+      "deal_types": [
+        "优惠码",
+        "礼品卡",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Promo Code",
+        "Gift Card",
+        "API Deal"
+      ],
+      "products": [
+        "Claude"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "tags": [
+        "Claude",
+        "优惠码",
+        "礼品卡",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1260498",
       "source": "v2ex",
       "subreddit": 300,
@@ -10056,7 +10133,7 @@
       "score": 0,
       "num_comments": 2,
       "created_at": "2026-11-28T01:31:17",
-      "fetched_at": "2026-11-29T12:57:44.363336+00:00",
+      "fetched_at": "2026-11-29T22:29:05.364568+00:00",
       "relevance_score": 34,
       "deal_types": [
         "区域套利"
@@ -10080,46 +10157,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1260276",
-      "source": "v2ex",
-      "subreddit": "google",
-      "title": "在订阅了 Claude Google AI Pro 之后决定还是保留一个 ChatGPT Plus",
-      "body": "最近刚刚订阅了 Google AI Pro, 再加上长期以来 Codex 写代码太折磨，我就把 ChatGPT Plus 给退订了昨天有一个比较简单的问题想问 Gemini，但它的回答很明显不如 ChatGPT 免费版本, 两个都没有开记忆功能\r\n\r\n我决定保留 ChatGPT 的订阅，作为询问日常问题的首选\r\n\r\n这个问题就是让他给我介绍一下 Strapi。我知道很多年以前的 Jamstack 概念，自己也会写前后端代码，但我需要一个更加能快速上手的介绍。\r\n\r\nChatGPT 在内容的结构组织以及概念介绍上（比如 Content Type Builder、Content Manager 这些东西），都比 Google 做得好, 上图\r\n\r\n\r\n| ChatGPT Web | Gemini Web Neon 4 Medium |\r\n| ------ | ------ |\r\n|![](https://i.v2ex.co/i9s62D23.png)        | ![](https://i.v2ex.co/yfNo9Ssu.png)       |\r\n\r\n\r\n\r\n\r\n本人成分: \r\n",
-      "url": "https://www.v2ex.com/t/1260276",
-      "author": "mauve",
-      "score": 0,
-      "num_comments": 18,
-      "created_at": "2026-11-27T03:59:58+00:00",
-      "fetched_at": "2026-11-29T12:57:36.470519+00:00",
-      "relevance_score": 34,
-      "deal_types": [
-        "免费/试用",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "API Deal"
-      ],
-      "products": [
-        "Claude",
-        "ChatGPT",
-        "Gemini"
-      ],
-      "companies": [
-        "OpenAI",
-        "Anthropic",
-        "Google"
-      ],
-      "tags": [
-        "Claude",
-        "ChatGPT",
-        "Gemini",
-        "免费/试用",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1259917",
       "source": "v2ex",
       "subreddit": 864,
@@ -10130,7 +10167,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-26T02:26:42",
-      "fetched_at": "2026-11-29T12:57:42.277614+00:00",
+      "fetched_at": "2026-11-29T22:29:03.265379+00:00",
       "relevance_score": 34,
       "deal_types": [
         "拼车/合租",
@@ -10144,18 +10181,18 @@
       ],
       "products": [
         "Claude",
-        "ChatGPT",
-        "Gemini"
+        "Gemini",
+        "ChatGPT"
       ],
       "companies": [
-        "OpenAI",
         "Anthropic",
-        "Google"
+        "Google",
+        "OpenAI"
       ],
       "tags": [
         "Claude",
-        "ChatGPT",
         "Gemini",
+        "ChatGPT",
         "拼车/合租",
         "礼品卡",
         "免费/试用"
@@ -11251,7 +11288,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-27T07:50:38",
-      "fetched_at": "2026-11-29T12:57:46.442072+00:00",
+      "fetched_at": "2026-11-29T22:29:07.586275+00:00",
       "relevance_score": 33,
       "deal_types": [
         "拼车/合租",
@@ -11271,6 +11308,46 @@
         "Gemini",
         "拼车/合租",
         "免费/试用"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1260276",
+      "source": "v2ex",
+      "subreddit": 65,
+      "title": "在订阅了 Claude Google AI Pro 之后决定还是保留一个 ChatGPT Plus",
+      "body": "最近刚刚订阅了 Google AI Pro, 再加上长期以来 Codex 写代码太折磨，我就把 ChatGPT Plus 给退订了昨天有一个比较简单的问题想问 Gemini，但它的回答很明显不如 ChatGPT 免费版本, 两个都没有开记忆功能\r\n\r\n我决定保留 ChatGPT 的订阅，作为询问日常问题的首选\r\n\r\n这个问题就是让他给我介绍一下 Strapi。我知道很多年以前的 Jamstack 概念，自己也会写前后端代码，但我需要一个更加能快速上手的介绍。\r\n\r\nChatGPT 在内容的结构组织以及概念介绍上（比如 Content Type Builder、Content Manager 这些东西），都比 Google 做得好, 上图\r\n\r\n\r\n| ChatGPT Web | Gemini Web Neon 4 Medium |\r\n| ------ | ------ |\r\n|![]( )        | ![]( )       |\r\n\r\n\r\n\r\n\r\n本人成分: \r\n\r\n- 订阅 ChatGPT Plus 大于 3 年\r\n- Claude Team、个人 双持用户\r\n- 最近新上车",
+      "url": "https://www.v2ex.com/t/1260276",
+      "author": "mauve",
+      "score": 0,
+      "num_comments": 2,
+      "created_at": "2026-11-27T03:59:58",
+      "fetched_at": "2026-11-29T22:29:03.265370+00:00",
+      "relevance_score": 33,
+      "deal_types": [
+        "免费/试用",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Free/Trial",
+        "API Deal"
+      ],
+      "products": [
+        "Claude",
+        "Gemini",
+        "ChatGPT"
+      ],
+      "companies": [
+        "Anthropic",
+        "Google",
+        "OpenAI"
+      ],
+      "tags": [
+        "Claude",
+        "Gemini",
+        "ChatGPT",
+        "免费/试用",
+        "API优惠"
       ],
       "is_deal": true
     },
@@ -11498,7 +11575,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-04T06:05:28",
-      "fetched_at": "2026-11-29T12:58:05.827915+00:00",
+      "fetched_at": "2026-11-29T22:29:27.901948+00:00",
       "relevance_score": 33,
       "deal_types": [
         "拼车/合租",
@@ -11522,80 +11599,6 @@
         "Claude",
         "拼车/合租",
         "学生/教育",
-        "免费/试用",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1254252",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "[Sidrune AI] 中转站 GPT 上线 0.1 倍率分组，约官价 0.15 折｜留言 3U，分享真实体验再 3U",
-      "body": "网站链接： https://sidrune.ai/register?source=v2ex&campaign=v2ex-20261103&promo=V2EX20261103\r\n\r\n本站最新于上周六上线了 0.1 倍率（相较官方 API 约 98.5% off ）的 GPT 福利组，选择 GPT-限时福利即可创建 API Key ；支持 GPT-6.1 Sol 、GPT-6 Astra ，不降智。\r\n\r\n**该分组能存活多久不确定，且蹬且珍惜～**\r\n\r\n此外经常有新朋友问我们站内那么多 Claude 分组怎么选择，我们做了个一图看清：\r\n![Claude 分组选用指南](  )\r\n\r\n---\r\n\r\n**本帖 V 站用户福利**：\r\n- 本帖留言并提供本人站内 UID ，即送 3U 。分享实际使用体验再加 3U ，速度、效果、接入问题都可以，简短或负面同样有效，不要求好评。\r\n- 如首次留言就带真实体验，直接合计 6U ；先领 3U 后补反馈，只补差额 3U 。\r\n- 每天凌晨发放当日福利～\r\n\r\n---\r\n\r\nSidrune AI 月 Token 消耗量 3000B+，支持开票/对公",
-      "url": "https://www.v2ex.com/t/1254252",
-      "author": "a102828706",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-11-03T13:14:45",
-      "fetched_at": "2026-11-04T00:24:11.028590+00:00",
-      "relevance_score": 33,
-      "deal_types": [
-        "优惠码",
-        "免费/试用",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Promo Code",
-        "Free/Trial",
-        "API Deal"
-      ],
-      "products": [
-        "Claude"
-      ],
-      "companies": [
-        "Anthropic"
-      ],
-      "tags": [
-        "Claude",
-        "优惠码",
-        "免费/试用",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1254165",
-      "source": "v2ex",
-      "subreddit": 69,
-      "title": "长期稳定收购 Claude / GPT / Gemini API 额度，日耗量巨大，求长期可靠货源与合作渠道，有货欢迎私聊。",
-      "body": "长期稳定收购 Claude / GPT / Gemini API 额度，日耗量巨大，求长期可靠货源与合作渠道，有货欢迎私聊。     \r\n                         \r\n出逆向上新 muse ai 逆向，muse image/video ，可图生视频，图片+视频生成视频\r\n\r\n收 gpt 和 Claude 订阅送的免费 api 额度 量大随时跑完\r\n 有需要联系我 tg （@kkaiapi ）",
-      "url": "https://www.v2ex.com/t/1254165",
-      "author": "pksyqcj",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-11-03T08:01:26",
-      "fetched_at": "2026-11-04T00:23:34.977674+00:00",
-      "relevance_score": 33,
-      "deal_types": [
-        "免费/试用",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "API Deal"
-      ],
-      "products": [
-        "Gemini",
-        "Claude"
-      ],
-      "companies": [
-        "Google",
-        "Anthropic"
-      ],
-      "tags": [
-        "Gemini",
-        "Claude",
         "免费/试用",
         "API优惠"
       ],

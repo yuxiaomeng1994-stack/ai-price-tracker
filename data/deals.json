@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T01:05:13.935468+00:00",
+  "last_updated": "2026-11-29T13:00:11.976869+00:00",
   "total_deals": 300,
   "sources": {
     "v2ex": 285,
@@ -959,7 +959,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-11-29T01:02:47.344941+00:00",
+      "fetched_at": "2026-11-29T12:58:07.974494+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -976,16 +976,16 @@
         "API Deal"
       ],
       "products": [
-        "Copilot",
-        "Cursor"
+        "Cursor",
+        "Copilot"
       ],
       "companies": [
-        "Microsoft",
-        "Cursor"
+        "Cursor",
+        "Microsoft"
       ],
       "tags": [
-        "Copilot",
         "Cursor",
+        "Copilot",
         "拼车/合租",
         "学生/教育",
         "免费/试用",
@@ -1318,6 +1318,49 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1260665",
+      "source": "v2ex",
+      "subreddit": 300,
+      "title": "Claude / ChatGPT Plus 批量供应：包过 Persona，支持 API 自动化",
+      "body": "各位 V 友，晚上好。\r\n\r\n最近看到社区里不少朋友在为 AI 账号发愁——要么买的号没几天就封了，要么卡在 Persona 验证上怎么都过不去，确实挺折腾人的。\r\n\r\n我这边正好有一批稳定的渠道，主要做 Claude 和 ChatGPT Plus 的批量批发。不是那种零售拼车的，我们主要面向有“大数量需求”的买家。\r\n\r\n说点实在的，这批货有两个核心优势：\r\n\r\n通过身份验证：正如内行所知，很多高权重账号都会卡在这一步。请提供一个直接链接，以便我们完成验证\r\n\r\n自带 API 自动化：不用你一个个手动登录网页，我们提供了 API，你可以用来做自动分发、跑自动化任务，或者接入自己的业务后台，直接调用就行。\r\n\r\n说实话，发在这里就是想精准对接有量的老板。如果你是自己跑项目、做自动化或者工作室搞事情的，成本绝对比你到处收散号划算得多。\r\n\r\n详细的价格阶梯和接入方式，大家可以自己去看：https://subai.zip/wholesale\r\n\r\n（PS：如果是小批量的 V 友，也可以在评论区留言或私信，我可以免费给你发几个测试额度先跑跑，看看稳定性再决定。大家交个朋友，顺便交流下现在 A",
+      "url": "https://www.v2ex.com/t/1260665",
+      "author": "jinglaef",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-11-29T02:04:41",
+      "fetched_at": "2026-11-29T12:57:42.277580+00:00",
+      "relevance_score": 50,
+      "deal_types": [
+        "拼车/合租",
+        "免费/试用",
+        "降价/折扣",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Group Buy",
+        "Free/Trial",
+        "Price Drop",
+        "API Deal"
+      ],
+      "products": [
+        "Claude",
+        "ChatGPT"
+      ],
+      "companies": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "tags": [
+        "Claude",
+        "ChatGPT",
+        "拼车/合租",
+        "免费/试用",
+        "降价/折扣",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1256629",
       "source": "v2ex",
       "subreddit": 864,
@@ -1491,7 +1534,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-27T21:20:57",
-      "fetched_at": "2026-11-29T01:02:18.585805+00:00",
+      "fetched_at": "2026-11-29T12:57:42.277588+00:00",
       "relevance_score": 48,
       "deal_types": [
         "拼车/合租",
@@ -1510,8 +1553,8 @@
         "ChatGPT"
       ],
       "companies": [
-        "Anthropic",
-        "OpenAI"
+        "OpenAI",
+        "Anthropic"
       ],
       "tags": [
         "Claude",
@@ -1805,7 +1848,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-10-24T03:46:16",
-      "fetched_at": "2026-11-29T01:02:47.344959+00:00",
+      "fetched_at": "2026-11-29T12:58:07.974514+00:00",
       "relevance_score": 47,
       "deal_types": [
         "拼车/合租",
@@ -5435,7 +5478,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-27T16:11:46",
-      "fetched_at": "2026-11-29T01:02:18.585810+00:00",
+      "fetched_at": "2026-11-29T12:57:42.277597+00:00",
       "relevance_score": 38,
       "deal_types": [
         "免费/试用",
@@ -5449,18 +5492,18 @@
       ],
       "products": [
         "Claude",
-        "Gemini",
-        "ChatGPT"
+        "ChatGPT",
+        "Gemini"
       ],
       "companies": [
-        "Google",
+        "OpenAI",
         "Anthropic",
-        "OpenAI"
+        "Google"
       ],
       "tags": [
         "Claude",
-        "Gemini",
         "ChatGPT",
+        "Gemini",
         "免费/试用",
         "降价/折扣",
         "API优惠"
@@ -7360,83 +7403,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1260498",
-      "source": "v2ex",
-      "subreddit": 300,
-      "title": "用美区 appleID 开了个 gemini pro, 花了 1.99 刀",
-      "body": "这两天折腾的 claude 和 gemini，记录一下：\r\n\r\ngemini pro:\r\n一开始用的一个 gmail, 从中国区转到美国区的，发现买不了，登录了另外一个 gmail 账号，我看是 TW 地区的，可以继续往下走,到支付环节需要填收货地址，填写了美国的免税地址，居然通过了（前两天买 claude pro 也是类似的流程， 但是填写美区地址后还让绑定美区银行卡，放弃了）\r\n\r\n\r\nclaude pro:\r\ngemini 买成功了，又试了一下 claude pro,居然不要绑美区银行卡了，购买成功后，返回 APP，到了 KFC 环节，卡住了，下周去办理护照，打算先用护照试一下",
-      "url": "https://www.v2ex.com/t/1260498",
-      "author": "kpub54",
-      "score": 0,
-      "num_comments": 2,
-      "created_at": "2026-11-28T01:31:17",
-      "fetched_at": "2026-11-29T01:02:20.905833+00:00",
-      "relevance_score": 36,
-      "deal_types": [
-        "区域套利"
-      ],
-      "deal_types_en": [
-        "Regional Pricing"
-      ],
-      "products": [
-        "Claude",
-        "Gemini"
-      ],
-      "companies": [
-        "Google",
-        "Anthropic"
-      ],
-      "tags": [
-        "Claude",
-        "Gemini",
-        "区域套利"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1259917",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "做了个 ai 代充聚合网站，商家可以 free 提交你的商店",
-      "body": "最近做了个网站叫「订阅家」，把不同商家的 AI 会员报价放在同一页，方便按套餐比较。\r\n\r\n我想解决的是，同一个套餐只看价格很容易比错。有的是给自己的账号充值，有的是合租或者卡密，库存、到账时间和售后也各不相同。所以套餐页把这些信息放在报价旁边，另外标了最近更新时间。有历史记录的套餐也能看价格走势。\r\n\r\n可以直接看几个套餐：\r\n- ChatGPT Plus：https://dingyuejia.com/product/chatgpt-plus\r\n- Claude Pro：https://dingyuejia.com/product/claude-pro\r\n- Google AI Pro：https://dingyuejia.com/product/gemini-advanced\r\n官网：https://dingyuejia.com/\r\n\r\n查价不用登录，付款和售后由对应商家处理。报价和库存可能变化，最终以商家结算页为准。\r\n\r\n想听听大家的意见：如果两家报价差十几块，你最想先看到哪个信息？是充值方式、售后，还是这条报价什么时候更新的？ 我在考虑把最常用的几项放到手机端报价列表的前面。",
-      "url": "https://www.v2ex.com/t/1259917",
-      "author": "huahua974",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-11-26T02:26:42",
-      "fetched_at": "2026-11-29T01:02:18.585826+00:00",
-      "relevance_score": 36,
-      "deal_types": [
-        "拼车/合租",
-        "礼品卡",
-        "免费/试用"
-      ],
-      "deal_types_en": [
-        "Group Buy",
-        "Gift Card",
-        "Free/Trial"
-      ],
-      "products": [
-        "Claude",
-        "Gemini",
-        "ChatGPT"
-      ],
-      "companies": [
-        "Google",
-        "Anthropic",
-        "OpenAI"
-      ],
-      "tags": [
-        "Claude",
-        "Gemini",
-        "ChatGPT",
-        "拼车/合租",
-        "礼品卡",
-        "免费/试用"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1259544",
       "source": "v2ex",
       "subreddit": 864,
@@ -7520,43 +7486,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1258860",
-      "source": "v2ex",
-      "subreddit": 300,
-      "title": "iOS 土耳其 App Store 半价订阅 google one Ultra 方法",
-      "body": "## 搬运的 L 站的 Wender 大佬的帖子 稍微修改了下\r\n\r\n\r\n### 可惜我已经有 gpt 100 了-。-  ,\r\n\r\n有想买便宜稳定的 VPS 的可以 看看（RN）  https://v2ex.com/t/1258457\r\n\r\n![IMG_0006]( )\r\n\r\n\r\n```log\r\n^https://one.google.com/ai\\?.*$\r\n\r\n# 下面是20倍的\r\n20tb\\.m\\.v2 20tb.m\r\n\r\n# 下面是30倍的\r\n30tb\\.ai\\.pro\\.m 30tb.m\r\n\r\n\r\n\r\n```\r\n\r\n\r\n1. 土区iOS账号自备\r\n2. 积分卡自备，1989.99，成本265左右，要是能绑银行卡最好\r\n3. 小火箭（shadowrocket）\r\n4. 下载 Google one 或者 Gemini 都可以，不是 Google 浏览器\r\n5. 在 google one 中可能显示还是原价，不要急，直接点击订阅，跳转到 ios 付款界面就是半价了\r\n\r\n下面直接上图小火箭的配置，配置完记得打开魔法，要不然不生效。  \r\n**小火箭的配置描述文件要先信任再去信任证",
-      "url": "https://www.v2ex.com/t/1258860",
-      "author": "zw2019",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-11-22T03:10:22",
-      "fetched_at": "2026-11-29T01:02:28.444095+00:00",
-      "relevance_score": 36,
-      "deal_types": [
-        "区域套利",
-        "降价/折扣",
-        "薅羊毛/技巧"
-      ],
-      "deal_types_en": [
-        "Regional Pricing",
-        "Price Drop",
-        "Workaround"
-      ],
-      "products": [
-        "Gemini"
-      ],
-      "companies": [
-        "Google"
-      ],
-      "tags": [
-        "Gemini",
-        "区域套利",
-        "降价/折扣",
-        "薅羊毛/技巧"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1258737",
       "source": "v2ex",
       "subreddit": 148,
@@ -7567,7 +7496,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-11-29T01:02:40.528213+00:00",
+      "fetched_at": "2026-11-29T12:58:01.658156+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -8918,6 +8847,43 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1258860",
+      "source": "v2ex",
+      "subreddit": 300,
+      "title": "iOS 土耳其 App Store 半价订阅 google one Ultra 方法",
+      "body": "## 搬运的 L 站的 Wender 大佬的帖子 稍微修改了下\r\n\r\n\r\n### 可惜我已经有 gpt 100 了-。-  ,\r\n\r\n有想买便宜稳定的 VPS 的可以 看看（RN）  https://v2ex.com/t/1258457\r\n\r\n![IMG_0006]( )\r\n\r\n\r\n```log\r\n^https://one.google.com/ai\\?.*$\r\n\r\n# 下面是20倍的\r\n20tb\\.m\\.v2 20tb.m\r\n\r\n# 下面是30倍的\r\n30tb\\.ai\\.pro\\.m 30tb.m\r\n\r\n\r\n\r\n```\r\n\r\n\r\n1. 土区iOS账号自备\r\n2. 积分卡自备，1989.99，成本265左右，要是能绑银行卡最好\r\n3. 小火箭（shadowrocket）\r\n4. 下载 Google one 或者 Gemini 都可以，不是 Google 浏览器\r\n5. 在 google one 中可能显示还是原价，不要急，直接点击订阅，跳转到 ios 付款界面就是半价了\r\n\r\n下面直接上图小火箭的配置，配置完记得打开魔法，要不然不生效。  \r\n**小火箭的配置描述文件要先信任再去信任证",
+      "url": "https://www.v2ex.com/t/1258860",
+      "author": "zw2019",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-11-22T03:10:22",
+      "fetched_at": "2026-11-29T12:57:50.896734+00:00",
+      "relevance_score": 35,
+      "deal_types": [
+        "区域套利",
+        "降价/折扣",
+        "薅羊毛/技巧"
+      ],
+      "deal_types_en": [
+        "Regional Pricing",
+        "Price Drop",
+        "Workaround"
+      ],
+      "products": [
+        "Gemini"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "tags": [
+        "Gemini",
+        "区域套利",
+        "降价/折扣",
+        "薅羊毛/技巧"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1258195",
       "source": "v2ex",
       "subreddit": 17,
@@ -10080,6 +10046,40 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1260498",
+      "source": "v2ex",
+      "subreddit": 300,
+      "title": "用美区 appleID 开了个 gemini pro, 花了 1.99 刀",
+      "body": "这两天折腾的 claude 和 gemini，记录一下：\r\n\r\ngemini pro:\r\n一开始用的一个 gmail, 从中国区转到美国区的，发现买不了，登录了另外一个 gmail 账号，我看是 TW 地区的，可以继续往下走,到支付环节需要填收货地址，填写了美国的免税地址，居然通过了（前两天买 claude pro 也是类似的流程， 但是填写美区地址后还让绑定美区银行卡，放弃了）\r\n\r\n\r\nclaude pro:\r\ngemini 买成功了，又试了一下 claude pro,居然不要绑美区银行卡了，购买成功后，返回 APP，到了 KFC 环节，卡住了，下周去办理护照，打算先用护照试一下",
+      "url": "https://www.v2ex.com/t/1260498",
+      "author": "kpub54",
+      "score": 0,
+      "num_comments": 2,
+      "created_at": "2026-11-28T01:31:17",
+      "fetched_at": "2026-11-29T12:57:44.363336+00:00",
+      "relevance_score": 34,
+      "deal_types": [
+        "区域套利"
+      ],
+      "deal_types_en": [
+        "Regional Pricing"
+      ],
+      "products": [
+        "Claude",
+        "Gemini"
+      ],
+      "companies": [
+        "Anthropic",
+        "Google"
+      ],
+      "tags": [
+        "Claude",
+        "Gemini",
+        "区域套利"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1260276",
       "source": "v2ex",
       "subreddit": "google",
@@ -10090,7 +10090,7 @@
       "score": 0,
       "num_comments": 18,
       "created_at": "2026-11-27T03:59:58+00:00",
-      "fetched_at": "2026-11-29T01:02:12.102432+00:00",
+      "fetched_at": "2026-11-29T12:57:36.470519+00:00",
       "relevance_score": 34,
       "deal_types": [
         "免费/试用",
@@ -10102,20 +10102,63 @@
       ],
       "products": [
         "Claude",
-        "Gemini",
-        "ChatGPT"
+        "ChatGPT",
+        "Gemini"
       ],
       "companies": [
-        "Google",
+        "OpenAI",
         "Anthropic",
-        "OpenAI"
+        "Google"
       ],
       "tags": [
         "Claude",
-        "Gemini",
         "ChatGPT",
+        "Gemini",
         "免费/试用",
         "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1259917",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "做了个 ai 代充聚合网站，商家可以 free 提交你的商店",
+      "body": "最近做了个网站叫「订阅家」，把不同商家的 AI 会员报价放在同一页，方便按套餐比较。\r\n\r\n我想解决的是，同一个套餐只看价格很容易比错。有的是给自己的账号充值，有的是合租或者卡密，库存、到账时间和售后也各不相同。所以套餐页把这些信息放在报价旁边，另外标了最近更新时间。有历史记录的套餐也能看价格走势。\r\n\r\n可以直接看几个套餐：\r\n- ChatGPT Plus：https://dingyuejia.com/product/chatgpt-plus\r\n- Claude Pro：https://dingyuejia.com/product/claude-pro\r\n- Google AI Pro：https://dingyuejia.com/product/gemini-advanced\r\n官网：https://dingyuejia.com/\r\n\r\n查价不用登录，付款和售后由对应商家处理。报价和库存可能变化，最终以商家结算页为准。\r\n\r\n想听听大家的意见：如果两家报价差十几块，你最想先看到哪个信息？是充值方式、售后，还是这条报价什么时候更新的？ 我在考虑把最常用的几项放到手机端报价列表的前面。",
+      "url": "https://www.v2ex.com/t/1259917",
+      "author": "huahua974",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-11-26T02:26:42",
+      "fetched_at": "2026-11-29T12:57:42.277614+00:00",
+      "relevance_score": 34,
+      "deal_types": [
+        "拼车/合租",
+        "礼品卡",
+        "免费/试用"
+      ],
+      "deal_types_en": [
+        "Group Buy",
+        "Gift Card",
+        "Free/Trial"
+      ],
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "companies": [
+        "OpenAI",
+        "Anthropic",
+        "Google"
+      ],
+      "tags": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "拼车/合租",
+        "礼品卡",
+        "免费/试用"
       ],
       "is_deal": true
     },
@@ -11208,7 +11251,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-27T07:50:38",
-      "fetched_at": "2026-11-29T01:02:23.229232+00:00",
+      "fetched_at": "2026-11-29T12:57:46.442072+00:00",
       "relevance_score": 33,
       "deal_types": [
         "拼车/合租",
@@ -11455,7 +11498,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-04T06:05:28",
-      "fetched_at": "2026-11-29T01:02:44.736805+00:00",
+      "fetched_at": "2026-11-29T12:58:05.827915+00:00",
       "relevance_score": 33,
       "deal_types": [
         "拼车/合租",
@@ -11555,43 +11598,6 @@
         "Claude",
         "免费/试用",
         "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1243743",
-      "source": "v2ex",
-      "subreddit": 285,
-      "title": "[换] 三个月 GPT team 会员 换一个教育优惠资格（mac mini m6）",
-      "body": "这板块真冷清，我来搞个活动吧。\r\n\r\n这个活动只有学生仔才能参与哦。\r\n我需要在京东购买一个 mac mini m6 ，需要国补叠加教育优惠。\r\n\r\ngpt team 会员其实就是 gpt plus ，一个月价值官网是 140 ，\r\n有优惠码拼车的话，价值大概也是 90 元一个月。\r\n\r\n三个月 GPT 会员换一个代购资格买 mac mini m6  [ 16g 512G/24g 512G ] 这两个规格都可以。\r\n\r\n截止日期到国庆节结束我就不要了哈。",
-      "url": "https://www.v2ex.com/t/1243743",
-      "author": "yinjun622",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-09-21T12:30:28",
-      "fetched_at": "2026-11-29T01:02:47.344963+00:00",
-      "relevance_score": 33,
-      "deal_types": [
-        "拼车/合租",
-        "优惠码",
-        "学生/教育"
-      ],
-      "deal_types_en": [
-        "Group Buy",
-        "Promo Code",
-        "Student/Edu"
-      ],
-      "products": [
-        "ChatGPT"
-      ],
-      "companies": [
-        "OpenAI"
-      ],
-      "tags": [
-        "ChatGPT",
-        "拼车/合租",
-        "优惠码",
-        "学生/教育"
       ],
       "is_deal": true
     }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T12:56:58.733192+00:00",
+  "last_updated": "2026-12-06T22:41:00.713846+00:00",
   "total_deals": 300,
   "sources": {
     "v2ex": 284,
@@ -916,7 +916,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-01T04:03:04",
-      "fetched_at": "2026-12-06T12:54:21.327992+00:00",
+      "fetched_at": "2026-12-06T22:38:35.712928+00:00",
       "relevance_score": 53,
       "deal_types": [
         "降价/折扣",
@@ -927,22 +927,22 @@
         "API Deal"
       ],
       "products": [
-        "Claude",
         "Cursor",
-        "Gemini",
-        "ChatGPT"
+        "Claude",
+        "ChatGPT",
+        "Gemini"
       ],
       "companies": [
         "Google",
+        "Anthropic",
         "Cursor",
-        "OpenAI",
-        "Anthropic"
+        "OpenAI"
       ],
       "tags": [
-        "Claude",
         "Cursor",
-        "Gemini",
+        "Claude",
         "ChatGPT",
+        "Gemini",
         "降价/折扣",
         "API优惠"
       ],
@@ -1002,7 +1002,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-12-06T12:54:48.860755+00:00",
+      "fetched_at": "2026-12-06T22:39:01.453753+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -1023,8 +1023,8 @@
         "Cursor"
       ],
       "companies": [
-        "Cursor",
-        "Microsoft"
+        "Microsoft",
+        "Cursor"
       ],
       "tags": [
         "Copilot",
@@ -2571,7 +2571,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-29T02:04:41",
-      "fetched_at": "2026-12-06T12:54:21.328025+00:00",
+      "fetched_at": "2026-12-06T22:38:35.712949+00:00",
       "relevance_score": 45,
       "deal_types": [
         "拼车/合租",
@@ -2590,8 +2590,8 @@
         "ChatGPT"
       ],
       "companies": [
-        "OpenAI",
-        "Anthropic"
+        "Anthropic",
+        "OpenAI"
       ],
       "tags": [
         "Claude",
@@ -2925,7 +2925,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-01T07:31:57",
-      "fetched_at": "2026-12-06T12:54:42.278014+00:00",
+      "fetched_at": "2026-12-06T22:38:55.262154+00:00",
       "relevance_score": 44,
       "deal_types": [
         "免费/试用",
@@ -4283,7 +4283,7 @@
       "score": 0,
       "num_comments": 3,
       "created_at": "2026-12-05T06:00:09",
-      "fetched_at": "2026-12-06T12:54:26.042149+00:00",
+      "fetched_at": "2026-12-06T22:38:40.233910+00:00",
       "relevance_score": 41,
       "deal_types": [
         "拼车/合租",
@@ -5746,7 +5746,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-03T04:00:12",
-      "fetched_at": "2026-12-06T12:54:57.807142+00:00",
+      "fetched_at": "2026-12-06T22:39:10.204343+00:00",
       "relevance_score": 38,
       "deal_types": [
         "免费/试用",
@@ -5760,18 +5760,18 @@
       ],
       "products": [
         "Claude",
-        "Gemini",
-        "ChatGPT"
+        "ChatGPT",
+        "Gemini"
       ],
       "companies": [
         "Google",
-        "OpenAI",
-        "Anthropic"
+        "Anthropic",
+        "OpenAI"
       ],
       "tags": [
         "Claude",
-        "Gemini",
         "ChatGPT",
+        "Gemini",
         "免费/试用",
         "降价/折扣",
         "API优惠"
@@ -7681,7 +7681,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-04T06:13:23",
-      "fetched_at": "2026-12-06T12:54:23.779802+00:00",
+      "fetched_at": "2026-12-06T22:38:38.037998+00:00",
       "relevance_score": 36,
       "deal_types": [
         "优惠码",
@@ -7801,7 +7801,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-12-06T12:54:42.278032+00:00",
+      "fetched_at": "2026-12-06T22:38:55.262167+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -9125,7 +9125,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-27T16:11:46",
-      "fetched_at": "2026-12-06T12:54:55.574768+00:00",
+      "fetched_at": "2026-12-06T22:39:08.045844+00:00",
       "relevance_score": 35,
       "deal_types": [
         "免费/试用",
@@ -9139,18 +9139,18 @@
       ],
       "products": [
         "Claude",
-        "Gemini",
-        "ChatGPT"
+        "ChatGPT",
+        "Gemini"
       ],
       "companies": [
         "Google",
-        "OpenAI",
-        "Anthropic"
+        "Anthropic",
+        "OpenAI"
       ],
       "tags": [
         "Claude",
-        "Gemini",
         "ChatGPT",
+        "Gemini",
         "免费/试用",
         "降价/折扣",
         "API优惠"
@@ -9205,7 +9205,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-22T03:10:22",
-      "fetched_at": "2026-12-06T12:54:31.028517+00:00",
+      "fetched_at": "2026-12-06T22:38:44.636802+00:00",
       "relevance_score": 35,
       "deal_types": [
         "区域套利",
@@ -10404,7 +10404,7 @@
       "score": 0,
       "num_comments": 21,
       "created_at": "2026-12-05T12:07:23+00:00",
-      "fetched_at": "2026-12-06T12:54:14.792784+00:00",
+      "fetched_at": "2026-12-06T22:38:29.923510+00:00",
       "relevance_score": 34,
       "deal_types": [
         "免费/试用",
@@ -10415,16 +10415,16 @@
         "API Deal"
       ],
       "products": [
-        "Gemini",
-        "ChatGPT"
+        "ChatGPT",
+        "Gemini"
       ],
       "companies": [
-        "OpenAI",
-        "Google"
+        "Google",
+        "OpenAI"
       ],
       "tags": [
-        "Gemini",
         "ChatGPT",
+        "Gemini",
         "免费/试用",
         "API优惠"
       ],
@@ -11602,7 +11602,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-06T00:08:11Z",
-      "fetched_at": "2026-12-06T12:55:16.057956+00:00",
+      "fetched_at": "2026-12-06T22:39:26.778049+00:00",
       "relevance_score": 33,
       "deal_types": [
         "免费/试用",

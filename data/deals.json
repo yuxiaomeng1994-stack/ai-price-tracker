@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T06:25:39.730458+00:00",
+  "last_updated": "2026-12-07T21:28:54.927887+00:00",
   "total_deals": 300,
   "sources": {
     "v2ex": 285,
@@ -916,7 +916,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-01T04:03:04",
-      "fetched_at": "2026-12-07T06:22:21.946518+00:00",
+      "fetched_at": "2026-12-07T21:26:22.820291+00:00",
       "relevance_score": 53,
       "deal_types": [
         "降价/折扣",
@@ -927,22 +927,22 @@
         "API Deal"
       ],
       "products": [
+        "Gemini",
         "Claude",
         "Cursor",
-        "ChatGPT",
-        "Gemini"
+        "ChatGPT"
       ],
       "companies": [
         "Cursor",
+        "OpenAI",
         "Anthropic",
-        "Google",
-        "OpenAI"
+        "Google"
       ],
       "tags": [
+        "Gemini",
         "Claude",
         "Cursor",
         "ChatGPT",
-        "Gemini",
         "降价/折扣",
         "API优惠"
       ],
@@ -1002,7 +1002,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-12-07T06:22:50.328075+00:00",
+      "fetched_at": "2026-12-07T21:26:51.193218+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -2925,7 +2925,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-01T07:31:57",
-      "fetched_at": "2026-12-07T06:22:43.485711+00:00",
+      "fetched_at": "2026-12-07T21:26:44.708135+00:00",
       "relevance_score": 44,
       "deal_types": [
         "免费/试用",
@@ -4273,6 +4273,43 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1262762",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "[本周福利] CCZZZ API：新用户先白嫖 ¥12，满血渠道，1:1 充值，先测再充，够把流程跑通，觉得不合适随时走",
+      "body": "大家好，我是 CCZZZ 的站长\r\n[本周给新用户准备了两项福利]：\r\n🎁：注册赠送：¥5 站内 API 使用额度\r\n👉：领取方式：注册后回帖留下站内用户名，当天到账\r\n🎁：首次充值：¥10 再赠 ¥7 站内 API 使用额度\r\n👉：领取方式：[103966538] 加官方 QQ 群，订单截图发客服，核对即到\r\n✅：完成注册和首次充值，合计可获得 ¥12 赠送额度，四舍五入等于白嫖\r\n可以先拿平时会用到的任务体验一下，看看回复效果、响应速度和实际扣费，再决定是否继续使用。\r\n\r\n🌐简单介绍一下站点：https://gptzzz.ai/i/v\r\n\r\n1.能接什么模型？\r\n提供 GPT / Codex、Claude 等模型，分组齐全，具体可用范围以模型广场为准\r\n2.怎么算钱？\r\n按量计费 ，1:1 充值，具体花多少看分组和倍率，没有隐藏费用\r\n3.价格透明吗？\r\n价格可查，模型广场展示输入、输出等价格，选模型前可以先比较\r\n4.稳不稳？\r\n自建站，多路上游，单线路故障自动切换，高并发、低延迟，状态页实时可查，不用听我说\r\n5.会不会降智？\r\n满血渠道，不降智分组，站内放了实测图，谁在降智",
+      "url": "https://www.v2ex.com/t/1262762",
+      "author": "Sec7ret",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-07T06:19:25",
+      "fetched_at": "2026-12-07T21:27:05.876243+00:00",
+      "relevance_score": 41,
+      "deal_types": [
+        "免费/试用",
+        "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Free/Trial",
+        "Workaround",
+        "API Deal"
+      ],
+      "products": [
+        "Claude"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "tags": [
+        "Claude",
+        "免费/试用",
+        "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1262377",
       "source": "v2ex",
       "subreddit": 1140,
@@ -4283,7 +4320,7 @@
       "score": 0,
       "num_comments": 3,
       "created_at": "2026-12-05T06:00:09",
-      "fetched_at": "2026-12-07T06:22:27.902562+00:00",
+      "fetched_at": "2026-12-07T21:26:27.834946+00:00",
       "relevance_score": 41,
       "deal_types": [
         "拼车/合租",
@@ -5746,7 +5783,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-03T04:00:12",
-      "fetched_at": "2026-12-07T06:22:58.959327+00:00",
+      "fetched_at": "2026-12-07T21:27:00.846443+00:00",
       "relevance_score": 38,
       "deal_types": [
         "免费/试用",
@@ -5759,19 +5796,19 @@
         "API Deal"
       ],
       "products": [
+        "Gemini",
         "Claude",
-        "ChatGPT",
-        "Gemini"
+        "ChatGPT"
       ],
       "companies": [
+        "OpenAI",
         "Anthropic",
-        "Google",
-        "OpenAI"
+        "Google"
       ],
       "tags": [
+        "Gemini",
         "Claude",
         "ChatGPT",
-        "Gemini",
         "免费/试用",
         "降价/折扣",
         "API优惠"
@@ -7681,7 +7718,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-07T02:34:40",
-      "fetched_at": "2026-12-07T06:22:25.418383+00:00",
+      "fetched_at": "2026-12-07T21:26:25.369834+00:00",
       "relevance_score": 36,
       "deal_types": [
         "免费/试用",
@@ -7807,7 +7844,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-12-07T06:22:43.485729+00:00",
+      "fetched_at": "2026-12-07T21:26:44.708150+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -9131,7 +9168,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-27T16:11:46",
-      "fetched_at": "2026-12-07T06:22:56.806341+00:00",
+      "fetched_at": "2026-12-07T21:26:58.319461+00:00",
       "relevance_score": 35,
       "deal_types": [
         "免费/试用",
@@ -9144,19 +9181,19 @@
         "API Deal"
       ],
       "products": [
+        "Gemini",
         "Claude",
-        "ChatGPT",
-        "Gemini"
+        "ChatGPT"
       ],
       "companies": [
+        "OpenAI",
         "Anthropic",
-        "Google",
-        "OpenAI"
+        "Google"
       ],
       "tags": [
+        "Gemini",
         "Claude",
         "ChatGPT",
-        "Gemini",
         "免费/试用",
         "降价/折扣",
         "API优惠"
@@ -9211,7 +9248,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-22T03:10:22",
-      "fetched_at": "2026-12-07T06:22:32.464836+00:00",
+      "fetched_at": "2026-12-07T21:26:32.846620+00:00",
       "relevance_score": 35,
       "deal_types": [
         "区域套利",
@@ -10527,7 +10564,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-04T06:13:23",
-      "fetched_at": "2026-12-07T06:22:25.418420+00:00",
+      "fetched_at": "2026-12-07T21:26:25.369863+00:00",
       "relevance_score": 34,
       "deal_types": [
         "优惠码",
@@ -11587,46 +11624,6 @@
         "礼品卡",
         "免费/试用",
         "薅羊毛/技巧",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1211799",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "Token 自由！ Opus 4.7 Max 推理强度自由！ 498 兑换 2000 美金额度（评论就送＄ 20 额度）！ 0.25 人民币换一美金！",
-      "body": "还在每天苦苦抢各种国产 Coding Plan ？\r\n\r\n还在为了几百万 token 精打细算？\r\n\r\n别抢了。\r\n\r\n现在用官方约 **3.5%** 的价格，就能直接用上 Claude 家最强模型：\r\n\r\n\r\n![](  )\r\n\r\n\r\n# Claude 4.7 Max 推理强度拉满\r\n\r\n- 0.25 元换 1 美金额度\r\n\r\n- 比 GLM / MiniMax 更低\r\n\r\n- 甚至比 DeepSeek 4 Pro 还便宜\r\n\r\n但你用到的是：\r\n\r\nClaude 顶级模型。\r\n\r\n不是平替，\r\n\r\n不是阉割，\r\n\r\n不是二手体验。\r\n\r\n写代码、跑 Agent 、长上下文分析、复杂推理：\r\n\r\n直接 Max 拉满。\r\n\r\n不用每天抠抠搜搜算额度。\r\n\r\n---\r\n\r\n## 本轮只供应一周\r\n\r\n一周后恢复：\r\n\r\n> 1 元 / 刀\r\n\r\n数量有限，先到先得。\r\n\r\n评论区直接送 `$20` 体验额度。\r\n\r\n---\r\n\r\n真正的 Token 自由，\r\n\r\n从不用再抢 Plan 开始。",
-      "url": "https://www.v2ex.com/t/1211799",
-      "author": "bleedfly",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-05-11T02:36:07",
-      "fetched_at": "2026-05-18T21:12:32.737133+00:00",
-      "relevance_score": 34,
-      "deal_types": [
-        "礼品卡",
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Gift Card",
-        "Free/Trial",
-        "Price Drop",
-        "API Deal"
-      ],
-      "products": [
-        "Claude"
-      ],
-      "companies": [
-        "Anthropic"
-      ],
-      "tags": [
-        "Claude",
-        "礼品卡",
-        "免费/试用",
-        "降价/折扣",
         "API优惠"
       ],
       "is_deal": true

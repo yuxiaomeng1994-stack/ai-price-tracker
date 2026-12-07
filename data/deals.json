@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-06T22:41:00.713846+00:00",
+  "last_updated": "2026-12-07T06:25:39.730458+00:00",
   "total_deals": 300,
   "sources": {
-    "v2ex": 284,
+    "v2ex": 285,
     "reddit": 5,
     "smzdm": 2,
-    "hackernews": 9
+    "hackernews": 8
   },
   "llm_filtered": false,
   "deals": [
@@ -916,7 +916,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-01T04:03:04",
-      "fetched_at": "2026-12-06T22:38:35.712928+00:00",
+      "fetched_at": "2026-12-07T06:22:21.946518+00:00",
       "relevance_score": 53,
       "deal_types": [
         "降价/折扣",
@@ -927,20 +927,20 @@
         "API Deal"
       ],
       "products": [
-        "Cursor",
         "Claude",
+        "Cursor",
         "ChatGPT",
         "Gemini"
       ],
       "companies": [
-        "Google",
-        "Anthropic",
         "Cursor",
+        "Anthropic",
+        "Google",
         "OpenAI"
       ],
       "tags": [
-        "Cursor",
         "Claude",
+        "Cursor",
         "ChatGPT",
         "Gemini",
         "降价/折扣",
@@ -1002,7 +1002,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-12-06T22:39:01.453753+00:00",
+      "fetched_at": "2026-12-07T06:22:50.328075+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -1019,16 +1019,16 @@
         "API Deal"
       ],
       "products": [
-        "Copilot",
-        "Cursor"
+        "Cursor",
+        "Copilot"
       ],
       "companies": [
-        "Microsoft",
-        "Cursor"
+        "Cursor",
+        "Microsoft"
       ],
       "tags": [
-        "Copilot",
         "Cursor",
+        "Copilot",
         "拼车/合租",
         "学生/教育",
         "免费/试用",
@@ -2925,7 +2925,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-01T07:31:57",
-      "fetched_at": "2026-12-06T22:38:55.262154+00:00",
+      "fetched_at": "2026-12-07T06:22:43.485711+00:00",
       "relevance_score": 44,
       "deal_types": [
         "免费/试用",
@@ -2942,8 +2942,8 @@
         "Gemini"
       ],
       "companies": [
-        "Google",
-        "Anthropic"
+        "Anthropic",
+        "Google"
       ],
       "tags": [
         "Claude",
@@ -4283,7 +4283,7 @@
       "score": 0,
       "num_comments": 3,
       "created_at": "2026-12-05T06:00:09",
-      "fetched_at": "2026-12-06T22:38:40.233910+00:00",
+      "fetched_at": "2026-12-07T06:22:27.902562+00:00",
       "relevance_score": 41,
       "deal_types": [
         "拼车/合租",
@@ -5746,7 +5746,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-03T04:00:12",
-      "fetched_at": "2026-12-06T22:39:10.204343+00:00",
+      "fetched_at": "2026-12-07T06:22:58.959327+00:00",
       "relevance_score": 38,
       "deal_types": [
         "免费/试用",
@@ -5764,8 +5764,8 @@
         "Gemini"
       ],
       "companies": [
-        "Google",
         "Anthropic",
+        "Google",
         "OpenAI"
       ],
       "tags": [
@@ -7671,39 +7671,45 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1262154",
+      "id": "v2ex_1262673",
       "source": "v2ex",
-      "subreddit": 1148,
-      "title": "做了个防风控的 Claude Code 桌面端：Claude 跑在你的服务器上，代码照样在本机写，公测送 200 个一个月兑换码",
-      "body": "各位 V 友好，我们是做 AIMacMini 的。之前憋的那个桌面软件 **Claude 安全舱** 今天开公测了，Windows、macOS、Linux 都能下。帖子里放 200 个免费一个月的兑换码，先到先得。\r\n\r\n**怎么领**\r\n\r\n1. 打开 [aimacmini.com](https://aimacmini.com/go/v2jwxxqn7x?to=/dashboard/redeem) 注册个账号，谷歌登录也行\r\n2. 点右上角头像 →「兑换码」，输入 `V2EX-CAPSULE`，马上到账 30 天 Pro\r\n3. 兑换成功后点「查看软件授权」，在打开的页面下载，装好后用同一个账号登录\r\n\r\n每个账号限兑一次，200 个兑完就停。产品页的按钮现在还写着「敬请期待」，不用管它，兑完码就能下。\r\n\r\n---\r\n\r\n**它解决什么问题**\r\n\r\n开代理用 Claude 的应该都懂：节点一切，IP 从洛杉矶跳到新加坡，电脑时区还是北京时间；家里、公司、酒店来回换网络，一天下来 Claude 看到的你换了好几张脸。\r\n\r\n以前就两种办法，都不太爽。本机挂代理，项目在手边，可 Cl",
-      "url": "https://www.v2ex.com/t/1262154",
-      "author": "AIMacMini",
+      "subreddit": 864,
+      "title": "[LinkAGI] Codex 0.08 倍率起，新用户 5 元体验，附安卓手机接入教程",
+      "body": "各位 V 友好，我是 LinkAGI 站长。继续给有需要的朋友送点体验额度。\r\n\r\n本站可以接 Codex、Claude Code，也可以用安卓客户端 RikkaHub 聊天。RikkaHub 是开源的安卓聊天客户端，手机接入的逐步截图在这里：https://docs.linktoagi.com/#mobile\r\n\r\n主要提供 GPT / Codex，另有 Gemini、Claude、Grok、DeepSeek、智谱。Codex 分组倍率：\r\n\r\n| 分组 | 倍率 |\r\n| --- | ---: |\r\n| Sale | **0.08** |\r\n| Plus | 0.15 |\r\n| Pro | 0.25 |\r\n| Pro+ | 0.35 |\r\n\r\n🎁 **新用户 5 元体验额度**\r\n\r\n注册后加入交流群，并在本帖留言，可领取 **5 元站内 API 体验额度**，客服核对后发放。\r\n\r\n🎲 **消费累计抽奖，最高 100 元**\r\n\r\n每消费满 **20 元**，可获得 **1 次抽奖机会**，在控制台「钱包」里抽，奖品是站内额度。\r\n\r\n充值比例 **1:1**，支持支付宝、微信。",
+      "url": "https://www.v2ex.com/t/1262673",
+      "author": "ankadada",
       "score": 0,
       "num_comments": 0,
-      "created_at": "2026-12-04T06:13:23",
-      "fetched_at": "2026-12-06T22:38:38.037998+00:00",
+      "created_at": "2026-12-07T02:34:40",
+      "fetched_at": "2026-12-07T06:22:25.418383+00:00",
       "relevance_score": 36,
       "deal_types": [
-        "优惠码",
-        "礼品卡",
-        "免费/试用"
+        "免费/试用",
+        "降价/折扣",
+        "薅羊毛/技巧",
+        "API优惠"
       ],
       "deal_types_en": [
-        "Promo Code",
-        "Gift Card",
-        "Free/Trial"
+        "Free/Trial",
+        "Price Drop",
+        "Workaround",
+        "API Deal"
       ],
       "products": [
-        "Claude"
+        "Claude",
+        "Gemini"
       ],
       "companies": [
-        "Anthropic"
+        "Anthropic",
+        "Google"
       ],
       "tags": [
         "Claude",
-        "优惠码",
-        "礼品卡",
-        "免费/试用"
+        "Gemini",
+        "免费/试用",
+        "降价/折扣",
+        "薅羊毛/技巧",
+        "API优惠"
       ],
       "is_deal": true
     },
@@ -7801,7 +7807,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-12-06T22:38:55.262167+00:00",
+      "fetched_at": "2026-12-07T06:22:43.485729+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -9125,7 +9131,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-27T16:11:46",
-      "fetched_at": "2026-12-06T22:39:08.045844+00:00",
+      "fetched_at": "2026-12-07T06:22:56.806341+00:00",
       "relevance_score": 35,
       "deal_types": [
         "免费/试用",
@@ -9143,8 +9149,8 @@
         "Gemini"
       ],
       "companies": [
-        "Google",
         "Anthropic",
+        "Google",
         "OpenAI"
       ],
       "tags": [
@@ -9205,7 +9211,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-22T03:10:22",
-      "fetched_at": "2026-12-06T22:38:44.636802+00:00",
+      "fetched_at": "2026-12-07T06:22:32.464836+00:00",
       "relevance_score": 35,
       "deal_types": [
         "区域套利",
@@ -10394,6 +10400,40 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1262728",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "[88token] DeepSeek API 官网价 1 折，注册送 5 元体验额度，已有 1300 名注册用户",
+      "body": "各位 V 友好，我是 88token 的站长。站里的注册用户达到 **1300 人**了，谢谢大家的支持。今天来给自己的站打个广告，先说价格。\r\n\r\n我们主打的是 **DeepSeek API 官网价 1 折**。举个例子：同一模型、相同用量和缓存命中条件下，官网计费 1 元的请求，在站里是 0.1 元。\r\n\r\n除了 DeepSeek，站里也提供 GPT 和 Claude 系列模型。GPT 分组倍率是 0.075，具体型号和计费方式可以在站内查看。\r\n\r\n接入走美西 CN2 GIA 线路，支持流式输出。新用户注册送 5 元站内体验额度。如果你平时用 API 写代码，可以拿一个熟悉的任务试试，看长回复是否顺畅、跑一次实际扣多少钱。\r\n\r\n站点：https://88token.vip/\r\n\r\n**注册发邮箱送 5 元额度**",
+      "url": "https://www.v2ex.com/t/1262728",
+      "author": "xiaoriri666",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-07T04:39:46",
+      "fetched_at": "2026-12-07T06:23:03.605240+00:00",
+      "relevance_score": 34,
+      "deal_types": [
+        "免费/试用",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Free/Trial",
+        "API Deal"
+      ],
+      "products": [
+        "Claude"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "tags": [
+        "Claude",
+        "免费/试用",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1262436",
       "source": "v2ex",
       "subreddit": "google",
@@ -10404,7 +10444,7 @@
       "score": 0,
       "num_comments": 21,
       "created_at": "2026-12-05T12:07:23+00:00",
-      "fetched_at": "2026-12-06T22:38:29.923510+00:00",
+      "fetched_at": "2026-12-07T06:22:16.124381+00:00",
       "relevance_score": 34,
       "deal_types": [
         "免费/试用",
@@ -10473,6 +10513,43 @@
         "免费/试用",
         "降价/折扣",
         "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1262154",
+      "source": "v2ex",
+      "subreddit": 1148,
+      "title": "做了个防风控的 Claude Code 桌面端：Claude 跑在你的服务器上，代码照样在本机写，公测送 200 个一个月兑换码",
+      "body": "各位 V 友好，我们是做 AIMacMini 的。之前憋的那个桌面软件 **Claude 安全舱** 今天开公测了，Windows、macOS、Linux 都能下。帖子里放 200 个免费一个月的兑换码，先到先得。\r\n\r\n**怎么领**\r\n\r\n1. 打开 [aimacmini.com](https://aimacmini.com/go/v2jwxxqn7x?to=/dashboard/redeem) 注册个账号，谷歌登录也行\r\n2. 点右上角头像 →「兑换码」，输入 `V2EX-CAPSULE`，马上到账 30 天 Pro\r\n3. 兑换成功后点「查看软件授权」，在打开的页面下载，装好后用同一个账号登录\r\n\r\n每个账号限兑一次，200 个兑完就停。产品页的按钮现在还写着「敬请期待」，不用管它，兑完码就能下。\r\n\r\n---\r\n\r\n**它解决什么问题**\r\n\r\n开代理用 Claude 的应该都懂：节点一切，IP 从洛杉矶跳到新加坡，电脑时区还是北京时间；家里、公司、酒店来回换网络，一天下来 Claude 看到的你换了好几张脸。\r\n\r\n以前就两种办法，都不太爽。本机挂代理，项目在手边，可 Cl",
+      "url": "https://www.v2ex.com/t/1262154",
+      "author": "AIMacMini",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-04T06:13:23",
+      "fetched_at": "2026-12-07T06:22:25.418420+00:00",
+      "relevance_score": 34,
+      "deal_types": [
+        "优惠码",
+        "礼品卡",
+        "免费/试用"
+      ],
+      "deal_types_en": [
+        "Promo Code",
+        "Gift Card",
+        "Free/Trial"
+      ],
+      "products": [
+        "Claude"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "tags": [
+        "Claude",
+        "优惠码",
+        "礼品卡",
+        "免费/试用"
       ],
       "is_deal": true
     },
@@ -11548,80 +11625,6 @@
       "tags": [
         "Claude",
         "礼品卡",
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1210307",
-      "source": "v2ex",
-      "subreddit": 16,
-      "title": "搬运|真 0 元！开通 ChatGPT Plus 教程（已实测）可用的话给个铜币",
-      "body": "隔壁 ns 站看到的，试了下真的可以，先冲了\r\n\r\n自助开通邀请链接 https://discord.gg/tGmRsZqK7\r\n\r\n教程来自：\r\nhttps://www.nodeseek.com/post-714755-1\r\n\r\n原帖的邀请链接： https://discord.gg/rhqpxt3Y\r\n\r\n步骤：\r\n- 在免费邮箱频道，申请免费邮箱\r\n- 用这个邮箱注册 chatgpt\r\n- 邮件在私人频道可以看到，查看验证码\r\n- 注册好后，打开 https://chatgpt.com/api/auth/session 获取 access token\r\n- 打开 chatgpt sheerid 机器人频道，先签到获取积分，再 chatgpt auto pay 自动激活 plus\r\n- 填写上一步的 access token\r\n- 在排队，激活成功后，会有 plus 套餐的邮件发过来，刷新 chatgpt 可以看到已经是 plus 会员了\r\n\r\n详细介绍如下：\r\n\r\n ",
-      "url": "https://www.v2ex.com/t/1210307",
-      "author": "itechify",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-05-05T07:48:22",
-      "fetched_at": "2026-05-15T03:26:21.415340+00:00",
-      "relevance_score": 34,
-      "deal_types": [
-        "免费/试用",
-        "薅羊毛/技巧",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "Workaround",
-        "API Deal"
-      ],
-      "products": [
-        "ChatGPT"
-      ],
-      "companies": [
-        "OpenAI"
-      ],
-      "tags": [
-        "ChatGPT",
-        "免费/试用",
-        "薅羊毛/技巧",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "hn_50779440",
-      "source": "hackernews",
-      "subreddit": "",
-      "title": "FreeHand",
-      "body": "They seem to calculate cost per task at API token prices. I suppose it makes it easier but first-party harnesses come with highly discounted tokens. E.g, Claude Pro defo gets you more than $17 over API. It would be interesting to see how cost compares with this taken into account.",
-      "url": "https://news.ycombinator.com/item?id=50770612",
-      "author": "pointlessone",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-06T00:08:11Z",
-      "fetched_at": "2026-12-06T22:39:26.778049+00:00",
-      "relevance_score": 33,
-      "deal_types": [
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "Price Drop",
-        "API Deal"
-      ],
-      "products": [
-        "Claude"
-      ],
-      "companies": [
-        "Anthropic"
-      ],
-      "tags": [
-        "Claude",
         "免费/试用",
         "降价/折扣",
         "API优惠"

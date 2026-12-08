@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T21:28:54.927887+00:00",
+  "last_updated": "2026-12-08T09:57:19.096903+00:00",
   "total_deals": 300,
   "sources": {
     "v2ex": 285,
@@ -906,49 +906,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1261213",
-      "source": "v2ex",
-      "subreddit": 17,
-      "title": "LLM 比价站更新：账单体检 + 调价追踪（今天生效的 Gemini 涨价 100% 也在里面）",
-      "body": "上个月在这里发过一次 modelprice（用 WebDev Arena 分数当能力底线、找门槛内最便宜 API 的那个站），这几天把欠着的几件事补齐了，挑三个说说：\r\n\r\n1. 「账单体检」页签。之前是\"包月 vs API\"二选一的算法，但多数人手里其实攥着好几个订阅，所以改成了勾选制：把你在付的勾上（ChatGPT Plus / Claude Pro / Cursor Pro 这类，国产包月和中转充值也能加），选一下主力使用场景，它按\"80% 日常用性价比档 + 20% 硬仗用高一档\"的直连混搭算一笔总账——每月是省还是亏，盈亏平衡在哪。结论可以一键复制，也能导出一张图。\r\n\r\n2. 调价追踪页。各家 API 价格说变就变，光看排行榜会过时。现在每条调价都记着旧价→新价、生效日期、官方出处，页面最后一列是机器自动判的：「调完价之后，它还算不算同档位里最便宜的」。赶巧今天就是个例子——Gemini 4 输入 $2→$4、输出 $10→$20，12 月 1 号生效，涨完直接跌出了自己档位的最优区间。反过来 DeepSeek 错峰半价那种，页面会标它错峰时段仍然是最优。降价营销帖看多了，",
-      "url": "https://www.v2ex.com/t/1261213",
-      "author": "Damoo",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-01T04:03:04",
-      "fetched_at": "2026-12-07T21:26:22.820291+00:00",
-      "relevance_score": 53,
-      "deal_types": [
-        "降价/折扣",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Price Drop",
-        "API Deal"
-      ],
-      "products": [
-        "Gemini",
-        "Claude",
-        "Cursor",
-        "ChatGPT"
-      ],
-      "companies": [
-        "Cursor",
-        "OpenAI",
-        "Anthropic",
-        "Google"
-      ],
-      "tags": [
-        "Gemini",
-        "Claude",
-        "Cursor",
-        "ChatGPT",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1249802",
       "source": "v2ex",
       "subreddit": 864,
@@ -992,6 +949,49 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1261213",
+      "source": "v2ex",
+      "subreddit": 17,
+      "title": "LLM 比价站更新：账单体检 + 调价追踪（今天生效的 Gemini 涨价 100% 也在里面）",
+      "body": "上个月在这里发过一次 modelprice（用 WebDev Arena 分数当能力底线、找门槛内最便宜 API 的那个站），这几天把欠着的几件事补齐了，挑三个说说：\r\n\r\n1. 「账单体检」页签。之前是\"包月 vs API\"二选一的算法，但多数人手里其实攥着好几个订阅，所以改成了勾选制：把你在付的勾上（ChatGPT Plus / Claude Pro / Cursor Pro 这类，国产包月和中转充值也能加），选一下主力使用场景，它按\"80% 日常用性价比档 + 20% 硬仗用高一档\"的直连混搭算一笔总账——每月是省还是亏，盈亏平衡在哪。结论可以一键复制，也能导出一张图。\r\n\r\n2. 调价追踪页。各家 API 价格说变就变，光看排行榜会过时。现在每条调价都记着旧价→新价、生效日期、官方出处，页面最后一列是机器自动判的：「调完价之后，它还算不算同档位里最便宜的」。赶巧今天就是个例子——Gemini 4 输入 $2→$4、输出 $10→$20，12 月 1 号生效，涨完直接跌出了自己档位的最优区间。反过来 DeepSeek 错峰半价那种，页面会标它错峰时段仍然是最优。降价营销帖看多了，",
+      "url": "https://www.v2ex.com/t/1261213",
+      "author": "Damoo",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-01T04:03:04",
+      "fetched_at": "2026-12-08T09:54:42.131043+00:00",
+      "relevance_score": 52,
+      "deal_types": [
+        "降价/折扣",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Price Drop",
+        "API Deal"
+      ],
+      "products": [
+        "Cursor",
+        "ChatGPT",
+        "Gemini",
+        "Claude"
+      ],
+      "companies": [
+        "Anthropic",
+        "Google",
+        "OpenAI",
+        "Cursor"
+      ],
+      "tags": [
+        "Cursor",
+        "ChatGPT",
+        "Gemini",
+        "Claude",
+        "降价/折扣",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1258553",
       "source": "v2ex",
       "subreddit": 17,
@@ -1002,7 +1002,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-12-07T21:26:51.193218+00:00",
+      "fetched_at": "2026-12-08T09:55:11.381830+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -1019,16 +1019,16 @@
         "API Deal"
       ],
       "products": [
-        "Cursor",
-        "Copilot"
+        "Copilot",
+        "Cursor"
       ],
       "companies": [
         "Cursor",
         "Microsoft"
       ],
       "tags": [
-        "Cursor",
         "Copilot",
+        "Cursor",
         "拼车/合租",
         "学生/教育",
         "免费/试用",
@@ -2915,46 +2915,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1261283",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "[推广] 做 AI 中转站刚起步就被薅体验金，加了 Turnstile 还在手点验证｜卷不死 Claude Max 0 注入 0.7x，首充任意金额送 $5",
-      "body": "做 AI 中转站天天遇到些奇葩事，现在正值刚起步，想价格优惠也送一些体验金给开发者免费测一下，结果薅羊毛薅到自己人身上了是吧🤦‍♂️，我也是服了，不停创新邮箱来薅我的体验金，就 $5，至于吗，哥，你 gpt pro500 不薅，gemini 一折不薅，就逮我中转站 claude 薅，我又没薅别人啊。\r\n\r\n当时一下子连续增加了 4 个用户，可把我这个新站给搞懵逼了，当时还在做稳定性，我就问帮我推广的朋友们，咋有自然流，我也没咋发帖最近，我就盯着他，高兴又疑惑，这自然流难道说是刚弄完 geo？而且就蹬 claude，我想太好了，生意来了，结果蹬完了没充钱；\r\n\r\n第一个号我想也习以为常了，然后第二个用户也开始蹬了，开始感觉不对劲了，api key 的名字都懒得多打一个，就填 a，蹬完了以后还是不充钱，wtf！\r\n\r\n然后开始第 3 个了，笑死，我立马掏出 ai 去帮我查，果然是一个人，此时已经开始蹬第 3 个号了，wtf！我当即就问他你 100% 确定这是一个人？ip 也不同呀？他说 100%，节点换了而已。\r\n\r\n哦给，我就加了 Cloudflare Turnstile，人机检测你总不",
-      "url": "https://www.v2ex.com/t/1261283",
-      "author": "76396702",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-01T07:31:57",
-      "fetched_at": "2026-12-07T21:26:44.708135+00:00",
-      "relevance_score": 44,
-      "deal_types": [
-        "免费/试用",
-        "薅羊毛/技巧",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "Workaround",
-        "API Deal"
-      ],
-      "products": [
-        "Claude",
-        "Gemini"
-      ],
-      "companies": [
-        "Anthropic",
-        "Google"
-      ],
-      "tags": [
-        "Claude",
-        "Gemini",
-        "免费/试用",
-        "薅羊毛/技巧",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1261234",
       "source": "v2ex",
       "subreddit": 864,
@@ -3441,6 +3401,83 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1262980",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "高价收 Claude、GPT、Gemini、AWS、Azure 官方 API Key",
+      "body": "长期收 OpenAI、Claude、Gemini 等平台的 API Key 和额度，按实际用量结算。有稳定货源请私聊我，附平台、模型和可供额度。\r\n\r\nLooking for long-term suppliers of API keys and credits for OpenAI, Claude, Gemini, and other platforms. We pay based on actual usage. DM me with your platform, models, and available quota.\r\n\r\nTG：[@menglliyu](https://t.me/menglliyu)",
+      "url": "https://www.v2ex.com/t/1262980",
+      "author": "knownight",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-08T02:34:59",
+      "fetched_at": "2026-12-08T09:55:26.421762+00:00",
+      "relevance_score": 43,
+      "deal_types": [
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "API Deal"
+      ],
+      "products": [
+        "ChatGPT",
+        "Gemini",
+        "Claude"
+      ],
+      "companies": [
+        "Anthropic",
+        "Google",
+        "OpenAI"
+      ],
+      "tags": [
+        "ChatGPT",
+        "Gemini",
+        "Claude",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1261283",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "[推广] 做 AI 中转站刚起步就被薅体验金，加了 Turnstile 还在手点验证｜卷不死 Claude Max 0 注入 0.7x，首充任意金额送 $5",
+      "body": "做 AI 中转站天天遇到些奇葩事，现在正值刚起步，想价格优惠也送一些体验金给开发者免费测一下，结果薅羊毛薅到自己人身上了是吧🤦‍♂️，我也是服了，不停创新邮箱来薅我的体验金，就 $5，至于吗，哥，你 gpt pro500 不薅，gemini 一折不薅，就逮我中转站 claude 薅，我又没薅别人啊。\r\n\r\n当时一下子连续增加了 4 个用户，可把我这个新站给搞懵逼了，当时还在做稳定性，我就问帮我推广的朋友们，咋有自然流，我也没咋发帖最近，我就盯着他，高兴又疑惑，这自然流难道说是刚弄完 geo？而且就蹬 claude，我想太好了，生意来了，结果蹬完了没充钱；\r\n\r\n第一个号我想也习以为常了，然后第二个用户也开始蹬了，开始感觉不对劲了，api key 的名字都懒得多打一个，就填 a，蹬完了以后还是不充钱，wtf！\r\n\r\n然后开始第 3 个了，笑死，我立马掏出 ai 去帮我查，果然是一个人，此时已经开始蹬第 3 个号了，wtf！我当即就问他你 100% 确定这是一个人？ip 也不同呀？他说 100%，节点换了而已。\r\n\r\n哦给，我就加了 Cloudflare Turnstile，人机检测你总不",
+      "url": "https://www.v2ex.com/t/1261283",
+      "author": "76396702",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-01T07:31:57",
+      "fetched_at": "2026-12-08T09:55:04.271475+00:00",
+      "relevance_score": 43,
+      "deal_types": [
+        "免费/试用",
+        "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Free/Trial",
+        "Workaround",
+        "API Deal"
+      ],
+      "products": [
+        "Gemini",
+        "Claude"
+      ],
+      "companies": [
+        "Anthropic",
+        "Google"
+      ],
+      "tags": [
+        "Gemini",
+        "Claude",
+        "免费/试用",
+        "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1255880",
       "source": "v2ex",
       "subreddit": 1357,
@@ -3692,6 +3729,52 @@
       "tags": [
         "Claude",
         "免费/试用",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1262929",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "[自搭] 自搭自用中转站推荐 saveapi.cc Deepseek 5 折 GPT 3 折",
+      "body": "🚀 [Saveapi](https://saveapi.cc) 大模型 API 聚合平台\r\n\r\n💰 超值折扣：`DeepSeek` 官价 5 折，`Claude` 3 折起，`GPT` 3 折起！\r\n💵 按量扣费：用多少扣多少，每一份 Token 都不浪费\r\n🔌 多格式兼容：OpenAI / Claude，一个接口，一个 Key，轻松接入\r\n🧠 自部署不降智: 模型状态监测，实时心跳检测，鹈鹕测试\r\n\r\n💵 SaveAPI · Save Your Money~\r\n🌐 欢迎大家来玩儿：saveapi.cc  注册即送$0.2 试用额（12 月 12 日截止）\r\n📮 帮助邮箱[support@saveapi.cc](mailto:support@saveapi.cc)\r\n\r\n🎁 V 友福利：$2 的兑换码，先到先得，在后台钱包充值处兑换\r\nc585f63bb77215ac26971851aab12ace\r\nc81ab568b10df2d1455baab091f385ec\r\n344b7c7373b1e2d2ba1fb7213f749230\r\nba59452adc8abe64909b244ca",
+      "url": "https://www.v2ex.com/t/1262929",
+      "author": "tywinma",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-08T00:33:07",
+      "fetched_at": "2026-12-08T09:55:26.421781+00:00",
+      "relevance_score": 42,
+      "deal_types": [
+        "优惠码",
+        "礼品卡",
+        "免费/试用",
+        "降价/折扣",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Promo Code",
+        "Gift Card",
+        "Free/Trial",
+        "Price Drop",
+        "API Deal"
+      ],
+      "products": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "tags": [
+        "ChatGPT",
+        "Claude",
+        "优惠码",
+        "礼品卡",
+        "免费/试用",
+        "降价/折扣",
         "API优惠"
       ],
       "is_deal": true
@@ -4304,46 +4387,6 @@
       "tags": [
         "Claude",
         "免费/试用",
-        "薅羊毛/技巧",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1262377",
-      "source": "v2ex",
-      "subreddit": 1140,
-      "title": "Gemini Pro 家庭组发车！",
-      "body": "之前黑五半价 99 刀买了 Gemini pro 一年，用了两周了感觉还不错\r\n\r\n在反重力用 Neon（high）做了个小项目，首先是一次就能用，基本框架没有严重 bug\r\n\r\n也听得懂人话，交流顺畅\r\n\r\n\r\nUI 审美大体不错，具体子模块当然还是有一些 bug 和缺陷，但整体不错\r\n\r\n120 一年，限美区\r\n\r\n5T 云盘和反重力额度是共享的（互相看不见东西）\r\n\r\n感兴趣的来\r\n\r\n附：其实我觉得反重力也还行？反正能用",
-      "url": "https://www.v2ex.com/t/1262377",
-      "author": "IUX",
-      "score": 0,
-      "num_comments": 3,
-      "created_at": "2026-12-05T06:00:09",
-      "fetched_at": "2026-12-07T21:26:27.834946+00:00",
-      "relevance_score": 41,
-      "deal_types": [
-        "拼车/合租",
-        "降价/折扣",
-        "薅羊毛/技巧",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Group Buy",
-        "Price Drop",
-        "Workaround",
-        "API Deal"
-      ],
-      "products": [
-        "Gemini"
-      ],
-      "companies": [
-        "Google"
-      ],
-      "tags": [
-        "Gemini",
-        "拼车/合租",
-        "降价/折扣",
         "薅羊毛/技巧",
         "API优惠"
       ],
@@ -5101,6 +5144,46 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1262377",
+      "source": "v2ex",
+      "subreddit": 1140,
+      "title": "Gemini Pro 家庭组发车！",
+      "body": "之前黑五半价 99 刀买了 Gemini pro 一年，用了两周了感觉还不错\r\n\r\n在反重力用 Neon（high）做了个小项目，首先是一次就能用，基本框架没有严重 bug\r\n\r\n也听得懂人话，交流顺畅\r\n\r\n\r\nUI 审美大体不错，具体子模块当然还是有一些 bug 和缺陷，但整体不错\r\n\r\n120 一年，限美区\r\n\r\n5T 云盘和反重力额度是共享的（互相看不见东西）\r\n\r\n感兴趣的来\r\n\r\n附：其实我觉得反重力也还行？反正能用",
+      "url": "https://www.v2ex.com/t/1262377",
+      "author": "IUX",
+      "score": 0,
+      "num_comments": 3,
+      "created_at": "2026-12-05T06:00:09",
+      "fetched_at": "2026-12-08T09:54:47.210648+00:00",
+      "relevance_score": 39,
+      "deal_types": [
+        "拼车/合租",
+        "降价/折扣",
+        "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Group Buy",
+        "Price Drop",
+        "Workaround",
+        "API Deal"
+      ],
+      "products": [
+        "Gemini"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "tags": [
+        "Gemini",
+        "拼车/合租",
+        "降价/折扣",
+        "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1255536",
       "source": "v2ex",
       "subreddit": 864,
@@ -5783,7 +5866,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-03T04:00:12",
-      "fetched_at": "2026-12-07T21:27:00.846443+00:00",
+      "fetched_at": "2026-12-08T09:55:21.533708+00:00",
       "relevance_score": 38,
       "deal_types": [
         "免费/试用",
@@ -5796,19 +5879,19 @@
         "API Deal"
       ],
       "products": [
+        "ChatGPT",
         "Gemini",
-        "Claude",
-        "ChatGPT"
+        "Claude"
       ],
       "companies": [
-        "OpenAI",
         "Anthropic",
-        "Google"
+        "Google",
+        "OpenAI"
       ],
       "tags": [
+        "ChatGPT",
         "Gemini",
         "Claude",
-        "ChatGPT",
         "免费/试用",
         "降价/折扣",
         "API优惠"
@@ -7708,49 +7791,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1262673",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "[LinkAGI] Codex 0.08 倍率起，新用户 5 元体验，附安卓手机接入教程",
-      "body": "各位 V 友好，我是 LinkAGI 站长。继续给有需要的朋友送点体验额度。\r\n\r\n本站可以接 Codex、Claude Code，也可以用安卓客户端 RikkaHub 聊天。RikkaHub 是开源的安卓聊天客户端，手机接入的逐步截图在这里：https://docs.linktoagi.com/#mobile\r\n\r\n主要提供 GPT / Codex，另有 Gemini、Claude、Grok、DeepSeek、智谱。Codex 分组倍率：\r\n\r\n| 分组 | 倍率 |\r\n| --- | ---: |\r\n| Sale | **0.08** |\r\n| Plus | 0.15 |\r\n| Pro | 0.25 |\r\n| Pro+ | 0.35 |\r\n\r\n🎁 **新用户 5 元体验额度**\r\n\r\n注册后加入交流群，并在本帖留言，可领取 **5 元站内 API 体验额度**，客服核对后发放。\r\n\r\n🎲 **消费累计抽奖，最高 100 元**\r\n\r\n每消费满 **20 元**，可获得 **1 次抽奖机会**，在控制台「钱包」里抽，奖品是站内额度。\r\n\r\n充值比例 **1:1**，支持支付宝、微信。",
-      "url": "https://www.v2ex.com/t/1262673",
-      "author": "ankadada",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-07T02:34:40",
-      "fetched_at": "2026-12-07T21:26:25.369834+00:00",
-      "relevance_score": 36,
-      "deal_types": [
-        "免费/试用",
-        "降价/折扣",
-        "薅羊毛/技巧",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "Price Drop",
-        "Workaround",
-        "API Deal"
-      ],
-      "products": [
-        "Claude",
-        "Gemini"
-      ],
-      "companies": [
-        "Anthropic",
-        "Google"
-      ],
-      "tags": [
-        "Claude",
-        "Gemini",
-        "免费/试用",
-        "降价/折扣",
-        "薅羊毛/技巧",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1259544",
       "source": "v2ex",
       "subreddit": 864,
@@ -7844,7 +7884,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-12-07T21:26:44.708150+00:00",
+      "fetched_at": "2026-12-08T09:55:04.271492+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -9168,7 +9208,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-27T16:11:46",
-      "fetched_at": "2026-12-07T21:26:58.319461+00:00",
+      "fetched_at": "2026-12-08T09:55:19.092764+00:00",
       "relevance_score": 35,
       "deal_types": [
         "免费/试用",
@@ -9181,19 +9221,19 @@
         "API Deal"
       ],
       "products": [
+        "ChatGPT",
         "Gemini",
-        "Claude",
-        "ChatGPT"
+        "Claude"
       ],
       "companies": [
-        "OpenAI",
         "Anthropic",
-        "Google"
+        "Google",
+        "OpenAI"
       ],
       "tags": [
+        "ChatGPT",
         "Gemini",
         "Claude",
-        "ChatGPT",
         "免费/试用",
         "降价/折扣",
         "API优惠"
@@ -9248,7 +9288,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-22T03:10:22",
-      "fetched_at": "2026-12-07T21:26:32.846620+00:00",
+      "fetched_at": "2026-12-08T09:54:52.177264+00:00",
       "relevance_score": 35,
       "deal_types": [
         "区域套利",
@@ -10471,6 +10511,49 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1262673",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "[LinkAGI] Codex 0.08 倍率起，新用户 5 元体验，附安卓手机接入教程",
+      "body": "各位 V 友好，我是 LinkAGI 站长。继续给有需要的朋友送点体验额度。\r\n\r\n本站可以接 Codex、Claude Code，也可以用安卓客户端 RikkaHub 聊天。RikkaHub 是开源的安卓聊天客户端，手机接入的逐步截图在这里：https://docs.linktoagi.com/#mobile\r\n\r\n主要提供 GPT / Codex，另有 Gemini、Claude、Grok、DeepSeek、智谱。Codex 分组倍率：\r\n\r\n| 分组 | 倍率 |\r\n| --- | ---: |\r\n| Sale | **0.08** |\r\n| Plus | 0.15 |\r\n| Pro | 0.25 |\r\n| Pro+ | 0.35 |\r\n\r\n🎁 **新用户 5 元体验额度**\r\n\r\n注册后加入交流群，并在本帖留言，可领取 **5 元站内 API 体验额度**，客服核对后发放。\r\n\r\n🎲 **消费累计抽奖，最高 100 元**\r\n\r\n每消费满 **20 元**，可获得 **1 次抽奖机会**，在控制台「钱包」里抽，奖品是站内额度。\r\n\r\n充值比例 **1:1**，支持支付宝、微信。",
+      "url": "https://www.v2ex.com/t/1262673",
+      "author": "ankadada",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-07T02:34:40",
+      "fetched_at": "2026-12-08T09:54:44.793632+00:00",
+      "relevance_score": 34,
+      "deal_types": [
+        "免费/试用",
+        "降价/折扣",
+        "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Free/Trial",
+        "Price Drop",
+        "Workaround",
+        "API Deal"
+      ],
+      "products": [
+        "Gemini",
+        "Claude"
+      ],
+      "companies": [
+        "Anthropic",
+        "Google"
+      ],
+      "tags": [
+        "Gemini",
+        "Claude",
+        "免费/试用",
+        "降价/折扣",
+        "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1262436",
       "source": "v2ex",
       "subreddit": "google",
@@ -10479,9 +10562,9 @@
       "url": "https://www.v2ex.com/t/1262436",
       "author": "Erbzur",
       "score": 0,
-      "num_comments": 21,
+      "num_comments": 22,
       "created_at": "2026-12-05T12:07:23+00:00",
-      "fetched_at": "2026-12-07T06:22:16.124381+00:00",
+      "fetched_at": "2026-12-08T09:54:35.720624+00:00",
       "relevance_score": 34,
       "deal_types": [
         "免费/试用",
@@ -11541,89 +11624,6 @@
         "ChatGPT",
         "Gemini",
         "Claude",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1216126",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "[DDShub.cc]呆呆兽 Claude/CodeX 中转站，内含免费测试金",
-      "body": "呆呆兽中转站\r\nClaude/CodeX 折扣模型服务\r\nClaude 系列支持纯 API 模式调用\r\n线上支付省心省力\r\n点击链接注册 即可获得测试额度\r\nhttps://www.ddshub.cc/register?promo=D2B7E6B2DD5B33A9",
-      "url": "https://www.v2ex.com/t/1216126",
-      "author": "ddshub",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-05-28T03:47:13",
-      "fetched_at": "2026-05-28T21:56:15.022101+00:00",
-      "relevance_score": 34,
-      "deal_types": [
-        "优惠码",
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Promo Code",
-        "Free/Trial",
-        "Price Drop",
-        "API Deal"
-      ],
-      "products": [
-        "Claude"
-      ],
-      "companies": [
-        "Anthropic"
-      ],
-      "tags": [
-        "Claude",
-        "优惠码",
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1214128",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "[推广] Novproxy 520 限时特惠：新用户注册送 3 条短效住宅 IP（附 4 个专属 CDKEY）",
-      "body": "各位 V 友，520 节日好。\r\n\r\n分享一个针对海外住宅代理的限时福利。新一代代理平台 Novproxy 正在举行 520 特惠活动，针对新注册用户提供免费体验机会。如果你近期在开发爬虫、部署 AI 自动化脚本、或者遭遇了 OpenAI / Gemini 的机房 IP 封控，可以顺手薅个羊毛测试一下。\r\n\r\n🎁 福利内容\r\n资源：新用户注册可免费兑换 3 条短效住宅 IP 。\r\n\r\n应用场景：纯净度较高，适合作为特定业务的中转站、解锁 GPT/Gemini 绘图及 API 调用、跨境电商运营等。\r\n\r\n🔗 参与方式\r\n通过 520 专属活动链接注册： https://novproxy.com?kwd=tt-v\r\n\r\n登录后台，在兑换中心输入以下专属 CDKEY （先到先得，每个账号限领一次，禁止重复兑换）：\r\n\r\nPlaintext\r\nBGTMTSDMPQHU3WSO\r\nOVYQMQSUK8JEE5RF\r\nPNPB1EHSNOQJAJRX\r\nKVHYBUJNJ4HNFQ5T\r\n💡 为什么选择 Novproxy ？\r\nAI 友好：针对主流 AI 平台（ ChatGPT, Gemini,",
-      "url": "https://www.v2ex.com/t/1214128",
-      "author": "novproxy",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-05-20T06:46:56",
-      "fetched_at": "2026-06-03T22:28:48.221472+00:00",
-      "relevance_score": 34,
-      "deal_types": [
-        "礼品卡",
-        "免费/试用",
-        "薅羊毛/技巧",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Gift Card",
-        "Free/Trial",
-        "Workaround",
-        "API Deal"
-      ],
-      "products": [
-        "Gemini",
-        "ChatGPT"
-      ],
-      "companies": [
-        "Google",
-        "OpenAI"
-      ],
-      "tags": [
-        "Gemini",
-        "ChatGPT",
-        "礼品卡",
-        "免费/试用",
-        "薅羊毛/技巧",
         "API优惠"
       ],
       "is_deal": true

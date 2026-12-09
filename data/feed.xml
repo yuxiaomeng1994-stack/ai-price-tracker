@@ -5,7 +5,7 @@
     <link>https://yuxiaomeng1994-stack.github.io/ai-price-tracker/</link>
     <description>自动追踪全网 Claude/ChatGPT/Gemini 等 AI 订阅优惠信息</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:10:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:49:59 +0000</lastBuildDate>
     <atom:link href="https://yuxiaomeng1994-stack.github.io/ai-price-tracker/data/feed.xml" rel="self" type="application/rss+xml" />
     
     <item>
@@ -89,6 +89,27 @@ Anthropic 近期重磅发布了最强长周期推理模型 Claude Fable 5,目前
       <pubDate>Mon, 11 May 2026 08:30:00 +0000</pubDate>
       <description><![CDATA[<p><strong>评分:</strong> 72 | <strong>来源:</strong> v2ex</p><p><strong>产品:</strong> ChatGPT</p><p><strong>类型:</strong> 区域套利, 薅羊毛/技巧</p><p>分享一下用土耳其 Apple ID 订阅 ChatGPT Plus 的方法。需要准备一个土耳其区 Apple ID + 当地礼品卡。实测成功，每月花费约 70-80 元人民币，比国区便宜一半以上。注意事项：需保持土耳其 IP 订阅...</p>]]></description>
       <category>ChatGPT</category><category>区域套利</category><category>薅羊毛/技巧</category>
+    </item>
+    <item>
+      <title>[推广] AI 订阅小店：Gemini Ultra 5x 车位 329/月、ChatGPT Plus 直充 148、Pro 代充 168</title>
+      <link>https://www.v2ex.com/t/1263269</link>
+      <guid isPermaLink="false">v2ex_1263269</guid>
+      <pubDate>Wed, 09 Dec 2026 02:36:58 +0000</pubDate>
+      <description><![CDATA[<p><strong>评分:</strong> 70 | <strong>来源:</strong> v2ex</p><p><strong>产品:</strong> Claude, Cursor, Gemini, ChatGPT</p><p><strong>类型:</strong> 拼车/合租, 学生/教育, 礼品卡, 免费/试用</p><p>各位好，自己开了个小店 ErnestAI，主营 AI 订阅代充和合租车位，长期做，靠续费吃饭。价格全贴出来，觉得贵直接划走。
+
+**本帖福利**：回帖留一句你想体验的工具，前 5 名送 Perplexity Pro 7 天体验一个，发完为止，领过的别重复领。
+
+**价格表（人民币，月付除注明外）**
+- Gemini Ultra 5x 家庭组车位 ¥329/月（官方 $249.99，30 天）
+- Gemini Pro 自助兑换 CDK ¥168/月（充自己号，30 天质保）
+- ChatGPT Plus 直充 ¥148/月（充自己号，30 天质保）
+- Claude Pro 直充 ¥169/月（只保开通）
+- JetBrains 全家桶个人版 ¥259/年（非教育版，带回退许可）
+- Netflix 4K 土区车位 ¥29/月（独立 Profile + PIN，需自备可观看的网络环境）
+- Disney+ 合租车位 ¥169/年（月付 ¥19.9）
+- Spotify 家庭组车位 ¥149/年
+- 还有 Cursor / Suno / Notion / Di</p>]]></description>
+      <category>Claude</category><category>Cursor</category><category>Gemini</category><category>ChatGPT</category><category>拼车/合租</category><category>学生/教育</category><category>礼品卡</category><category>免费/试用</category>
     </item>
     <item>
       <title>Google is giving 2 months free Gemini Advanced to YouTube Premium subscribers</title>
@@ -460,19 +481,19 @@ https://www.v2ex.com/t/1234770#reply333
       <link>https://www.v2ex.com/t/1261213</link>
       <guid isPermaLink="false">v2ex_1261213</guid>
       <pubDate>Tue, 01 Dec 2026 04:03:04 +0000</pubDate>
-      <description><![CDATA[<p><strong>评分:</strong> 52 | <strong>来源:</strong> v2ex</p><p><strong>产品:</strong> Cursor, Claude, ChatGPT, Gemini</p><p><strong>类型:</strong> 降价/折扣, API优惠</p><p>上个月在这里发过一次 modelprice（用 WebDev Arena 分数当能力底线、找门槛内最便宜 API 的那个站），这几天把欠着的几件事补齐了，挑三个说说：
+      <description><![CDATA[<p><strong>评分:</strong> 52 | <strong>来源:</strong> v2ex</p><p><strong>产品:</strong> Claude, Cursor, Gemini, ChatGPT</p><p><strong>类型:</strong> 降价/折扣, API优惠</p><p>上个月在这里发过一次 modelprice（用 WebDev Arena 分数当能力底线、找门槛内最便宜 API 的那个站），这几天把欠着的几件事补齐了，挑三个说说：
 
 1. 「账单体检」页签。之前是"包月 vs API"二选一的算法，但多数人手里其实攥着好几个订阅，所以改成了勾选制：把你在付的勾上（ChatGPT Plus / Claude Pro / Cursor Pro 这类，国产包月和中转充值也能加），选一下主力使用场景，它按"80% 日常用性价比档 + 20% 硬仗用高一档"的直连混搭算一笔总账——每月是省还是亏，盈亏平衡在哪。结论可以一键复制，也能导出一张图。
 
 2. 调价追踪页。各家 API 价格说变就变，光看排行榜会过时。现在每条调价都记着旧价→新价、生效日期、官方出处，页面最后一列是机器自动判的：「调完价之后，它还算不算同档位里最便宜的」。赶巧今天就是个例子——Gemini 4 输入 $2→$4、输出 $10→$20，12 月 1 号生效，涨完直接跌出了自己档位的最优区间。反过来 DeepSeek 错峰半价那种，页面会标它错峰时段仍然是最优。降价营销帖看多了，</p>]]></description>
-      <category>Cursor</category><category>Claude</category><category>ChatGPT</category><category>Gemini</category><category>降价/折扣</category><category>API优惠</category>
+      <category>Claude</category><category>Cursor</category><category>Gemini</category><category>ChatGPT</category><category>降价/折扣</category><category>API优惠</category>
     </item>
     <item>
       <title>上线了一个 AI 羊毛网站，搜集 300 款免费 AI 工具，分享一下，求大家反馈。</title>
       <link>https://www.v2ex.com/t/1258553</link>
       <guid isPermaLink="false">v2ex_1258553</guid>
       <pubDate>Fri, 20 Nov 2026 06:55:08 +0000</pubDate>
-      <description><![CDATA[<p><strong>评分:</strong> 52 | <strong>来源:</strong> v2ex</p><p><strong>产品:</strong> Cursor, Copilot</p><p><strong>类型:</strong> 拼车/合租, 学生/教育, 免费/试用, 薅羊毛/技巧, API优惠</p><p>自己平时用 AI 工具比较多，发现各家其实都有不少免费额度、试用活动和开发者福利，但信息很分散，有些活动过期了也没人更新。
+      <description><![CDATA[<p><strong>评分:</strong> 52 | <strong>来源:</strong> v2ex</p><p><strong>产品:</strong> Copilot, Cursor</p><p><strong>类型:</strong> 拼车/合租, 学生/教育, 免费/试用, 薅羊毛/技巧, API优惠</p><p>自己平时用 AI 工具比较多，发现各家其实都有不少免费额度、试用活动和开发者福利，但信息很分散，有些活动过期了也没人更新。
 
 所以做了个网站，把这些资源整理到了一起。
 
@@ -503,7 +524,7 @@ https://www.v2ex.com/t/1234770#reply333
 ### AI 产品列表
 
 ![AI 工</p>]]></description>
-      <category>Cursor</category><category>Copilot</category><category>拼车/合租</category><category>学生/教育</category><category>免费/试用</category><category>薅羊毛/技巧</category><category>API优惠</category>
+      <category>Copilot</category><category>Cursor</category><category>拼车/合租</category><category>学生/教育</category><category>免费/试用</category><category>薅羊毛/技巧</category><category>API优惠</category>
     </item>
     <item>
       <title>每周免费 10 亿 token 的 muse，使用场景有哪些呢？附上注册方法，大家一起来探讨</title>
@@ -994,60 +1015,6 @@ Claude : 0.7x 倍率 claude kiro 分组 （ 95%固定高额缓存，避免 max �
 
 市面上 API 中转站良莠不齐——偷换模型、静默降智、跑路失联的故事并不少见。我们不靠口头承</p>]]></description>
       <category>Claude</category><category>ChatGPT</category><category>优惠码</category><category>礼品卡</category><category>降价/折扣</category><category>API优惠</category>
-    </item>
-    <item>
-      <title>自建中转站，支持 OpenAI / Claude / Gemini，注册随机送 $3~$10 体验套餐</title>
-      <link>https://www.v2ex.com/t/1217040</link>
-      <guid isPermaLink="false">v2ex_1217040</guid>
-      <pubDate>Mon, 01 Jun 2026 07:28:58 +0000</pubDate>
-      <description><![CDATA[<p><strong>评分:</strong> 47 | <strong>来源:</strong> v2ex</p><p><strong>产品:</strong> Cursor, Gemini, Claude, ChatGPT</p><p><strong>类型:</strong> 免费/试用, API优惠</p><p>大家好。
-
-最近基于 New API 搭建了一个聚合平台：
-
-https://dddai.dev
-
-目前支持：
-
-- OpenAI 系列模型
-- Claude 系列模型
-- Gemini 系列模型
-- OpenAI Compatible API
-
-可直接接入：
-
-- Cursor
-- Claude Code
-- Codex CLI
-- Cline
-- Roo Code
-- Continue
-- ChatBox
-- Cherry Studio
-- CC Switch 等工具
-
-适合：
-
-- AI Coding
-- AI 应用开发
-- 多模型统一调用
-- 日常 AI 工具使用
-
-## 福利
-
-注册后在本帖回复你的账号，即可随机获得以下订阅套餐之一：
-
-- $3 体验套餐
-- $5 体验套餐
-- $10 体验套餐
-
-之前已获得赠送订阅额度的账号，本次活动不再重复参与，请关注后续活动。
-
-欢迎大家试用体验，也欢迎提出建议和反馈。
-
-网站地址：
-
-https://dddai.dev</p>]]></description>
-      <category>Cursor</category><category>Gemini</category><category>Claude</category><category>ChatGPT</category><category>免费/试用</category><category>API优惠</category>
     </item>
   </channel>
 </rss>

@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-12T23:45:03.624080+00:00",
+  "last_updated": "2026-12-13T11:49:48.273616+00:00",
   "total_deals": 300,
   "sources": {
-    "v2ex": 286,
+    "v2ex": 287,
     "reddit": 5,
     "smzdm": 2,
-    "hackernews": 7
+    "hackernews": 6
   },
   "llm_filtered": false,
   "deals": [
@@ -322,7 +322,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-09T02:36:58",
-      "fetched_at": "2026-12-12T23:43:00.491216+00:00",
+      "fetched_at": "2026-12-13T11:47:08.672414+00:00",
       "relevance_score": 66,
       "deal_types": [
         "拼车/合租",
@@ -338,21 +338,21 @@
       ],
       "products": [
         "Claude",
-        "ChatGPT",
+        "Cursor",
         "Gemini",
-        "Cursor"
+        "ChatGPT"
       ],
       "companies": [
-        "Anthropic",
-        "Google",
         "OpenAI",
-        "Cursor"
+        "Anthropic",
+        "Cursor",
+        "Google"
       ],
       "tags": [
         "Claude",
-        "ChatGPT",
-        "Gemini",
         "Cursor",
+        "Gemini",
+        "ChatGPT",
         "拼车/合租",
         "学生/教育",
         "礼品卡",
@@ -1088,7 +1088,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-12-12T23:43:26.053092+00:00",
+      "fetched_at": "2026-12-13T11:47:38.252091+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -1109,8 +1109,8 @@
         "Cursor"
       ],
       "companies": [
-        "Microsoft",
-        "Cursor"
+        "Cursor",
+        "Microsoft"
       ],
       "tags": [
         "Copilot",
@@ -3617,7 +3617,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-01T07:31:57",
-      "fetched_at": "2026-12-12T23:43:19.883549+00:00",
+      "fetched_at": "2026-12-13T11:47:31.308689+00:00",
       "relevance_score": 43,
       "deal_types": [
         "免费/试用",
@@ -3630,16 +3630,16 @@
         "API Deal"
       ],
       "products": [
-        "Claude",
-        "Gemini"
+        "Gemini",
+        "Claude"
       ],
       "companies": [
         "Anthropic",
         "Google"
       ],
       "tags": [
-        "Claude",
         "Gemini",
+        "Claude",
         "免费/试用",
         "薅羊毛/技巧",
         "API优惠"
@@ -3897,6 +3897,46 @@
       ],
       "tags": [
         "Claude",
+        "免费/试用",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1264272",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "key ruo 公益 API 站内测 支持 GPT-6.3 Astra、Claude Opus 5.5",
+      "body": "最近自己搭了个公益 API 站，想请有需要的佬友拿真实项目试试。\r\n\r\nkey ruo 公益站刚上了 GPT-6.3 Astra。昨天我自己用了一轮，越用越上头，现在已经给所有用户开放了 🔥 这个模型目前暂不限使用额度，想试的佬可以直接跑。\r\n\r\n目前支持 GPT-6.3 Astra、GPT 6.1 Sol 和 Claude Opus 5.5。只提供 API，没有网页聊天。\r\n\r\n站点：keyruo.com\r\n用 LINUX DO 账号第一次注册，免费 API 额度会自动到账，不用进群，也不用填兑换码。\r\n\r\n要是调工具出错、跑到一半断了，欢迎在楼里贴客户端和报错。记得把 API Key 打码。",
+      "url": "https://www.v2ex.com/t/1264272",
+      "author": "zhazhjie",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-13T05:52:02",
+      "fetched_at": "2026-12-13T11:47:52.720507+00:00",
+      "relevance_score": 42,
+      "deal_types": [
+        "优惠码",
+        "礼品卡",
+        "免费/试用",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Promo Code",
+        "Gift Card",
+        "Free/Trial",
+        "API Deal"
+      ],
+      "products": [
+        "Claude"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "tags": [
+        "Claude",
+        "优惠码",
+        "礼品卡",
         "免费/试用",
         "API优惠"
       ],
@@ -4525,40 +4565,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1264111",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "对比了 16 家 AI API 渠道在 Prompt Cache 场景下的真实账单，顺手做了个比价与 Key 验真站 CheaperTokens",
-      "body": "平时重度用 Claude Code 和 Codex 写代码时发现，只看各家官网标出来的「每百万 Input 单价」很容易被带偏。很多编码助手的请求里 70%–85% 都在命中上下文缓存，各家渠道的 `Cache Read` 倍率差得很远，有 `0.025x`，也有 `0.1x` 甚至接近原价。\r\n\r\n拉了一下 [CheaperTokens](https://cheapertokens.com/zh) 刚同步下来的真实数据（目前覆盖 OpenRouter、ZenMux、Requesty、Amazon Bedrock、硅基流动和几大官方直连共 16 家渠道、18 款模型、110 条报价），举个反常识的例子：\r\n\r\n在 DeepSeek V4 Pro（Standard）上，OpenRouter 的未命中输入价是 `$0.259/1M`，ZenMux 是 `$0.66/1M`。表面看 OpenRouter 便宜一半多，但如果按常见编程负载（`0.2M` 未命中输入 + `0.8M` 缓存读取 + `0.1M` 输出）算总账，OpenRouter 的缓存读取单价是 `$0.24/1M`，ZenM",
-      "url": "https://www.v2ex.com/t/1264111",
-      "author": "lauzhihao",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-12T06:49:53",
-      "fetched_at": "2026-12-12T23:43:02.655013+00:00",
-      "relevance_score": 41,
-      "deal_types": [
-        "降价/折扣",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Price Drop",
-        "API Deal"
-      ],
-      "products": [
-        "Claude"
-      ],
-      "companies": [
-        "Anthropic"
-      ],
-      "tags": [
-        "Claude",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1263964",
       "source": "v2ex",
       "subreddit": 864,
@@ -4709,43 +4715,6 @@
         "免费/试用",
         "降价/折扣",
         "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1263485",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "ChatGPT Plus/Pro，Gemini 长期稳定充值，直充到你自己账户 ，质保 30 天(可开票)",
-      "body": "如果你正在找 ChatGPT Plus 充值、Pro(100 美金的 5x ，200 美金的 20x ，500 美金的 50x) 升级或会员续费，都可以来看看，可开发票🤔\r\n\r\n⚠️注意：美区、低价菲律宾区都有，已经帮 200+V 友续费了\r\n\r\nChatGPT Plus：128 元/月\r\nChatGPT Pro 5X：675 元/月 （现在是 10x 了，性价比最高）\r\nGemini Pro,Ultra 都有。\r\n✅网站：GPT 韩跑跑 AI 代充，  支持微信、支付宝付款🤔 ： https://gptpao.com \r\n\r\nPS：如需开票，先私聊哦，欢迎交流～\r\n\r\n网站还有蜘蛛侠宠物可以玩🤔\r\n\r\n ",
-      "url": "https://www.v2ex.com/t/1263485",
-      "author": "scsspy",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-10T00:47:22",
-      "fetched_at": "2026-12-12T23:43:00.491205+00:00",
-      "relevance_score": 40,
-      "deal_types": [
-        "区域套利",
-        "降价/折扣"
-      ],
-      "deal_types_en": [
-        "Regional Pricing",
-        "Price Drop"
-      ],
-      "products": [
-        "ChatGPT",
-        "Gemini"
-      ],
-      "companies": [
-        "Google",
-        "OpenAI"
-      ],
-      "tags": [
-        "ChatGPT",
-        "Gemini",
-        "区域套利",
-        "降价/折扣"
       ],
       "is_deal": true
     },
@@ -5419,6 +5388,40 @@
         "Claude",
         "免费/试用",
         "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1264111",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "对比了 16 家 AI API 渠道在 Prompt Cache 场景下的真实账单，顺手做了个比价与 Key 验真站 CheaperTokens",
+      "body": "平时重度用 Claude Code 和 Codex 写代码时发现，只看各家官网标出来的「每百万 Input 单价」很容易被带偏。很多编码助手的请求里 70%–85% 都在命中上下文缓存，各家渠道的 `Cache Read` 倍率差得很远，有 `0.025x`，也有 `0.1x` 甚至接近原价。\r\n\r\n拉了一下 [CheaperTokens](https://cheapertokens.com/zh) 刚同步下来的真实数据（目前覆盖 OpenRouter、ZenMux、Requesty、Amazon Bedrock、硅基流动和几大官方直连共 16 家渠道、18 款模型、110 条报价），举个反常识的例子：\r\n\r\n在 DeepSeek V4 Pro（Standard）上，OpenRouter 的未命中输入价是 `$0.259/1M`，ZenMux 是 `$0.66/1M`。表面看 OpenRouter 便宜一半多，但如果按常见编程负载（`0.2M` 未命中输入 + `0.8M` 缓存读取 + `0.1M` 输出）算总账，OpenRouter 的缓存读取单价是 `$0.24/1M`，ZenM",
+      "url": "https://www.v2ex.com/t/1264111",
+      "author": "lauzhihao",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-12T06:49:53",
+      "fetched_at": "2026-12-13T11:47:11.252039+00:00",
+      "relevance_score": 39,
+      "deal_types": [
+        "降价/折扣",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Price Drop",
+        "API Deal"
+      ],
+      "products": [
+        "Claude"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "tags": [
+        "Claude",
+        "降价/折扣",
         "API优惠"
       ],
       "is_deal": true
@@ -6099,40 +6102,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1264115",
-      "source": "v2ex",
-      "subreddit": 1140,
-      "title": "[拼车] 美区自用 Gemini Ultra 5X 家庭组",
-      "body": "美区自用 **Gemini Ultra 5x 倍 Pro 额度）** 家庭组\r\n还有两个位置\r\n\r\n### 拼车信息\r\n- **地区与方式**：美区自用家庭组，拉你自己的 Google 账号入组（无需共享密码，隐私独立）\r\n\r\n- **上车要求**：自备美区 Google 账号，需确保近 12 个月内未加入或切换过其他家庭组，能正常接受家庭组邀请\r\n\r\n### 拼车规则\r\n- **合理使用**：官方暂不支持按成员单独管控额度，请大家自觉控制日常正常用量，谢绝超重度刷量或脚本跑量\r\n- **严格禁令**：**严禁反代**、严禁外借或二次共享车位，严禁任何违反 Google ToS 的操作\r\n- **退款说明**：个人原因跳车不退；非违规原因翻车按剩余天数比例退款（因个人违规或反代导致异常则不退）\r\n\r\n### 联系方式\r\n有意直接联系（备注 V2EX）：\r\n- TG：@cinematicio\r\n- 张小龙（Base64）：T2lvLWlj",
-      "url": "https://www.v2ex.com/t/1264115",
-      "author": "quanwei309",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-12T07:00:51",
-      "fetched_at": "2026-12-12T23:43:04.803619+00:00",
-      "relevance_score": 38,
-      "deal_types": [
-        "拼车/合租",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Group Buy",
-        "API Deal"
-      ],
-      "products": [
-        "Gemini"
-      ],
-      "companies": [
-        "Google"
-      ],
-      "tags": [
-        "Gemini",
-        "拼车/合租",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1264112",
       "source": "v2ex",
       "subreddit": 864,
@@ -6170,42 +6139,39 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1263674",
+      "id": "v2ex_1263485",
       "source": "v2ex",
-      "subreddit": 1140,
-      "title": "Claude、Gemini、Codex 三家拼车，199 起，有人一起吗",
-      "body": "自己用下来，Claude 写代码最稳，Gemini 长上下文便宜，Codex agent 编排顺手，三家全价开太贵了，我现在是跟几个朋友拼车用的：Claude Ultra 599/位/月 5 人车，Gemini Ultra 199/位/月 6 人车，Codex 199/位/月 8 人车。按月算，母号额度定期刷新，每人有限额，封号换号或退款。想一起的站内私信我聊聊。",
-      "url": "https://www.v2ex.com/t/1263674",
-      "author": "caoyifan9211",
+      "subreddit": 864,
+      "title": "ChatGPT Plus/Pro，Gemini 长期稳定充值，直充到你自己账户 ，质保 30 天(可开票)",
+      "body": "如果你正在找 ChatGPT Plus 充值、Pro(100 美金的 5x ，200 美金的 20x ，500 美金的 50x) 升级或会员续费，都可以来看看，可开发票🤔\r\n\r\n⚠️注意：美区、低价菲律宾区都有，已经帮 200+V 友续费了\r\n\r\nChatGPT Plus：128 元/月\r\nChatGPT Pro 5X：675 元/月 （现在是 10x 了，性价比最高）\r\nGemini Pro,Ultra 都有。\r\n✅网站：GPT 韩跑跑 AI 代充，  支持微信、支付宝付款🤔 ： https://gptpao.com \r\n\r\nPS：如需开票，先私聊哦，欢迎交流～\r\n\r\n网站还有蜘蛛侠宠物可以玩🤔\r\n\r\n ",
+      "url": "https://www.v2ex.com/t/1263485",
+      "author": "scsspy",
       "score": 0,
       "num_comments": 0,
-      "created_at": "2026-12-10T08:43:33",
-      "fetched_at": "2026-12-12T23:43:21.883295+00:00",
+      "created_at": "2026-12-10T00:47:22",
+      "fetched_at": "2026-12-13T11:47:08.672399+00:00",
       "relevance_score": 38,
       "deal_types": [
-        "拼车/合租",
-        "降价/折扣",
-        "API优惠"
+        "区域套利",
+        "降价/折扣"
       ],
       "deal_types_en": [
-        "Group Buy",
-        "Price Drop",
-        "API Deal"
+        "Regional Pricing",
+        "Price Drop"
       ],
       "products": [
-        "Claude",
-        "Gemini"
+        "Gemini",
+        "ChatGPT"
       ],
       "companies": [
-        "Anthropic",
+        "OpenAI",
         "Google"
       ],
       "tags": [
-        "Claude",
         "Gemini",
-        "拼车/合租",
-        "降价/折扣",
-        "API优惠"
+        "ChatGPT",
+        "区域套利",
+        "降价/折扣"
       ],
       "is_deal": true
     },
@@ -7203,7 +7169,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-12T12:23:20",
-      "fetched_at": "2026-12-12T23:43:02.655007+00:00",
+      "fetched_at": "2026-12-13T11:47:11.252036+00:00",
       "relevance_score": 37,
       "deal_types": [
         "免费/试用",
@@ -7240,7 +7206,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-11T04:43:54",
-      "fetched_at": "2026-12-12T23:43:02.655026+00:00",
+      "fetched_at": "2026-12-13T11:47:11.252058+00:00",
       "relevance_score": 37,
       "deal_types": [
         "优惠码",
@@ -8296,6 +8262,80 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1264115",
+      "source": "v2ex",
+      "subreddit": 1140,
+      "title": "[拼车] 美区自用 Gemini Ultra 5X 家庭组",
+      "body": "美区自用 **Gemini Ultra 5x 倍 Pro 额度）** 家庭组\r\n还有两个位置\r\n\r\n### 拼车信息\r\n- **地区与方式**：美区自用家庭组，拉你自己的 Google 账号入组（无需共享密码，隐私独立）\r\n\r\n- **上车要求**：自备美区 Google 账号，需确保近 12 个月内未加入或切换过其他家庭组，能正常接受家庭组邀请\r\n\r\n### 拼车规则\r\n- **合理使用**：官方暂不支持按成员单独管控额度，请大家自觉控制日常正常用量，谢绝超重度刷量或脚本跑量\r\n- **严格禁令**：**严禁反代**、严禁外借或二次共享车位，严禁任何违反 Google ToS 的操作\r\n- **退款说明**：个人原因跳车不退；非违规原因翻车按剩余天数比例退款（因个人违规或反代导致异常则不退）\r\n\r\n### 联系方式\r\n有意直接联系（备注 V2EX）：\r\n- TG：@cinematicio\r\n- 张小龙（Base64）：T2lvLWlj",
+      "url": "https://www.v2ex.com/t/1264115",
+      "author": "quanwei309",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-12T07:00:51",
+      "fetched_at": "2026-12-13T11:47:13.849775+00:00",
+      "relevance_score": 36,
+      "deal_types": [
+        "拼车/合租",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Group Buy",
+        "API Deal"
+      ],
+      "products": [
+        "Gemini"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "tags": [
+        "Gemini",
+        "拼车/合租",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1263674",
+      "source": "v2ex",
+      "subreddit": 1140,
+      "title": "Claude、Gemini、Codex 三家拼车，199 起，有人一起吗",
+      "body": "自己用下来，Claude 写代码最稳，Gemini 长上下文便宜，Codex agent 编排顺手，三家全价开太贵了，我现在是跟几个朋友拼车用的：Claude Ultra 599/位/月 5 人车，Gemini Ultra 199/位/月 6 人车，Codex 199/位/月 8 人车。按月算，母号额度定期刷新，每人有限额，封号换号或退款。想一起的站内私信我聊聊。",
+      "url": "https://www.v2ex.com/t/1263674",
+      "author": "caoyifan9211",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-10T08:43:33",
+      "fetched_at": "2026-12-13T11:47:33.671178+00:00",
+      "relevance_score": 36,
+      "deal_types": [
+        "拼车/合租",
+        "降价/折扣",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Group Buy",
+        "Price Drop",
+        "API Deal"
+      ],
+      "products": [
+        "Gemini",
+        "Claude"
+      ],
+      "companies": [
+        "Anthropic",
+        "Google"
+      ],
+      "tags": [
+        "Gemini",
+        "Claude",
+        "拼车/合租",
+        "降价/折扣",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1259544",
       "source": "v2ex",
       "subreddit": 864,
@@ -8389,7 +8429,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-12-12T23:43:19.883562+00:00",
+      "fetched_at": "2026-12-13T11:47:31.308704+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -9703,6 +9743,43 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1264311",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "[1213] GPT、Gemini 官方订阅代充 GPT PLUS ¥115 | 出协议（按次/源码）",
+      "body": "> ✅ **正规卡充** ｜ 🔒 **一卡一充** ｜ 🔄 **支持同卡续费**｜ **质保订阅不质保封号，可开票**\r\n\r\n| GPT 订阅等级 | 🇵🇭 菲律宾区 | 🇨🇱智利区\r\n| :---  | :---: |:---: |\r\n| **ChatGPT Plus** |  **¥115** |\r\n| **ChatGPT Pro 100** | - |**¥630**\r\n| **ChatGPT Pro 200** |  **¥1045** |\r\n| **ChatGPT Pro 500** |  - | **¥3100**\r\n\r\n[点我自助下单](https://kylo.cc/product/chatgpt?coupon=KYLO11)\r\n*Gemini 正价代充+服务费*",
+      "url": "https://www.v2ex.com/t/1264311",
+      "author": "Dream11",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-13T10:05:36",
+      "fetched_at": "2026-12-13T11:47:08.672357+00:00",
+      "relevance_score": 35,
+      "deal_types": [
+        "区域套利",
+        "优惠码"
+      ],
+      "deal_types_en": [
+        "Regional Pricing",
+        "Promo Code"
+      ],
+      "products": [
+        "Gemini",
+        "ChatGPT"
+      ],
+      "companies": [
+        "OpenAI",
+        "Google"
+      ],
+      "tags": [
+        "Gemini",
+        "ChatGPT",
+        "区域套利",
+        "优惠码"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1260474",
       "source": "v2ex",
       "subreddit": 864,
@@ -9793,7 +9870,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-22T03:10:22",
-      "fetched_at": "2026-12-12T23:43:09.204200+00:00",
+      "fetched_at": "2026-12-13T11:47:18.812162+00:00",
       "relevance_score": 35,
       "deal_types": [
         "区域套利",
@@ -11538,80 +11615,6 @@
         "ChatGPT",
         "区域套利",
         "免费/试用",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "hn_50168972",
-      "source": "hackernews",
-      "subreddit": "",
-      "title": "Hacking Anthropic For Free Unlimited Claude",
-      "body": "",
-      "url": "https://exploit.cat/posts/hacking-free-claude/",
-      "author": "ciarands",
-      "score": 9,
-      "num_comments": 3,
-      "created_at": "2026-10-20T16:35:28Z",
-      "fetched_at": "2026-10-21T09:09:08.742376+00:00",
-      "relevance_score": 34,
-      "deal_types": [
-        "免费/试用",
-        "薅羊毛/技巧"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "Workaround"
-      ],
-      "products": [
-        "Claude"
-      ],
-      "companies": [
-        "Anthropic"
-      ],
-      "tags": [
-        "Claude",
-        "免费/试用",
-        "薅羊毛/技巧"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1247911",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "[再次狂送 $15 满血 Claude Token，企业级中转站迎新] Xiu.AI 已全面支持 Claude Opus 5.5、GPT-6 Sol & Luna、DeepSeek-v4 等满血模型，企业级稳定保障！欢迎体验测试~",
-      "body": "大家好~\r\n\r\n## 我们是 Claude 封号率低到地板的 XiuAI 中转站 https://router.xiu.ai/zh\r\nXiuAI 是一家提供超高性价比且无比稳定的 Claude 、OpenAI 、DeepSeek 等 Token 企业级中转服务的专业公司，现已完整满血支持 Claude 、OpenAI 和 DeepSeek 全家桶，稳定、吞吐和防封率遥遥领先，已服务若干企业客户。\r\n\r\n## $15 Token 领取方式：\r\n### 1. 请先在此页面注册 [💎注册页面]( https://router.xiu.ai/sign-in)\r\n### 2. 请再回帖 [爷来试试]  \r\n### 3. 请再加 QQ 群 992323738 ，加群验证信息请填写您在第 1 步新注册的邮箱号\r\n\r\n### 即可获赠 $15 无任何限制的全模型体验密钥，客服将为您发送密钥信息~\r\n\r\n### 欢迎大家前来体验、挑刺、谈笑怒骂😘\r\n\r\n\r\n我们可开发票，有公司资质，安全稳定。\r\n\r\n同时本站客服服务优秀，在线时长感人，致力于高效解决您遇到的各类问题。\r\n\r\n欢迎大家测试体验，有任何问题",
-      "url": "https://www.v2ex.com/t/1247911",
-      "author": "harr999y",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-10-11T16:16:42",
-      "fetched_at": "2026-10-12T04:28:13.152474+00:00",
-      "relevance_score": 34,
-      "deal_types": [
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "Price Drop",
-        "API Deal"
-      ],
-      "products": [
-        "ChatGPT",
-        "Claude"
-      ],
-      "companies": [
-        "Anthropic",
-        "OpenAI"
-      ],
-      "tags": [
-        "ChatGPT",
-        "Claude",
-        "免费/试用",
-        "降价/折扣",
         "API优惠"
       ],
       "is_deal": true

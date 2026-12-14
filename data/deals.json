@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T03:20:29.740079+00:00",
+  "last_updated": "2026-12-14T20:29:13.156428+00:00",
   "total_deals": 300,
   "sources": {
     "v2ex": 287,
@@ -322,7 +322,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-09T02:36:58",
-      "fetched_at": "2026-12-14T03:18:14.428679+00:00",
+      "fetched_at": "2026-12-14T20:26:35.574606+00:00",
       "relevance_score": 66,
       "deal_types": [
         "拼车/合租",
@@ -337,22 +337,22 @@
         "Free/Trial"
       ],
       "products": [
-        "Claude",
-        "ChatGPT",
         "Cursor",
-        "Gemini"
+        "Claude",
+        "Gemini",
+        "ChatGPT"
       ],
       "companies": [
-        "Google",
+        "OpenAI",
         "Cursor",
-        "Anthropic",
-        "OpenAI"
+        "Google",
+        "Anthropic"
       ],
       "tags": [
-        "Claude",
-        "ChatGPT",
         "Cursor",
+        "Claude",
         "Gemini",
+        "ChatGPT",
         "拼车/合租",
         "学生/教育",
         "礼品卡",
@@ -1088,7 +1088,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-12-14T03:18:45.487240+00:00",
+      "fetched_at": "2026-12-14T20:27:07.283784+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -1109,8 +1109,8 @@
         "Copilot"
       ],
       "companies": [
-        "Cursor",
-        "Microsoft"
+        "Microsoft",
+        "Cursor"
       ],
       "tags": [
         "Cursor",
@@ -3617,7 +3617,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-01T07:31:57",
-      "fetched_at": "2026-12-14T03:18:39.020056+00:00",
+      "fetched_at": "2026-12-14T20:26:59.845101+00:00",
       "relevance_score": 43,
       "deal_types": [
         "免费/试用",
@@ -5403,7 +5403,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-12T06:49:53",
-      "fetched_at": "2026-12-14T03:18:16.680112+00:00",
+      "fetched_at": "2026-12-14T20:26:38.424400+00:00",
       "relevance_score": 39,
       "deal_types": [
         "降价/折扣",
@@ -6149,7 +6149,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-10T00:47:22",
-      "fetched_at": "2026-12-14T03:18:14.428671+00:00",
+      "fetched_at": "2026-12-14T20:26:35.574597+00:00",
       "relevance_score": 38,
       "deal_types": [
         "区域套利",
@@ -6160,16 +6160,16 @@
         "Price Drop"
       ],
       "products": [
-        "ChatGPT",
-        "Gemini"
+        "Gemini",
+        "ChatGPT"
       ],
       "companies": [
-        "Google",
-        "OpenAI"
+        "OpenAI",
+        "Google"
       ],
       "tags": [
-        "ChatGPT",
         "Gemini",
+        "ChatGPT",
         "区域套利",
         "降价/折扣"
       ],
@@ -7155,43 +7155,6 @@
         "区域套利",
         "礼品卡",
         "降价/折扣"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1263866",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "Claude 安全舱第二波公测，兑换码 FREE 送一个月 Pro：Claude 跑在你的服务器上，代码照样在本机",
-      "body": "各位 V 友好，我们是做 Claude 安全舱的。第二波公测开始了，这次送 300 个一个月的 Pro，**兑换码 FREE**，领法在文末。\r\n\r\n## 安全舱是什么\r\n\r\n一个 Claude Code 桌面客户端，Windows、macOS、Linux 都能用。它做的事情就一句话：**官方原版 Claude Code 跑在你的服务器上，读文件、改代码、跑命令都回到你电脑上执行。**\r\n\r\n这样两头都顾上了：Anthropic 看到的永远是那一台服务器，IP、时区、设备每天都一样；你这边项目不用搬，本机环境原样用。\r\n\r\n## 软件是怎么工作的\r\n\r\n整条链路分四段：**你的电脑 → 加密通道 → 你的服务器 → Anthropic**\r\n\r\n![运作逻辑]( )\r\n\r\n一轮对话是这样走的：\r\n\r\n1. 你在本机的安全舱里打开一个本地项目文件夹，输入需求\r\n2. 需求发到服务器上的官方 Claude Code，由它去和 Anthropic 通信、推理\r\n3. Claude 要读文件、搜代码、改代码、跑测试时，这个工具调用通过一条加密 SSH 通道（MCP）**回到你电脑上执行**，执",
-      "url": "https://www.v2ex.com/t/1263866",
-      "author": "AIMacMini",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-11T04:43:54",
-      "fetched_at": "2026-12-14T03:18:16.680126+00:00",
-      "relevance_score": 37,
-      "deal_types": [
-        "优惠码",
-        "礼品卡",
-        "免费/试用"
-      ],
-      "deal_types_en": [
-        "Promo Code",
-        "Gift Card",
-        "Free/Trial"
-      ],
-      "products": [
-        "Claude"
-      ],
-      "companies": [
-        "Anthropic"
-      ],
-      "tags": [
-        "Claude",
-        "优惠码",
-        "礼品卡",
-        "免费/试用"
       ],
       "is_deal": true
     },
@@ -8235,7 +8198,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-12T07:00:51",
-      "fetched_at": "2026-12-14T03:18:18.899271+00:00",
+      "fetched_at": "2026-12-14T20:26:41.215905+00:00",
       "relevance_score": 36,
       "deal_types": [
         "拼车/合租",
@@ -8392,7 +8355,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-12-14T03:18:39.020067+00:00",
+      "fetched_at": "2026-12-14T20:26:59.845124+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -9706,39 +9669,33 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1264311",
+      "id": "v2ex_1264631",
       "source": "v2ex",
-      "subreddit": 864,
-      "title": "[1213] GPT、Gemini 官方订阅代充 GPT PLUS ¥115 | 出协议（按次/源码）",
-      "body": "> ✅ **正规卡充** ｜ 🔒 **一卡一充** ｜ 🔄 **支持同卡续费**｜ **质保订阅不质保封号，可开票**\r\n\r\n| GPT 订阅等级 | 🇵🇭 菲律宾区 | 🇨🇱智利区\r\n| :---  | :---: |:---: |\r\n| **ChatGPT Plus** |  **¥115** |\r\n| **ChatGPT Pro 100** | - |**¥630**\r\n| **ChatGPT Pro 200** |  **¥1045** |\r\n| **ChatGPT Pro 500** |  - | **¥3100**\r\n\r\n[点我自助下单](https://kylo.cc/product/chatgpt?coupon=KYLO11)\r\n*Gemini 正价代充+服务费*",
-      "url": "https://www.v2ex.com/t/1264311",
-      "author": "Dream11",
+      "subreddit": 1140,
+      "title": "[拼车] 美区自用 Gemini Ultra 5X 家庭组（还剩 1 个位置）",
+      "body": "* 严格禁令：严禁反代、严禁外借或二次共享车位，严禁任何违反 Google ToS 的操作\r\n\r\n有意直接联系（备注 V2EX）：\r\n* TG：@cinematicio\r\n* 张小龙（Base64）：T2lvLWlj",
+      "url": "https://www.v2ex.com/t/1264631",
+      "author": "quanwei309",
       "score": 0,
       "num_comments": 0,
-      "created_at": "2026-12-13T10:05:36",
-      "fetched_at": "2026-12-14T03:18:14.428648+00:00",
+      "created_at": "2026-12-14T09:38:03",
+      "fetched_at": "2026-12-14T20:27:02.330187+00:00",
       "relevance_score": 35,
       "deal_types": [
-        "区域套利",
-        "优惠码"
+        "拼车/合租"
       ],
       "deal_types_en": [
-        "Regional Pricing",
-        "Promo Code"
+        "Group Buy"
       ],
       "products": [
-        "ChatGPT",
         "Gemini"
       ],
       "companies": [
-        "Google",
-        "OpenAI"
+        "Google"
       ],
       "tags": [
-        "ChatGPT",
         "Gemini",
-        "区域套利",
-        "优惠码"
+        "拼车/合租"
       ],
       "is_deal": true
     },
@@ -9753,7 +9710,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-12T12:23:20",
-      "fetched_at": "2026-12-14T03:18:16.680109+00:00",
+      "fetched_at": "2026-12-14T20:26:38.424397+00:00",
       "relevance_score": 35,
       "deal_types": [
         "免费/试用",
@@ -9776,6 +9733,43 @@
         "免费/试用",
         "降价/折扣",
         "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1263866",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "Claude 安全舱第二波公测，兑换码 FREE 送一个月 Pro：Claude 跑在你的服务器上，代码照样在本机",
+      "body": "各位 V 友好，我们是做 Claude 安全舱的。第二波公测开始了，这次送 300 个一个月的 Pro，**兑换码 FREE**，领法在文末。\r\n\r\n## 安全舱是什么\r\n\r\n一个 Claude Code 桌面客户端，Windows、macOS、Linux 都能用。它做的事情就一句话：**官方原版 Claude Code 跑在你的服务器上，读文件、改代码、跑命令都回到你电脑上执行。**\r\n\r\n这样两头都顾上了：Anthropic 看到的永远是那一台服务器，IP、时区、设备每天都一样；你这边项目不用搬，本机环境原样用。\r\n\r\n## 软件是怎么工作的\r\n\r\n整条链路分四段：**你的电脑 → 加密通道 → 你的服务器 → Anthropic**\r\n\r\n![运作逻辑]( )\r\n\r\n一轮对话是这样走的：\r\n\r\n1. 你在本机的安全舱里打开一个本地项目文件夹，输入需求\r\n2. 需求发到服务器上的官方 Claude Code，由它去和 Anthropic 通信、推理\r\n3. Claude 要读文件、搜代码、改代码、跑测试时，这个工具调用通过一条加密 SSH 通道（MCP）**回到你电脑上执行**，执",
+      "url": "https://www.v2ex.com/t/1263866",
+      "author": "AIMacMini",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-11T04:43:54",
+      "fetched_at": "2026-12-14T20:26:38.424419+00:00",
+      "relevance_score": 35,
+      "deal_types": [
+        "优惠码",
+        "礼品卡",
+        "免费/试用"
+      ],
+      "deal_types_en": [
+        "Promo Code",
+        "Gift Card",
+        "Free/Trial"
+      ],
+      "products": [
+        "Claude"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "tags": [
+        "Claude",
+        "优惠码",
+        "礼品卡",
+        "免费/试用"
       ],
       "is_deal": true
     },
@@ -9870,7 +9864,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-22T03:10:22",
-      "fetched_at": "2026-12-14T03:18:23.938087+00:00",
+      "fetched_at": "2026-12-14T20:26:46.333092+00:00",
       "relevance_score": 35,
       "deal_types": [
         "区域套利",
@@ -11059,6 +11053,43 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1264527",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "回帖 + 加群送$18 额度，Claude Code/Codex 改个地址就能用，GPT 低至官方 1.35 折 | 元启 AI",
+      "body": "各位 V 友好，我们是元启 AI（yqiai.ai）团队，做 AI 大模型 api 中转的，这次发帖推广：回帖送 $8，加群再送 $10，一共 $18。欢迎来试、来挑刺。\r\n活动时间：帖子还在，活动就一直有效。\r\n🎁 福利\r\n\r\n福利\t\t额度\t\t怎么领\r\n回帖送\t\t$8\t\t在本帖回帖注册邮箱前缀即可领取，或者用户名（注册后右上角个人资料里编辑）\r\n加群送\t\t$10\t\t站点右上角 [客服] 按钮点开，扫码进群发「注册账号 + 领额度」\r\n\r\n步骤：在 yqiai.ai 注册账号。\r\n在本帖回帖注册邮箱前缀即可领取，或者用户名（注册后右上角个人资料里编辑）。\r\n加 QQ 群 1036990067，按上表发送信息，核对后发放。两份可以一起领。\r\n说明：\r\n每个 V2EX 账号、每个元启 AI 账号，每份福利各限领 1 次。\r\n赠送额度直接计入控制台余额，没有有效期，可用于所有按量分组，不能用来买套餐，也不能退款。\r\n请不要在回帖里写注册邮箱或手机号，进群后再发。\r\n\r\n元启 AI 是什么？\r\n\r\n元启 AI 是一个 AI 大模型 API 聚合和转发平台。注册后拿到一个 Key，就能调用多家模",
+      "url": "https://www.v2ex.com/t/1264527",
+      "author": "chaled",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-14T05:53:53",
+      "fetched_at": "2026-12-14T20:27:17.637954+00:00",
+      "relevance_score": 34,
+      "deal_types": [
+        "拼车/合租",
+        "免费/试用",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Group Buy",
+        "Free/Trial",
+        "API Deal"
+      ],
+      "products": [
+        "Claude"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "tags": [
+        "Claude",
+        "拼车/合租",
+        "免费/试用",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1263999",
       "source": "v2ex",
       "subreddit": 864,
@@ -11576,46 +11607,6 @@
         "ChatGPT",
         "优惠码",
         "降价/折扣"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1251299",
-      "source": "v2ex",
-      "subreddit": 17,
-      "title": "做了个 Mac 小工具，在屏幕边上看 Codex / Claude Code 还剩多少额度",
-      "body": "平时 Codex 和 Claude Code 都在用，每次想看还剩多少额度都得点开页面,很不方便.\r\n\r\nEdgeQuota 贴在 Mac 屏幕边上。Codex 或 Claude Code 开始干活时它自己滑出来，干完自动收起。能看到：\r\n\r\n- 5 小时额度和每周额度，还剩多少、几点重置\r\n- 正在跑的会话，哪个在等你确认\r\n\r\nCodex 用的是官方 Codex ，Claude 走 Claude Code 自带的状态栏和 hooks 。不要密码，不读浏览器 cookie ，也没有我自己的服务器。\r\n\r\n![](  )\r\n\r\n\r\n几点说明：\r\n- **国区 App Store 搜不到**，目前没上架中国大陆区，要用美区、港区、台区等外区 Apple ID 下载\r\n- 目前支持 Apple 芯片的 Mac ，macOS 13 以上\r\n- Claude Code 要 2.1.268 以上； Codex 第一次登录要在 ChatGPT 安全设置里打开「设备代码登录」，app 里有指引\r\n- 免费试用 7 天，之后一次买断 $4.99 ，没有订阅\r\n\r\n\r\nApp Store： https:",
-      "url": "https://www.v2ex.com/t/1251299",
-      "author": "kunc345",
-      "score": 0,
-      "num_comments": 2,
-      "created_at": "2026-10-23T08:02:54",
-      "fetched_at": "2026-10-25T03:19:06.915451+00:00",
-      "relevance_score": 34,
-      "deal_types": [
-        "区域套利",
-        "免费/试用",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Regional Pricing",
-        "Free/Trial",
-        "API Deal"
-      ],
-      "products": [
-        "Claude",
-        "ChatGPT"
-      ],
-      "companies": [
-        "OpenAI",
-        "Anthropic"
-      ],
-      "tags": [
-        "Claude",
-        "ChatGPT",
-        "区域套利",
-        "免费/试用",
-        "API优惠"
       ],
       "is_deal": true
     }

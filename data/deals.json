@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T10:30:33.981836+00:00",
+  "last_updated": "2026-12-18T17:27:51.528865+00:00",
   "total_deals": 300,
   "sources": {
     "v2ex": 286,
@@ -322,7 +322,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-09T02:36:58",
-      "fetched_at": "2026-12-18T10:28:22.020347+00:00",
+      "fetched_at": "2026-12-18T17:25:53.210248+00:00",
       "relevance_score": 65,
       "deal_types": [
         "拼车/合租",
@@ -338,21 +338,21 @@
       ],
       "products": [
         "Gemini",
-        "ChatGPT",
         "Claude",
-        "Cursor"
+        "Cursor",
+        "ChatGPT"
       ],
       "companies": [
         "Google",
         "OpenAI",
-        "Cursor",
-        "Anthropic"
+        "Anthropic",
+        "Cursor"
       ],
       "tags": [
         "Gemini",
-        "ChatGPT",
         "Claude",
         "Cursor",
+        "ChatGPT",
         "拼车/合租",
         "学生/教育",
         "礼品卡",
@@ -1088,7 +1088,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-12-18T10:28:24.432938+00:00",
+      "fetched_at": "2026-12-18T17:25:56.436324+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -1240,55 +1240,6 @@
         "Gemini",
         "学生/教育",
         "免费/试用"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1265004",
-      "source": "v2ex",
-      "subreddit": 148,
-      "title": "ChatGPT / Claude / Gemini / Grok 官充与企业批量采购：满 5 个支持对公开电子普票，支持先买 2–3 个试单",
-      "body": "做 AI 会员代充和企业批量采购，最近把 Gemini 和 Grok 价格调低了一波，同时整理好了小公司对公付款与开国内电子普票的流程，发一帖透明说明下当前价格和边界（老号自营，游客免注册查单）。\r\n\r\n 一、12 月 15 日调整后的在售参考价（月卡）\r\n- ChatGPT：Plus 菲区原号自动发卡 ¥128（仅限 Free 号，1 分钟自助兑换）/ Plus iOS 续费 ¥148 / Plus 菲区半价成品号 ¥88；Pro 100（5X）菲区 ¥680 / Pro 200（10X）菲区 ¥1150\r\n- Claude：Pro 老号 SK 代充 ¥158（须 2026-09-15 前无逾期老号，仅私聊提供 sk-ant-sid 开头 sessionKey，不收密码）；免 KYC 独享成品号 Pro ¥349 / Max 5x ¥1357 / Max 20x ¥2480\r\n- Gemini（Google AI，个人免费主号官充，非家庭组拼车）：Plus ¥58（400 GB）/ Pro ¥138（5 TB + Neon）/ Ultra 5x ¥689 / Ultra 20x ¥1",
-      "url": "https://www.v2ex.com/t/1265004",
-      "author": "yjjy1826",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-15T14:16:31",
-      "fetched_at": "2026-12-18T10:27:55.807040+00:00",
-      "relevance_score": 51,
-      "deal_types": [
-        "拼车/合租",
-        "礼品卡",
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Group Buy",
-        "Gift Card",
-        "Free/Trial",
-        "Price Drop",
-        "API Deal"
-      ],
-      "products": [
-        "Gemini",
-        "ChatGPT",
-        "Claude"
-      ],
-      "companies": [
-        "Google",
-        "OpenAI",
-        "Anthropic"
-      ],
-      "tags": [
-        "Gemini",
-        "ChatGPT",
-        "Claude",
-        "拼车/合租",
-        "礼品卡",
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
       ],
       "is_deal": true
     },
@@ -1616,6 +1567,55 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1265004",
+      "source": "v2ex",
+      "subreddit": 148,
+      "title": "ChatGPT / Claude / Gemini / Grok 官充与企业批量采购：满 5 个支持对公开电子普票，支持先买 2–3 个试单",
+      "body": "做 AI 会员代充和企业批量采购，最近把 Gemini 和 Grok 价格调低了一波，同时整理好了小公司对公付款与开国内电子普票的流程，发一帖透明说明下当前价格和边界（老号自营，游客免注册查单）。\r\n\r\n 一、12 月 15 日调整后的在售参考价（月卡）\r\n- ChatGPT：Plus 菲区原号自动发卡 ¥128（仅限 Free 号，1 分钟自助兑换）/ Plus iOS 续费 ¥148 / Plus 菲区半价成品号 ¥88；Pro 100（5X）菲区 ¥680 / Pro 200（10X）菲区 ¥1150\r\n- Claude：Pro 老号 SK 代充 ¥158（须 2026-09-15 前无逾期老号，仅私聊提供 sk-ant-sid 开头 sessionKey，不收密码）；免 KYC 独享成品号 Pro ¥349 / Max 5x ¥1357 / Max 20x ¥2480\r\n- Gemini（Google AI，个人免费主号官充，非家庭组拼车）：Plus ¥58（400 GB）/ Pro ¥138（5 TB + Neon）/ Ultra 5x ¥689 / Ultra 20x ¥1",
+      "url": "https://www.v2ex.com/t/1265004",
+      "author": "yjjy1826",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-15T14:16:31",
+      "fetched_at": "2026-12-18T17:25:24.542990+00:00",
+      "relevance_score": 49,
+      "deal_types": [
+        "拼车/合租",
+        "礼品卡",
+        "免费/试用",
+        "降价/折扣",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Group Buy",
+        "Gift Card",
+        "Free/Trial",
+        "Price Drop",
+        "API Deal"
+      ],
+      "products": [
+        "Gemini",
+        "Claude",
+        "ChatGPT"
+      ],
+      "companies": [
+        "Google",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "tags": [
+        "Gemini",
+        "Claude",
+        "ChatGPT",
+        "拼车/合租",
+        "礼品卡",
+        "免费/试用",
+        "降价/折扣",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1256217",
       "source": "v2ex",
       "subreddit": 864,
@@ -1655,49 +1655,6 @@
         "免费/试用",
         "降价/折扣",
         "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1264985",
-      "source": "v2ex",
-      "subreddit": 300,
-      "title": "最近经常有人问 ChatGPT / Claude / Gemini 去哪充划算，我做了一个纯比价表：**aidingyue.cc**",
-      "body": "每次续费 ChatGPT Plus、Claude Pro/Max 或者 Gemini，最烦的其实不是贵几块钱，而是信息太碎：\r\n\r\n- 同一个套餐，不同发卡站差价能差出一截；\r\n- 点进去才发现有的要交 Session，有的只支持新号、不支持续费；\r\n- 还有的标个低价其实是“补差升级”或“掉订阅无售后”，付款前不细看很容易踩坑。\r\n\r\n所以做了个简单的比价站：**aidingyue.cc**（AI 订阅比价）\r\n\r\n目前整理了 **49 家商家的 500+ 条在售报价**，覆盖 ChatGPT（Go / Plus / Pro / Codex）、Claude（Pro / Max）、Gemini、Grok、Cursor、Suno 等。\r\n\r\n几个核心功能：\r\n\r\n1. **按条件直筛**：选产品、套餐、交付形态（本人账号代付 / 卡密代充 / 成品号）和支付方式（支付宝 / 微信 / USDT / 银行卡），默认按价格从低到高排。\r\n2. **把隐形条件摊开**：每条报价展开直接看所需资料（要不要 Session）、购买资格（新购/续费/补差）、费用提示和售后范围，最后跳去商家原页核对。",
-      "url": "https://www.v2ex.com/t/1264985",
-      "author": "mtf",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-15T12:23:30",
-      "fetched_at": "2026-12-18T10:27:55.807042+00:00",
-      "relevance_score": 48,
-      "deal_types": [
-        "礼品卡",
-        "降价/折扣"
-      ],
-      "deal_types_en": [
-        "Gift Card",
-        "Price Drop"
-      ],
-      "products": [
-        "Gemini",
-        "ChatGPT",
-        "Claude",
-        "Cursor"
-      ],
-      "companies": [
-        "Google",
-        "OpenAI",
-        "Cursor",
-        "Anthropic"
-      ],
-      "tags": [
-        "Gemini",
-        "ChatGPT",
-        "Claude",
-        "Cursor",
-        "礼品卡",
-        "降价/折扣"
       ],
       "is_deal": true
     },
@@ -2320,6 +2277,49 @@
         "拼车/合租",
         "免费/试用",
         "薅羊毛/技巧"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1264985",
+      "source": "v2ex",
+      "subreddit": 300,
+      "title": "最近经常有人问 ChatGPT / Claude / Gemini 去哪充划算，我做了一个纯比价表：**aidingyue.cc**",
+      "body": "每次续费 ChatGPT Plus、Claude Pro/Max 或者 Gemini，最烦的其实不是贵几块钱，而是信息太碎：\r\n\r\n- 同一个套餐，不同发卡站差价能差出一截；\r\n- 点进去才发现有的要交 Session，有的只支持新号、不支持续费；\r\n- 还有的标个低价其实是“补差升级”或“掉订阅无售后”，付款前不细看很容易踩坑。\r\n\r\n所以做了个简单的比价站：**aidingyue.cc**（AI 订阅比价）\r\n\r\n目前整理了 **49 家商家的 500+ 条在售报价**，覆盖 ChatGPT（Go / Plus / Pro / Codex）、Claude（Pro / Max）、Gemini、Grok、Cursor、Suno 等。\r\n\r\n几个核心功能：\r\n\r\n1. **按条件直筛**：选产品、套餐、交付形态（本人账号代付 / 卡密代充 / 成品号）和支付方式（支付宝 / 微信 / USDT / 银行卡），默认按价格从低到高排。\r\n2. **把隐形条件摊开**：每条报价展开直接看所需资料（要不要 Session）、购买资格（新购/续费/补差）、费用提示和售后范围，最后跳去商家原页核对。",
+      "url": "https://www.v2ex.com/t/1264985",
+      "author": "mtf",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-15T12:23:30",
+      "fetched_at": "2026-12-18T17:25:24.542992+00:00",
+      "relevance_score": 46,
+      "deal_types": [
+        "礼品卡",
+        "降价/折扣"
+      ],
+      "deal_types_en": [
+        "Gift Card",
+        "Price Drop"
+      ],
+      "products": [
+        "Gemini",
+        "Claude",
+        "Cursor",
+        "ChatGPT"
+      ],
+      "companies": [
+        "Google",
+        "OpenAI",
+        "Anthropic",
+        "Cursor"
+      ],
+      "tags": [
+        "Gemini",
+        "Claude",
+        "Cursor",
+        "ChatGPT",
+        "礼品卡",
+        "降价/折扣"
       ],
       "is_deal": true
     },
@@ -3706,7 +3706,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-16T02:22:10",
-      "fetched_at": "2026-12-18T10:27:55.807037+00:00",
+      "fetched_at": "2026-12-18T17:25:24.542988+00:00",
       "relevance_score": 43,
       "deal_types": [
         "拼车/合租",
@@ -3718,8 +3718,8 @@
       ],
       "products": [
         "Gemini",
-        "ChatGPT",
-        "Claude"
+        "Claude",
+        "ChatGPT"
       ],
       "companies": [
         "Google",
@@ -3728,8 +3728,8 @@
       ],
       "tags": [
         "Gemini",
-        "ChatGPT",
         "Claude",
+        "ChatGPT",
         "拼车/合租",
         "薅羊毛/技巧"
       ],
@@ -3820,7 +3820,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-01T07:31:57",
-      "fetched_at": "2026-12-18T10:28:17.552083+00:00",
+      "fetched_at": "2026-12-18T17:25:48.496524+00:00",
       "relevance_score": 43,
       "deal_types": [
         "免费/试用",
@@ -4778,7 +4778,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-15T03:53:49",
-      "fetched_at": "2026-12-18T10:27:55.807051+00:00",
+      "fetched_at": "2026-12-18T17:25:24.543001+00:00",
       "relevance_score": 41,
       "deal_types": [
         "免费/试用",
@@ -4789,19 +4789,19 @@
         "API Deal"
       ],
       "products": [
-        "ChatGPT",
         "Claude",
-        "Cursor"
+        "Cursor",
+        "ChatGPT"
       ],
       "companies": [
         "OpenAI",
-        "Cursor",
-        "Anthropic"
+        "Anthropic",
+        "Cursor"
       ],
       "tags": [
-        "ChatGPT",
         "Claude",
         "Cursor",
+        "ChatGPT",
         "免费/试用",
         "API优惠"
       ],
@@ -4972,7 +4972,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-17T10:24:20",
-      "fetched_at": "2026-12-18T10:27:58.394703+00:00",
+      "fetched_at": "2026-12-18T17:25:26.695246+00:00",
       "relevance_score": 40,
       "deal_types": [
         "优惠码",
@@ -4988,8 +4988,8 @@
       ],
       "products": [
         "Gemini",
-        "ChatGPT",
-        "Claude"
+        "Claude",
+        "ChatGPT"
       ],
       "companies": [
         "Google",
@@ -4998,8 +4998,8 @@
       ],
       "tags": [
         "Gemini",
-        "ChatGPT",
         "Claude",
+        "ChatGPT",
         "优惠码",
         "免费/试用",
         "降价/折扣",
@@ -7387,7 +7387,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-17T02:27:57",
-      "fetched_at": "2026-12-18T10:27:58.394722+00:00",
+      "fetched_at": "2026-12-18T17:25:26.695258+00:00",
       "relevance_score": 37,
       "deal_types": [
         "拼车/合租",
@@ -7424,7 +7424,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-12T06:49:53",
-      "fetched_at": "2026-12-18T10:28:42.304814+00:00",
+      "fetched_at": "2026-12-18T17:26:17.208048+00:00",
       "relevance_score": 37,
       "deal_types": [
         "降价/折扣",
@@ -8514,6 +8514,46 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1265750",
+      "source": "v2ex",
+      "subreddit": "programmer",
+      "title": "手头 Claude Ultra / Google Ultra / ChatGPT 周期末尾常有富余额度，免费帮 V 友的开源项目修 Bug / 提 PR",
+      "body": "开了 Claude Ultra、Google Ultra 和 ChatGPT 几个订阅，平时重度写代码，但到了每个周期最后几天还是经常用不完，过期清零挺可惜的。\r\n\r\n与其浪费，不如把这些富余额度回馈给开源社区。如果你正在维护开源项目，有积压的缺陷、缺单元测试、难定位的 Bug 或者希望做一次深度排查 / Code Review，欢迎直接在回复里留下：\r\n\r\n1. GitHub 仓库链接\r\n2. 具体诉求（例如：某个 Issue/Bug 复现方式、想补哪个模块的测试、需要排查什么性能/内存问题等）\r\n\r\n几点边界提前说明，省得耽误彼此时间：\r\n- 仅限公开开源项目，不接闭源或商业外包；\r\n- 诉求请尽量具体、有明确验收标准（不接「从 0 帮我写个完整项目」这类开放式大工程）；\r\n- 我会持续关注本帖，按顺序拉代码到本地，尽量跑通测试后再提 PR 或提交详细的 Issue 排查报告，不水 PR。\r\n\r\n平时一个人维护开源项目挺累的，能帮 V 友分担点杂活顺便交流下代码挺好。有需要的直接跟帖，处理完我会回帖贴出 PR / Issue 链接。",
+      "url": "https://www.v2ex.com/t/1265750",
+      "author": "heyzen",
+      "score": 0,
+      "num_comments": 13,
+      "created_at": "2026-12-18T08:58:21+00:00",
+      "fetched_at": "2026-12-18T17:25:20.380994+00:00",
+      "relevance_score": 36,
+      "deal_types": [
+        "免费/试用",
+        "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Free/Trial",
+        "Workaround",
+        "API Deal"
+      ],
+      "products": [
+        "Claude",
+        "ChatGPT"
+      ],
+      "companies": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "tags": [
+        "Claude",
+        "ChatGPT",
+        "免费/试用",
+        "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1263674",
       "source": "v2ex",
       "subreddit": 1140,
@@ -8647,7 +8687,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-12-18T10:28:24.432934+00:00",
+      "fetched_at": "2026-12-18T17:25:56.436321+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -9956,46 +9996,6 @@
         "Cursor",
         "拼车/合租",
         "降价/折扣",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1265750",
-      "source": "v2ex",
-      "subreddit": "programmer",
-      "title": "手头 Claude Ultra / Google Ultra / ChatGPT 周期末尾常有富余额度，免费帮 V 友的开源项目修 Bug / 提 PR",
-      "body": "开了 Claude Ultra、Google Ultra 和 ChatGPT 几个订阅，平时重度写代码，但到了每个周期最后几天还是经常用不完，过期清零挺可惜的。\r\n\r\n与其浪费，不如把这些富余额度回馈给开源社区。如果你正在维护开源项目，有积压的缺陷、缺单元测试、难定位的 Bug 或者希望做一次深度排查 / Code Review，欢迎直接在回复里留下：\r\n\r\n1. GitHub 仓库链接\r\n2. 具体诉求（例如：某个 Issue/Bug 复现方式、想补哪个模块的测试、需要排查什么性能/内存问题等）\r\n\r\n几点边界提前说明，省得耽误彼此时间：\r\n- 仅限公开开源项目，不接闭源或商业外包；\r\n- 诉求请尽量具体、有明确验收标准（不接「从 0 帮我写个完整项目」这类开放式大工程）；\r\n- 我会持续关注本帖，按顺序拉代码到本地，尽量跑通测试后再提 PR 或提交详细的 Issue 排查报告，不水 PR。\r\n\r\n平时一个人维护开源项目挺累的，能帮 V 友分担点杂活顺便交流下代码挺好。有需要的直接跟帖，处理完我会回帖贴出 PR / Issue 链接。",
-      "url": "https://www.v2ex.com/t/1265750",
-      "author": "heyzen",
-      "score": 0,
-      "num_comments": 1,
-      "created_at": "2026-12-18T08:58:21+00:00",
-      "fetched_at": "2026-12-18T10:27:51.740843+00:00",
-      "relevance_score": 35,
-      "deal_types": [
-        "免费/试用",
-        "薅羊毛/技巧",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "Workaround",
-        "API Deal"
-      ],
-      "products": [
-        "ChatGPT",
-        "Claude"
-      ],
-      "companies": [
-        "OpenAI",
-        "Anthropic"
-      ],
-      "tags": [
-        "ChatGPT",
-        "Claude",
-        "免费/试用",
-        "薅羊毛/技巧",
         "API优惠"
       ],
       "is_deal": true
@@ -11580,7 +11580,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-17T02:41:40",
-      "fetched_at": "2026-12-18T10:28:00.795985+00:00",
+      "fetched_at": "2026-12-18T17:25:28.628819+00:00",
       "relevance_score": 33,
       "deal_types": [
         "拼车/合租"
@@ -11611,7 +11611,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-16T16:02:57",
-      "fetched_at": "2026-12-18T10:28:19.918685+00:00",
+      "fetched_at": "2026-12-18T17:25:51.103792+00:00",
       "relevance_score": 33,
       "deal_types": [
         "拼车/合租",

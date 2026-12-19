@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T23:24:02.909264+00:00",
+  "last_updated": "2026-12-19T03:59:09.488199+00:00",
   "total_deals": 300,
   "sources": {
     "v2ex": 286,
@@ -322,7 +322,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-09T02:36:58",
-      "fetched_at": "2026-12-18T23:21:59.467078+00:00",
+      "fetched_at": "2026-12-19T03:57:16.266962+00:00",
       "relevance_score": 65,
       "deal_types": [
         "拼车/合租",
@@ -337,22 +337,22 @@
         "Free/Trial"
       ],
       "products": [
-        "Gemini",
-        "ChatGPT",
-        "Cursor",
-        "Claude"
-      ],
-      "companies": [
-        "Google",
-        "Cursor",
-        "Anthropic",
-        "OpenAI"
-      ],
-      "tags": [
-        "Gemini",
-        "ChatGPT",
         "Cursor",
         "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "companies": [
+        "Anthropic",
+        "OpenAI",
+        "Cursor",
+        "Google"
+      ],
+      "tags": [
+        "Cursor",
+        "Claude",
+        "ChatGPT",
+        "Gemini",
         "拼车/合租",
         "学生/教育",
         "礼品卡",
@@ -1088,7 +1088,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-12-18T23:22:01.698991+00:00",
+      "fetched_at": "2026-12-19T03:57:20.241860+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -1105,16 +1105,16 @@
         "API Deal"
       ],
       "products": [
-        "Cursor",
-        "Copilot"
-      ],
-      "companies": [
-        "Microsoft",
+        "Copilot",
         "Cursor"
       ],
-      "tags": [
+      "companies": [
         "Cursor",
+        "Microsoft"
+      ],
+      "tags": [
         "Copilot",
+        "Cursor",
         "拼车/合租",
         "学生/教育",
         "免费/试用",
@@ -1577,7 +1577,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-15T14:16:31",
-      "fetched_at": "2026-12-18T23:21:35.495854+00:00",
+      "fetched_at": "2026-12-19T03:56:41.367915+00:00",
       "relevance_score": 49,
       "deal_types": [
         "拼车/合租",
@@ -1594,19 +1594,19 @@
         "API Deal"
       ],
       "products": [
-        "Gemini",
+        "Claude",
         "ChatGPT",
-        "Claude"
+        "Gemini"
       ],
       "companies": [
-        "Google",
         "Anthropic",
-        "OpenAI"
+        "OpenAI",
+        "Google"
       ],
       "tags": [
-        "Gemini",
-        "ChatGPT",
         "Claude",
+        "ChatGPT",
+        "Gemini",
         "拼车/合租",
         "礼品卡",
         "免费/试用",
@@ -2281,6 +2281,40 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1265849",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "出美区 ChatGPT 礼品卡，$20 / $25 / $50，¥155 起，美国本地采购，自行兑换",
+      "body": "大家好，我是程序员，目前在美国工作生活，平时也用 ChatGPT 和 Codex。最近看到不少 V 友在找礼品卡，我之前在 Best Buy 买过一张 $50 的，朋友已经成功兑换。现在想做点小生意，赚一点采购和服务的差价。\r\n\r\n**价格（人民币）**\r\n\r\n- $20 面额，155 元\r\n- $25 面额，189 元\r\n- $50 面额，375 元\r\n\r\n**联系方式和交易方式**\r\n\r\n请发邮件到 <luanjiwu5@163.com>，写明需要的面额和数量。也欢迎有补货需求的商家联系。\r\n\r\n我先确认库存、总价和发货时间，有货再收款，不收定金。支付宝、微信都可以。买家付款后，我核实到账，再通过邮件单独发送兑换码（PIN）。可提供隐去敏感信息的采购凭证。\r\n\r\n请自己在 [ChatGPT 官网](https://chatgpt.com/redeem) 兑换。我不会索要账号密码、Cookie、Session 或验证码。请勿在回帖里公开个人信息或卡密。\r\n\r\n**买之前请先确认**\r\n\r\n- 按 [OpenAI 兑换说明](https://help.openai.com/en/art",
+      "url": "https://www.v2ex.com/t/1265849",
+      "author": "lyle5",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-19T00:24:48",
+      "fetched_at": "2026-12-19T03:56:50.167747+00:00",
+      "relevance_score": 46,
+      "deal_types": [
+        "优惠码",
+        "礼品卡"
+      ],
+      "deal_types_en": [
+        "Promo Code",
+        "Gift Card"
+      ],
+      "products": [
+        "ChatGPT"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ChatGPT",
+        "优惠码",
+        "礼品卡"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1264985",
       "source": "v2ex",
       "subreddit": 300,
@@ -2291,7 +2325,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-15T12:23:30",
-      "fetched_at": "2026-12-18T23:21:35.495857+00:00",
+      "fetched_at": "2026-12-19T03:56:41.367921+00:00",
       "relevance_score": 46,
       "deal_types": [
         "礼品卡",
@@ -2302,22 +2336,22 @@
         "Price Drop"
       ],
       "products": [
-        "Gemini",
-        "ChatGPT",
-        "Cursor",
-        "Claude"
-      ],
-      "companies": [
-        "Google",
-        "Cursor",
-        "Anthropic",
-        "OpenAI"
-      ],
-      "tags": [
-        "Gemini",
-        "ChatGPT",
         "Cursor",
         "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "companies": [
+        "Anthropic",
+        "OpenAI",
+        "Cursor",
+        "Google"
+      ],
+      "tags": [
+        "Cursor",
+        "Claude",
+        "ChatGPT",
+        "Gemini",
         "礼品卡",
         "降价/折扣"
       ],
@@ -3696,46 +3730,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1265074",
-      "source": "v2ex",
-      "subreddit": 1140,
-      "title": "年底首单券还剩半个月，Plus / Gemini / Claude / Ultra 车位都在",
-      "body": "我是店主，来报个年底进度：新客首单活动到 12 月 31 日结束，还剩半个月。满 100 用 FIRST15 减 15，满 300 用 FIRST40 减 40，仅限新客首次，老客户用不了，丑话说前面。\r\n\r\n主力款现价：ChatGPT Plus 直充 138、Gemini Pro 代充 158、Claude Pro 159、Gemini Ultra 5x 车位 309 / 20x 车位 419。付款自动确认、人工快速交付，质保口径写在商品页，掉订阅怎么处理都写死了，不口头画饼。\r\n\r\n代充、成品号、车位有什么区别，我写了篇教程放店里：ernestai.top/guides/ ，买之前先看，能少交学费。\r\n\r\n店：ernestai.top，客服 TG @ernestai_support_bot（9:00–22:00）。有问题直接问，我是店主。\r\n\r\nTelegram 找群工具顺手推一下：快搜 https://t.me/kuai?start=a_3G3C2E4",
-      "url": "https://www.v2ex.com/t/1265074",
-      "author": "lcc142625",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-16T02:22:10",
-      "fetched_at": "2026-12-18T23:21:35.495848+00:00",
-      "relevance_score": 43,
-      "deal_types": [
-        "拼车/合租",
-        "薅羊毛/技巧"
-      ],
-      "deal_types_en": [
-        "Group Buy",
-        "Workaround"
-      ],
-      "products": [
-        "Gemini",
-        "ChatGPT",
-        "Claude"
-      ],
-      "companies": [
-        "Google",
-        "Anthropic",
-        "OpenAI"
-      ],
-      "tags": [
-        "Gemini",
-        "ChatGPT",
-        "Claude",
-        "拼车/合租",
-        "薅羊毛/技巧"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1264926",
       "source": "v2ex",
       "subreddit": 69,
@@ -3820,7 +3814,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-01T07:31:57",
-      "fetched_at": "2026-12-18T23:21:55.196603+00:00",
+      "fetched_at": "2026-12-19T03:57:10.439493+00:00",
       "relevance_score": 43,
       "deal_types": [
         "免费/试用",
@@ -3833,16 +3827,16 @@
         "API Deal"
       ],
       "products": [
-        "Gemini",
-        "Claude"
+        "Claude",
+        "Gemini"
       ],
       "companies": [
-        "Google",
-        "Anthropic"
+        "Anthropic",
+        "Google"
       ],
       "tags": [
-        "Gemini",
         "Claude",
+        "Gemini",
         "免费/试用",
         "薅羊毛/技巧",
         "API优惠"
@@ -4768,6 +4762,46 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1265074",
+      "source": "v2ex",
+      "subreddit": 1140,
+      "title": "年底首单券还剩半个月，Plus / Gemini / Claude / Ultra 车位都在",
+      "body": "我是店主，来报个年底进度：新客首单活动到 12 月 31 日结束，还剩半个月。满 100 用 FIRST15 减 15，满 300 用 FIRST40 减 40，仅限新客首次，老客户用不了，丑话说前面。\r\n\r\n主力款现价：ChatGPT Plus 直充 138、Gemini Pro 代充 158、Claude Pro 159、Gemini Ultra 5x 车位 309 / 20x 车位 419。付款自动确认、人工快速交付，质保口径写在商品页，掉订阅怎么处理都写死了，不口头画饼。\r\n\r\n代充、成品号、车位有什么区别，我写了篇教程放店里：ernestai.top/guides/ ，买之前先看，能少交学费。\r\n\r\n店：ernestai.top，客服 TG @ernestai_support_bot（9:00–22:00）。有问题直接问，我是店主。\r\n\r\nTelegram 找群工具顺手推一下：快搜 https://t.me/kuai?start=a_3G3C2E4",
+      "url": "https://www.v2ex.com/t/1265074",
+      "author": "lcc142625",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-16T02:22:10",
+      "fetched_at": "2026-12-19T03:56:41.367913+00:00",
+      "relevance_score": 41,
+      "deal_types": [
+        "拼车/合租",
+        "薅羊毛/技巧"
+      ],
+      "deal_types_en": [
+        "Group Buy",
+        "Workaround"
+      ],
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "companies": [
+        "Anthropic",
+        "OpenAI",
+        "Google"
+      ],
+      "tags": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "拼车/合租",
+        "薅羊毛/技巧"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1264798",
       "source": "v2ex",
       "subreddit": 17,
@@ -4778,7 +4812,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-15T03:53:49",
-      "fetched_at": "2026-12-18T23:21:35.495865+00:00",
+      "fetched_at": "2026-12-19T03:56:41.367927+00:00",
       "relevance_score": 41,
       "deal_types": [
         "免费/试用",
@@ -4789,19 +4823,19 @@
         "API Deal"
       ],
       "products": [
-        "ChatGPT",
-        "Cursor",
-        "Claude"
-      ],
-      "companies": [
-        "Cursor",
-        "Anthropic",
-        "OpenAI"
-      ],
-      "tags": [
-        "ChatGPT",
         "Cursor",
         "Claude",
+        "ChatGPT"
+      ],
+      "companies": [
+        "Anthropic",
+        "OpenAI",
+        "Cursor"
+      ],
+      "tags": [
+        "Cursor",
+        "Claude",
+        "ChatGPT",
         "免费/试用",
         "API优惠"
       ],
@@ -4972,7 +5006,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-17T10:24:20",
-      "fetched_at": "2026-12-18T23:21:37.792591+00:00",
+      "fetched_at": "2026-12-19T03:56:44.157860+00:00",
       "relevance_score": 40,
       "deal_types": [
         "优惠码",
@@ -4987,19 +5021,19 @@
         "Workaround"
       ],
       "products": [
-        "Gemini",
+        "Claude",
         "ChatGPT",
-        "Claude"
+        "Gemini"
       ],
       "companies": [
-        "Google",
         "Anthropic",
-        "OpenAI"
+        "OpenAI",
+        "Google"
       ],
       "tags": [
-        "Gemini",
-        "ChatGPT",
         "Claude",
+        "ChatGPT",
+        "Gemini",
         "优惠码",
         "免费/试用",
         "降价/折扣",
@@ -6357,6 +6391,46 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1265847",
+      "source": "v2ex",
+      "subreddit": 1140,
+      "title": "[12 月 19 日] 车找人 Google Gemini Ultra 20x（出反重力，Web)",
+      "body": "### 订阅\r\n\r\n美区账号，美元正价订阅（$199.99/月），非 Bug 价、非跨区低价订阅，可提供支付证明。\r\n\r\n### 车位及价格\r\n\r\n反重力（每人 10x）：600 元/月，剩 2 位。\r\n\r\nWeb：100 元/月，剩 2 位。\r\n\r\n暂留一个家庭组空位。\r\n\r\n### 权益分配\r\n\r\nAntigravity：两人共享，原则上每人使用 10x 的 额度。\r\n\r\nGemini Web/App、AI Studio、NotebookLM、YouTube Premium、Drive 等符合家庭共享条件的权益均可使用。\r\n\r\nFlow：暂不共享\r\n\r\nColab：暂不共享。\r\n\r\n### 用量及规则\r\n\r\n仅使用官方客户端及官方 CLI，禁止反代、破限、脚本刷量等违反 Google 服务条款的行为。\r\n\r\nWeb 车友不能使用 Antigravity，君子协议，不能精细管控，如发现使用清退不退款。\r\n\r\n上车前请确认账号符合地区及家庭组共享资格，确定账号能使用反重力，注意家庭组 12 个月切换限制。\r\n\r\n### 续费及售后\r\n\r\n按月结算，尽量长期续费。不续提前 5 天告知\r\n",
+      "url": "https://www.v2ex.com/t/1265847",
+      "author": "Yehovah",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-18T23:04:51",
+      "fetched_at": "2026-12-19T03:56:50.167751+00:00",
+      "relevance_score": 38,
+      "deal_types": [
+        "拼车/合租",
+        "降价/折扣",
+        "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Group Buy",
+        "Price Drop",
+        "Workaround",
+        "API Deal"
+      ],
+      "products": [
+        "Gemini"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "tags": [
+        "Gemini",
+        "拼车/合租",
+        "降价/折扣",
+        "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1264112",
       "source": "v2ex",
       "subreddit": 864,
@@ -7387,7 +7461,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-17T02:27:57",
-      "fetched_at": "2026-12-18T23:21:37.792607+00:00",
+      "fetched_at": "2026-12-19T03:56:44.157875+00:00",
       "relevance_score": 37,
       "deal_types": [
         "拼车/合租",
@@ -7398,16 +7472,16 @@
         "API Deal"
       ],
       "products": [
-        "Gemini",
-        "Claude"
+        "Claude",
+        "Gemini"
       ],
       "companies": [
-        "Google",
-        "Anthropic"
+        "Anthropic",
+        "Google"
       ],
       "tags": [
-        "Gemini",
         "Claude",
+        "Gemini",
         "拼车/合租",
         "API优惠"
       ],
@@ -7424,7 +7498,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-12T06:49:53",
-      "fetched_at": "2026-12-18T23:22:17.013317+00:00",
+      "fetched_at": "2026-12-19T03:57:38.209769+00:00",
       "relevance_score": 37,
       "deal_types": [
         "降价/折扣",
@@ -8524,7 +8598,7 @@
       "score": 0,
       "num_comments": 16,
       "created_at": "2026-12-18T08:58:21+00:00",
-      "fetched_at": "2026-12-18T23:21:32.117339+00:00",
+      "fetched_at": "2026-12-19T03:56:37.980105+00:00",
       "relevance_score": 36,
       "deal_types": [
         "免费/试用",
@@ -8537,16 +8611,16 @@
         "API Deal"
       ],
       "products": [
-        "ChatGPT",
-        "Claude"
+        "Claude",
+        "ChatGPT"
       ],
       "companies": [
         "Anthropic",
         "OpenAI"
       ],
       "tags": [
-        "ChatGPT",
         "Claude",
+        "ChatGPT",
         "免费/试用",
         "薅羊毛/技巧",
         "API优惠"
@@ -8687,7 +8761,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-12-18T23:22:01.698988+00:00",
+      "fetched_at": "2026-12-19T03:57:20.241856+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -11565,71 +11639,6 @@
         "拼车/合租",
         "免费/试用",
         "薅羊毛/技巧",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1265373",
-      "source": "v2ex",
-      "subreddit": 69,
-      "title": "gemini pro 家庭组出 3 个车位 还有 5 个月到期",
-      "body": "10 快一个月 可以月付 仅限网页使用,不可以使用反重力",
-      "url": "https://www.v2ex.com/t/1265373",
-      "author": "lukesy",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-17T02:41:40",
-      "fetched_at": "2026-12-18T23:21:39.889249+00:00",
-      "relevance_score": 33,
-      "deal_types": [
-        "拼车/合租"
-      ],
-      "deal_types_en": [
-        "Group Buy"
-      ],
-      "products": [
-        "Gemini"
-      ],
-      "companies": [
-        "Google"
-      ],
-      "tags": [
-        "Gemini",
-        "拼车/合租"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1265321",
-      "source": "v2ex",
-      "subreddit": 1140,
-      "title": "[车找人] Codex / ChatGPT Pro 20x 四人拼车｜还差 2 位车友｜350 元/人/月",
-      "body": "ChatGPT Pro 20x 四人拼车，目前还差 2 位车友，每人每月 350 元人民币。\r\n\r\n每人每周分配 500 美元等值的 Codex 使用额度，额度跟随上游重置。通过第三方 API Key 接入 Codex，使用住宅 IP，国内可直连，无需代理。这是共享订阅额度，使用会受上游账号状态及规则变动影响。\r\n\r\n支持闲鱼付款。主号被封或降级时可以更换，无法继续使用时按剩余未使用天数退款。\r\n\r\n有兴趣请留言，或加微信 N02337。",
-      "url": "https://www.v2ex.com/t/1265321",
-      "author": "yebnl7",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-16T16:02:57",
-      "fetched_at": "2026-12-18T23:21:57.270312+00:00",
-      "relevance_score": 33,
-      "deal_types": [
-        "拼车/合租",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Group Buy",
-        "API Deal"
-      ],
-      "products": [
-        "ChatGPT"
-      ],
-      "companies": [
-        "OpenAI"
-      ],
-      "tags": [
-        "ChatGPT",
-        "拼车/合租",
         "API优惠"
       ],
       "is_deal": true

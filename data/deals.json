@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T00:13:09.260533+00:00",
+  "last_updated": "2026-12-23T11:13:19.052185+00:00",
   "total_deals": 300,
   "sources": {
     "v2ex": 287,
@@ -322,7 +322,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-09T02:36:58",
-      "fetched_at": "2026-12-23T00:11:02.458300+00:00",
+      "fetched_at": "2026-12-23T11:11:12.729353+00:00",
       "relevance_score": 65,
       "deal_types": [
         "拼车/合租",
@@ -337,22 +337,22 @@
         "Free/Trial"
       ],
       "products": [
-        "Gemini",
         "Claude",
-        "ChatGPT",
-        "Cursor"
+        "Gemini",
+        "Cursor",
+        "ChatGPT"
       ],
       "companies": [
-        "Anthropic",
         "Google",
+        "Anthropic",
         "OpenAI",
         "Cursor"
       ],
       "tags": [
-        "Gemini",
         "Claude",
-        "ChatGPT",
+        "Gemini",
         "Cursor",
+        "ChatGPT",
         "拼车/合租",
         "学生/教育",
         "礼品卡",
@@ -1088,7 +1088,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-12-23T00:11:04.760951+00:00",
+      "fetched_at": "2026-12-23T11:11:14.747774+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -1105,16 +1105,16 @@
         "API Deal"
       ],
       "products": [
-        "Copilot",
-        "Cursor"
+        "Cursor",
+        "Copilot"
       ],
       "companies": [
         "Microsoft",
         "Cursor"
       ],
       "tags": [
-        "Copilot",
         "Cursor",
+        "Copilot",
         "拼车/合租",
         "学生/教育",
         "免费/试用",
@@ -1620,7 +1620,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-19T10:50:46",
-      "fetched_at": "2026-12-23T00:11:14.992036+00:00",
+      "fetched_at": "2026-12-23T11:11:23.200616+00:00",
       "relevance_score": 48,
       "deal_types": [
         "免费/试用",
@@ -1633,22 +1633,22 @@
         "API Deal"
       ],
       "products": [
-        "Gemini",
         "Claude",
-        "ChatGPT",
-        "Cursor"
+        "Gemini",
+        "Cursor",
+        "ChatGPT"
       ],
       "companies": [
-        "Anthropic",
         "Google",
+        "Anthropic",
         "OpenAI",
         "Cursor"
       ],
       "tags": [
-        "Gemini",
         "Claude",
-        "ChatGPT",
+        "Gemini",
         "Cursor",
+        "ChatGPT",
         "免费/试用",
         "降价/折扣",
         "API优惠"
@@ -2323,6 +2323,49 @@
         "拼车/合租",
         "免费/试用",
         "薅羊毛/技巧"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1266936",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "A6API：每天可领 1000 万 token，万家商家比价，留言 ID 再加 1000 万",
+      "body": "开门见山：这是我自己做的站，推广帖，不感兴趣直接划走就行。\r\n\r\n这次主要更新免费额度：注册后每天可以在站内领取 1000 万 token 先试用。在本帖留言你的 A6API 用户编号，我核对后会再加 1000 万。同一账号只加一次，批量处理，不是实时到账。\r\n\r\n网站：https://a6api.ai\r\n\r\nA6API 是什么？\r\n\r\n它不是一家普通的中转站，而是一个 API 市场：上万家商家在上面挂牌卖同样的模型，价格、速度、成功率都摆在广场上，你自己比、自己选。\r\n\r\n买家：\r\n- 同一个模型很多家在卖，谁便宜、谁快，一眼就能看到\r\n- 智能路由：一家渠道不稳定，会自动换下一家，不用自己盯着切\r\n- Claude、GPT、Gemini、DeepSeek 等主流模型都有，生图、视频模型也有\r\n- 兼容 OpenAI 格式，Cherry Studio、Claude Code 等工具填 key 就能用\r\n\r\n卖家：\r\n- 手里有货源、有号，可以直接上架挂牌\r\n- 买家直接下单，收益可提现，不用自己拉客、做站\r\n\r\n下游中转站：\r\n- 自己开中转站的佬友，可以把 A6API 当上游货源\r",
+      "url": "https://www.v2ex.com/t/1266936",
+      "author": "sengchuary",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-23T05:42:51",
+      "fetched_at": "2026-12-23T11:11:04.516398+00:00",
+      "relevance_score": 46,
+      "deal_types": [
+        "免费/试用",
+        "降价/折扣",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Free/Trial",
+        "Price Drop",
+        "API Deal"
+      ],
+      "products": [
+        "Claude",
+        "Gemini",
+        "ChatGPT"
+      ],
+      "companies": [
+        "Google",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "tags": [
+        "Claude",
+        "Gemini",
+        "ChatGPT",
+        "免费/试用",
+        "降价/折扣",
+        "API优惠"
       ],
       "is_deal": true
     },
@@ -4851,86 +4894,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1266713",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "[KeyVia 满血中转站] 最新 Claude Opus5.6、Sonnet5.6、GPT 6.3 Astra 限时赠送活动",
-      "body": "站点：https://keyvia.cc\r\n\r\n在本贴评论留 KeyVia 站内的 ID，即可获赠价值 10 美元的$1 套餐兑换码，可用于全站满血模型，全站模型相对官方价低至 0.08x。\r\n\r\n🎁 另有限时充值优惠：单笔充值满 $20 送 5%，满 $100 送 10%，满 $200 送 15% ……\r\n\r\n容量有限，先到先得，欢迎注册体验。",
-      "url": "https://www.v2ex.com/t/1266713",
-      "author": "keyvia",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-22T09:16:52",
-      "fetched_at": "2026-12-23T00:10:55.328006+00:00",
-      "relevance_score": 41,
-      "deal_types": [
-        "优惠码",
-        "礼品卡",
-        "免费/试用",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Promo Code",
-        "Gift Card",
-        "Free/Trial",
-        "API Deal"
-      ],
-      "products": [
-        "Claude"
-      ],
-      "companies": [
-        "Anthropic"
-      ],
-      "tags": [
-        "Claude",
-        "优惠码",
-        "礼品卡",
-        "免费/试用",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1265074",
-      "source": "v2ex",
-      "subreddit": 1140,
-      "title": "年底首单券还剩半个月，Plus / Gemini / Claude / Ultra 车位都在",
-      "body": "我是店主，来报个年底进度：新客首单活动到 12 月 31 日结束，还剩半个月。满 100 用 FIRST15 减 15，满 300 用 FIRST40 减 40，仅限新客首次，老客户用不了，丑话说前面。\r\n\r\n主力款现价：ChatGPT Plus 直充 138、Gemini Pro 代充 158、Claude Pro 159、Gemini Ultra 5x 车位 309 / 20x 车位 419。付款自动确认、人工快速交付，质保口径写在商品页，掉订阅怎么处理都写死了，不口头画饼。\r\n\r\n代充、成品号、车位有什么区别，我写了篇教程放店里：ernestai.top/guides/ ，买之前先看，能少交学费。\r\n\r\n店：ernestai.top，客服 TG @ernestai_support_bot（9:00–22:00）。有问题直接问，我是店主。\r\n\r\nTelegram 找群工具顺手推一下：快搜 https://t.me/kuai?start=a_3G3C2E4",
-      "url": "https://www.v2ex.com/t/1265074",
-      "author": "lcc142625",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-16T02:22:10",
-      "fetched_at": "2026-12-23T00:11:12.277135+00:00",
-      "relevance_score": 41,
-      "deal_types": [
-        "拼车/合租",
-        "薅羊毛/技巧"
-      ],
-      "deal_types_en": [
-        "Group Buy",
-        "Workaround"
-      ],
-      "products": [
-        "Gemini",
-        "Claude",
-        "ChatGPT"
-      ],
-      "companies": [
-        "Anthropic",
-        "Google",
-        "OpenAI"
-      ],
-      "tags": [
-        "Gemini",
-        "Claude",
-        "ChatGPT",
-        "拼车/合租",
-        "薅羊毛/技巧"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1264798",
       "source": "v2ex",
       "subreddit": 17,
@@ -5125,6 +5088,40 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1266814",
+      "source": "v2ex",
+      "subreddit": 12,
+      "title": "Chatgpt plus / Gemini Pro 买哪个",
+      "body": "$99 的 Google AI Pro 被退款了, 现在选哪个买更好, 价格差不多 \r\n\r\n我一般搭配 DeepSeek 一起用",
+      "url": "https://www.v2ex.com/t/1266814",
+      "author": "zsxzy",
+      "score": 0,
+      "num_comments": 1,
+      "created_at": "2026-12-23T00:36:07",
+      "fetched_at": "2026-12-23T11:10:47.207148+00:00",
+      "relevance_score": 40,
+      "deal_types": [
+        "拼车/合租"
+      ],
+      "deal_types_en": [
+        "Group Buy"
+      ],
+      "products": [
+        "Gemini",
+        "ChatGPT"
+      ],
+      "companies": [
+        "Google",
+        "OpenAI"
+      ],
+      "tags": [
+        "Gemini",
+        "ChatGPT",
+        "拼车/合租"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1266765",
       "source": "v2ex",
       "subreddit": 864,
@@ -5207,6 +5204,46 @@
         "免费/试用",
         "降价/折扣",
         "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1265074",
+      "source": "v2ex",
+      "subreddit": 1140,
+      "title": "年底首单券还剩半个月，Plus / Gemini / Claude / Ultra 车位都在",
+      "body": "我是店主，来报个年底进度：新客首单活动到 12 月 31 日结束，还剩半个月。满 100 用 FIRST15 减 15，满 300 用 FIRST40 减 40，仅限新客首次，老客户用不了，丑话说前面。\r\n\r\n主力款现价：ChatGPT Plus 直充 138、Gemini Pro 代充 158、Claude Pro 159、Gemini Ultra 5x 车位 309 / 20x 车位 419。付款自动确认、人工快速交付，质保口径写在商品页，掉订阅怎么处理都写死了，不口头画饼。\r\n\r\n代充、成品号、车位有什么区别，我写了篇教程放店里：ernestai.top/guides/ ，买之前先看，能少交学费。\r\n\r\n店：ernestai.top，客服 TG @ernestai_support_bot（9:00–22:00）。有问题直接问，我是店主。\r\n\r\nTelegram 找群工具顺手推一下：快搜 https://t.me/kuai?start=a_3G3C2E4",
+      "url": "https://www.v2ex.com/t/1265074",
+      "author": "lcc142625",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-16T02:22:10",
+      "fetched_at": "2026-12-23T11:11:21.048391+00:00",
+      "relevance_score": 40,
+      "deal_types": [
+        "拼车/合租",
+        "薅羊毛/技巧"
+      ],
+      "deal_types_en": [
+        "Group Buy",
+        "Workaround"
+      ],
+      "products": [
+        "Claude",
+        "Gemini",
+        "ChatGPT"
+      ],
+      "companies": [
+        "Google",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "tags": [
+        "Claude",
+        "Gemini",
+        "ChatGPT",
+        "拼车/合租",
+        "薅羊毛/技巧"
       ],
       "is_deal": true
     },
@@ -5880,6 +5917,83 @@
         "Claude",
         "免费/试用",
         "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1267022",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "元启 AI（YQI AI）中转站注册就送 $8 API 额度，进群再送 $10 —— 一个 Base URL 调用 Claude、GPT、Gemini，52 个模型",
+      "body": "元启 AI（YQI AI）（yqiai.ai） 是一个大模型 API 中转站：一个 Base URL 就能调用 Claude、GPT、Grok、Gemini、DeepSeek、GLM、Kimi、通义、MiniMax 等 52 个模型，兼容 OpenAI SDK 和 Anthropic 协议（Claude Code 直接把 base_url 改过来就能用），不用为每家模型单独注册账号。\r\n\r\n新人福利（合计 $18）：\r\n• ① 注册账号 → 送 $8 额度\r\n• ② 在评论区留下注册用户名/UID + 一句话说明用途（比如：个人小工具 / Claude Code 日常 / 批量处理 / 学习测试）→ 人工核对后加到余额\r\n• ③ 加入 QQ 群 1036990067，在群里发一张使用截图或一条反馈 → 再送 $10\r\n怎么领：\r\n1. 注册：https://yqiai.ai （注册即建号，进控制台「API 密钥」页选分组创建 Key）\r\n2. 评论：用户名 + 用途 —— 我们人工核对后加余额，一般 24 小时内到账，别重复评论\r\n3. 加群 1036990067，群里发截图领第二笔\r",
+      "url": "https://www.v2ex.com/t/1267022",
+      "author": "chaled",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-23T08:43:20",
+      "fetched_at": "2026-12-23T11:10:55.712105+00:00",
+      "relevance_score": 39,
+      "deal_types": [
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "API Deal"
+      ],
+      "products": [
+        "Claude",
+        "Gemini",
+        "ChatGPT"
+      ],
+      "companies": [
+        "Google",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "tags": [
+        "Claude",
+        "Gemini",
+        "ChatGPT",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1266713",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "[KeyVia 满血中转站] 最新 Claude Opus5.6、Sonnet5.6、GPT 6.3 Astra 限时赠送活动",
+      "body": "站点：https://keyvia.cc\r\n\r\n在本贴评论留 KeyVia 站内的 ID，即可获赠价值 10 美元的$1 套餐兑换码，可用于全站满血模型，全站模型相对官方价低至 0.08x。\r\n\r\n🎁 另有限时充值优惠：单笔充值满 $20 送 5%，满 $100 送 10%，满 $200 送 15% ……\r\n\r\n容量有限，先到先得，欢迎注册体验。",
+      "url": "https://www.v2ex.com/t/1266713",
+      "author": "keyvia",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-22T09:16:52",
+      "fetched_at": "2026-12-23T11:11:06.666317+00:00",
+      "relevance_score": 39,
+      "deal_types": [
+        "优惠码",
+        "礼品卡",
+        "免费/试用",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Promo Code",
+        "Gift Card",
+        "Free/Trial",
+        "API Deal"
+      ],
+      "products": [
+        "Claude"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "tags": [
+        "Claude",
+        "优惠码",
+        "礼品卡",
+        "免费/试用",
         "API优惠"
       ],
       "is_deal": true
@@ -7670,7 +7784,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-21T14:01:58",
-      "fetched_at": "2026-12-23T00:10:33.986056+00:00",
+      "fetched_at": "2026-12-23T11:10:49.560303+00:00",
       "relevance_score": 37,
       "deal_types": [
         "优惠码",
@@ -8816,7 +8930,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-21T09:01:48",
-      "fetched_at": "2026-12-23T00:11:14.992015+00:00",
+      "fetched_at": "2026-12-23T11:11:23.200599+00:00",
       "relevance_score": 36,
       "deal_types": [
         "拼车/合租",
@@ -8856,7 +8970,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-21T07:21:34",
-      "fetched_at": "2026-12-23T00:10:31.263960+00:00",
+      "fetched_at": "2026-12-23T11:10:47.207175+00:00",
       "relevance_score": 36,
       "deal_types": [
         "拼车/合租",
@@ -8936,7 +9050,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-12T06:49:53",
-      "fetched_at": "2026-12-23T00:11:23.002114+00:00",
+      "fetched_at": "2026-12-23T11:11:29.830674+00:00",
       "relevance_score": 36,
       "deal_types": [
         "降价/折扣",
@@ -9093,7 +9207,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-12-23T00:11:04.760946+00:00",
+      "fetched_at": "2026-12-23T11:11:14.747771+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -10407,6 +10521,46 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1266854",
+      "source": "v2ex",
+      "subreddit": 17,
+      "title": "业余手搓了一套「独立发卡 + 按需直连卡池」的 AI 订阅自助站，分享几个架构踩坑（回帖抽 3 个 Muse 10 亿 Token 号）",
+      "body": "平时写代码重度依赖 Codex 和 ChatGPT Plus，之前帮身边朋友代充过不少次，每次手动开卡、查账、发卡密挺耗时间。最近用业余时间自己搓了一套前端商城、自动核销和独立兑换的自助站，上线跑了一周多，分享一下整体设计和几个踩坑点，欢迎各位 V 友体验拍砖。\r\n\r\n一、架构拆分：交易站与兑换站解耦\r\n\r\n最初想一把梭全写在一个服务里，后面还是拆成了两套独立站点：\r\n\r\n1. 商城交易端：shop.panchan.top，负责商品展示、多级报价、优惠券、游客与会员下单、支付核销与发卡。\r\n2. 独立兑换端：cdk.panchan.top，用户拿到兑换码后自助提交充值，全程无需提供账号密码，走官方正规通道。\r\n\r\n拆开后交易履约和实际充值状态彻底解耦，单笔订单的核销进度可追溯，后续如果要给其他渠道单独供货也不需要耦合商城账号体系。\r\n\r\n二、开发中的几个技术踩坑\r\n\r\n1. 轻量级收款的自动对账：个人收款如果直接按标价匹配，并发下单很容易串单。目前用的是有效订单时间窗配合金额尾数微调（多几分钱做唯一映射），再加上后台异常队列人工兜底，大部分订单付款后 30 秒内可以自动完成发卡。\r\n2",
+      "url": "https://www.v2ex.com/t/1266854",
+      "author": "PanChan",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-23T02:15:20",
+      "fetched_at": "2026-12-23T11:10:47.207125+00:00",
+      "relevance_score": 35,
+      "deal_types": [
+        "优惠码",
+        "礼品卡",
+        "免费/试用",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Promo Code",
+        "Gift Card",
+        "Free/Trial",
+        "API Deal"
+      ],
+      "products": [
+        "ChatGPT"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ChatGPT",
+        "优惠码",
+        "礼品卡",
+        "免费/试用",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1265368",
       "source": "v2ex",
       "subreddit": 1140,
@@ -10417,7 +10571,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-17T02:27:57",
-      "fetched_at": "2026-12-23T00:11:00.114175+00:00",
+      "fetched_at": "2026-12-23T11:11:10.554989+00:00",
       "relevance_score": 35,
       "deal_types": [
         "拼车/合租",
@@ -10428,16 +10582,16 @@
         "API Deal"
       ],
       "products": [
-        "Gemini",
-        "Claude"
+        "Claude",
+        "Gemini"
       ],
       "companies": [
-        "Anthropic",
-        "Google"
+        "Google",
+        "Anthropic"
       ],
       "tags": [
-        "Gemini",
         "Claude",
+        "Gemini",
         "拼车/合租",
         "API优惠"
       ],
@@ -11518,154 +11672,6 @@
       "num_comments": 0,
       "created_at": "2026-05-28T02:13:17",
       "fetched_at": "2026-05-29T03:32:02.968269+00:00",
-      "relevance_score": 35,
-      "deal_types": [
-        "免费/试用",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "API Deal"
-      ],
-      "products": [
-        "Claude"
-      ],
-      "companies": [
-        "Anthropic"
-      ],
-      "tags": [
-        "Claude",
-        "免费/试用",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1215855",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "Claude360｜新用户特惠低价首充活动来了 ｜ 留下 ID，免费提供 10 元测试额度。",
-      "body": "# Claude360 ｜新用户特惠低价首充活动来了 🚀\r\n\r\n福利上线，给还没体验过 Claude360 的朋友安排一波 **低价首充活动**！\r\n\r\n---\r\n\r\n## 🎁 首充福利\r\n\r\n# 充 **9.9 元** 得 **20 元额度**\r\n\r\n低门槛体验，适合先试试稳定性、速度和模型效果。\r\n\r\n---\r\n\r\n## 🤖 支持最新模型\r\n\r\nClaude360 目前支持多种主流 AI 模型调用，包括：\r\n\r\n* **Opus 4.7**\r\n* **GPT-5.5**\r\n* Claude Sonnet / Haiku 系列\r\n* GPT 系列模型\r\n* Kiro 反代分组\r\n\r\n可搭配 Claude Code 、Cursor 、Windsurf 、Cline 等 AI 编程工具使用。\r\n\r\n---\r\n\r\n## 适合这些场景\r\n\r\n* 日常编码\r\n* 代码审查\r\n* 文档生成\r\n* 自动化开发\r\n* AI 编程辅助\r\n\r\n---\r\n\r\n## 官网地址\r\n\r\n👉 **https://claude360.xyz**\r\n\r\n---\r\n\r\n# 🔥 新人专享首充特惠\r\n\r\n想体验 Claud",
-      "url": "https://www.v2ex.com/t/1215855",
-      "author": "Johnhpure",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-05-27T03:17:37",
-      "fetched_at": "2026-06-05T08:07:20.212709+00:00",
-      "relevance_score": 35,
-      "deal_types": [
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "Price Drop",
-        "API Deal"
-      ],
-      "products": [
-        "Cursor",
-        "Claude"
-      ],
-      "companies": [
-        "Cursor",
-        "Anthropic"
-      ],
-      "tags": [
-        "Cursor",
-        "Claude",
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1214094",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "自用 OpenAI API 中转，邀 同行分摊成本 🤡 🤡 🤡",
-      "body": "> 基本情况\r\n* 基于 sub2api 搭建，代码层面可验证, 有问题都是走 PR 等作者合并，无私自改动\r\n* Pro + Plus 账号池，有状态监控页\r\n* 提供 OpenAI 接口，暂不含 Anthropic\r\n* 东京节点，延迟友好\r\n* 适合已有接入经验的程序员，不提供手摸手教学\r\n\r\n> 试用\r\n\r\naHR0cHM6Ly81ODUwMTZkMy51M3UuZGV2\r\n\r\n注册后评论留邮箱（ base64 编码），手动送 $30 额度\r\n\r\n之前做过自动发放，被批量薅了，现在手动，见谅 😭 😭 😭\r\n\r\n有疑问可以翻我之前的相关帖子 👋\r\n\r\n\r\n\r\n![img](  )",
-      "url": "https://www.v2ex.com/t/1214094",
-      "author": "mnoputd20adfadf3",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-05-20T05:30:18",
-      "fetched_at": "2026-05-20T21:54:10.526779+00:00",
-      "relevance_score": 35,
-      "deal_types": [
-        "拼车/合租",
-        "免费/试用",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Group Buy",
-        "Free/Trial",
-        "API Deal"
-      ],
-      "products": [
-        "Claude",
-        "ChatGPT"
-      ],
-      "companies": [
-        "OpenAI",
-        "Anthropic"
-      ],
-      "tags": [
-        "Claude",
-        "ChatGPT",
-        "拼车/合租",
-        "免费/试用",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1213790",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "[免费蹬 Opus 4.7 ] 回帖送 100 美金 Claude Code API 额度，限时 3 天",
-      "body": "感恩回馈 V 友，上次压力测试 GPT 中转 发现了很多问题，多次重构了架构 网站现已支持超 2 千人同时蹬 GPT\r\n\r\n自营 AWS Claude 渠道号池已上线 ，感恩回馈 V 站，开放限时活动，帮我们压力测试下 AWS 号池\r\n\r\n回帖送 100 美金 Cluade Code 额度，限时 3 天用完\r\n\r\n\r\n链接： https://freemodel.dev\r\n\r\n\r\n\r\n评论留下编号约 1 小时候到账",
-      "url": "https://www.v2ex.com/t/1213790",
-      "author": "l534891619",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-05-19T05:54:42",
-      "fetched_at": "2026-05-19T11:18:12.004924+00:00",
-      "relevance_score": 35,
-      "deal_types": [
-        "免费/试用",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "API Deal"
-      ],
-      "products": [
-        "Claude"
-      ],
-      "companies": [
-        "Anthropic"
-      ],
-      "tags": [
-        "Claude",
-        "免费/试用",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1213669",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "Claude API 中转服务，新用户 free 10 美元额度",
-      "body": "aicoding.sh 是一个面向国内开发者的 Claude API\r\n  中转服务，目前服务用户数万，企业客户超过 100 家。\r\n\r\n  解决的核心问题很简单：国内直连 Claude\r\n  API ，不需要代理，网络稳定性有企业级保障。Claude Code\r\n  完整支持，标准接入流程，配置五分钟搞定。\r\n\r\n  价格体系透明，按量计费。余额按官方价 1.9 折、2.9 折、4.9 折三档消耗，后台实时\r\n  查看用量明细，不搞套餐捆绑。支持国内支付，企业客户可对公转账开票。\r\n\r\n  新用户加入社群即送 10 美元体验额度，够跑通完整流程再决定是否长期使用。\r\n\r\n  https://aicoding.sh\r\n  ",
-      "url": "https://www.v2ex.com/t/1213669",
-      "author": "aicodingsh",
-      "score": 0,
-      "num_comments": 1,
-      "created_at": "2026-05-19T00:42:40",
-      "fetched_at": "2026-05-19T07:45:53.863240+00:00",
       "relevance_score": 35,
       "deal_types": [
         "免费/试用",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T04:47:15.967482+00:00",
+  "last_updated": "2026-12-25T15:32:32.129963+00:00",
   "total_deals": 300,
   "sources": {
     "v2ex": 287,
@@ -322,7 +322,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-09T02:36:58",
-      "fetched_at": "2026-12-25T04:44:45.785749+00:00",
+      "fetched_at": "2026-12-25T15:29:46.631110+00:00",
       "relevance_score": 65,
       "deal_types": [
         "拼车/合租",
@@ -337,22 +337,22 @@
         "Free/Trial"
       ],
       "products": [
+        "Claude",
         "Gemini",
-        "ChatGPT",
         "Cursor",
-        "Claude"
+        "ChatGPT"
       ],
       "companies": [
         "Anthropic",
+        "OpenAI",
         "Google",
-        "Cursor",
-        "OpenAI"
+        "Cursor"
       ],
       "tags": [
-        "Gemini",
-        "ChatGPT",
-        "Cursor",
         "Claude",
+        "Gemini",
+        "Cursor",
+        "ChatGPT",
         "拼车/合租",
         "学生/教育",
         "礼品卡",
@@ -482,7 +482,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-24T02:20:23",
-      "fetched_at": "2026-12-25T04:44:21.184095+00:00",
+      "fetched_at": "2026-12-25T15:29:17.147883+00:00",
       "relevance_score": 60,
       "deal_types": [
         "优惠码",
@@ -499,16 +499,16 @@
         "API Deal"
       ],
       "products": [
-        "Gemini",
-        "Claude"
+        "Claude",
+        "Gemini"
       ],
       "companies": [
         "Anthropic",
         "Google"
       ],
       "tags": [
-        "Gemini",
         "Claude",
+        "Gemini",
         "优惠码",
         "礼品卡",
         "免费/试用",
@@ -1134,7 +1134,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-12-25T04:44:48.013618+00:00",
+      "fetched_at": "2026-12-25T15:29:49.210547+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -1151,16 +1151,16 @@
         "API Deal"
       ],
       "products": [
-        "Cursor",
-        "Copilot"
+        "Copilot",
+        "Cursor"
       ],
       "companies": [
-        "Cursor",
-        "Microsoft"
+        "Microsoft",
+        "Cursor"
       ],
       "tags": [
-        "Cursor",
         "Copilot",
+        "Cursor",
         "拼车/合租",
         "学生/教育",
         "免费/试用",
@@ -1666,7 +1666,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-19T10:50:46",
-      "fetched_at": "2026-12-25T04:45:00.853741+00:00",
+      "fetched_at": "2026-12-25T15:29:59.134586+00:00",
       "relevance_score": 48,
       "deal_types": [
         "免费/试用",
@@ -1679,22 +1679,22 @@
         "API Deal"
       ],
       "products": [
+        "Claude",
         "Gemini",
-        "ChatGPT",
         "Cursor",
-        "Claude"
+        "ChatGPT"
       ],
       "companies": [
         "Anthropic",
+        "OpenAI",
         "Google",
-        "Cursor",
-        "OpenAI"
+        "Cursor"
       ],
       "tags": [
-        "Gemini",
-        "ChatGPT",
-        "Cursor",
         "Claude",
+        "Gemini",
+        "Cursor",
+        "ChatGPT",
         "免费/试用",
         "降价/折扣",
         "API优惠"
@@ -6696,7 +6696,7 @@
       "score": 0,
       "num_comments": 1,
       "created_at": "2026-12-23T00:36:07",
-      "fetched_at": "2026-12-25T04:44:18.813927+00:00",
+      "fetched_at": "2026-12-25T15:29:14.394084+00:00",
       "relevance_score": 38,
       "deal_types": [
         "拼车/合租"
@@ -6709,8 +6709,8 @@
         "ChatGPT"
       ],
       "companies": [
-        "Google",
-        "OpenAI"
+        "OpenAI",
+        "Google"
       ],
       "tags": [
         "Gemini",
@@ -7816,40 +7816,6 @@
         "区域套利",
         "礼品卡",
         "降价/折扣"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1267322",
-      "source": "v2ex",
-      "subreddit": 12,
-      "title": "为什么我觉得免费版的 Claude(Sonnet5.6)比 ChatGPT Plus 更聪明和务实？",
-      "body": "我一直长期订阅 ChatGPT Plus，这两天我体验了一下免费版的 Claude，它否定了之前 ChatGPT 给我的一些建议，并指出一些具体的问题，ChatGPT 似乎更容易迎合用户。\r\n\r\n你们有这样的感觉吗？",
-      "url": "https://www.v2ex.com/t/1267322",
-      "author": "geniushui",
-      "score": 0,
-      "num_comments": 1,
-      "created_at": "2026-12-24T08:48:54",
-      "fetched_at": "2026-12-25T04:44:18.813879+00:00",
-      "relevance_score": 37,
-      "deal_types": [
-        "免费/试用"
-      ],
-      "deal_types_en": [
-        "Free/Trial"
-      ],
-      "products": [
-        "ChatGPT",
-        "Claude"
-      ],
-      "companies": [
-        "Anthropic",
-        "OpenAI"
-      ],
-      "tags": [
-        "ChatGPT",
-        "Claude",
-        "免费/试用"
       ],
       "is_deal": true
     },
@@ -9013,7 +8979,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-12T06:49:53",
-      "fetched_at": "2026-12-25T04:45:08.303070+00:00",
+      "fetched_at": "2026-12-25T15:30:09.339268+00:00",
       "relevance_score": 36,
       "deal_types": [
         "降价/折扣",
@@ -9170,7 +9136,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-12-25T04:44:48.013616+00:00",
+      "fetched_at": "2026-12-25T15:29:49.210545+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -10484,6 +10450,40 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1267322",
+      "source": "v2ex",
+      "subreddit": 12,
+      "title": "为什么我觉得免费版的 Claude(Sonnet5.6)比 ChatGPT Plus 更聪明和务实？",
+      "body": "我一直长期订阅 ChatGPT Plus，这两天我体验了一下免费版的 Claude，它否定了之前 ChatGPT 给我的一些建议，并指出一些具体的问题，ChatGPT 似乎更容易迎合用户。\r\n\r\n你们有这样的感觉吗？",
+      "url": "https://www.v2ex.com/t/1267322",
+      "author": "geniushui",
+      "score": 0,
+      "num_comments": 1,
+      "created_at": "2026-12-24T08:48:54",
+      "fetched_at": "2026-12-25T15:29:14.394058+00:00",
+      "relevance_score": 35,
+      "deal_types": [
+        "免费/试用"
+      ],
+      "deal_types_en": [
+        "Free/Trial"
+      ],
+      "products": [
+        "Claude",
+        "ChatGPT"
+      ],
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "tags": [
+        "Claude",
+        "ChatGPT",
+        "免费/试用"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1266443",
       "source": "v2ex",
       "subreddit": 864,
@@ -10494,7 +10494,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-21T14:01:58",
-      "fetched_at": "2026-12-25T04:44:21.184117+00:00",
+      "fetched_at": "2026-12-25T15:29:17.147912+00:00",
       "relevance_score": 35,
       "deal_types": [
         "优惠码",
@@ -11618,43 +11618,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1267289",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "[推广] TokenLite：GPT 0.05x、国模 $0.02/次、Claude 满血不降智，新用户回帖送 ¥10",
-      "body": "各位 V 友好，推广一下我最近肉身出海做的 TokenLite，AI API 中转，¥1 = $1 额度。\r\n\r\n特色\r\n\r\n- GPT-PLUS 0.05x 超低优惠价，日常写代码够用\r\n- Claude 满血号池不降智：kiro 企业 0.42x / 纯血 1.2x / CCMAX 纯血 1.5x（仅 Claude Code）\r\n- 国模聚合 $0.02/次，超低价随便跑\r\n- 生图/生视频工作台：站内画布直接生成，图片 ¥0.05x/张起、视频 ¥0.03x/秒起\r\n\r\n福利\r\n新用户注册后在本帖留注册 ID，赠送 ¥10 余额。充值另有阶梯赠送：满 50 送 2%、满 100 送 3%、满 200 送 5%、满 300 送 7%、满 500 送 10%。\r\n\r\n\r\n站点：https://app.tokenlite.cc\r\n\r\n新用户回帖留下 ID 后台赠送 ¥10",
-      "url": "https://www.v2ex.com/t/1267289",
-      "author": "bluehr",
-      "score": 0,
-      "num_comments": 1,
-      "created_at": "2026-12-24T07:02:29",
-      "fetched_at": "2026-12-25T04:44:38.671553+00:00",
-      "relevance_score": 34,
-      "deal_types": [
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "Price Drop",
-        "API Deal"
-      ],
-      "products": [
-        "Claude"
-      ],
-      "companies": [
-        "Anthropic"
-      ],
-      "tags": [
-        "Claude",
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1266381",
       "source": "v2ex",
       "subreddit": 1140,
@@ -11665,7 +11628,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-21T09:01:48",
-      "fetched_at": "2026-12-25T04:45:00.853726+00:00",
+      "fetched_at": "2026-12-25T15:29:59.134570+00:00",
       "relevance_score": 34,
       "deal_types": [
         "拼车/合租",
@@ -11687,6 +11650,46 @@
       ],
       "tags": [
         "Gemini",
+        "拼车/合租",
+        "降价/折扣",
+        "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1266328",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "[推广] 专注 ChatGPT 官方正规直充的小站 s.ka8.ai（Plus ¥115 / Pro 200 ¥999，USDT 0 手续费）",
+      "body": "上线了一个垂直小站 **卡吧 AI 严选**（ https://s.ka8.ai/ ），主要解决国内开发者和重度用户订阅 ChatGPT 官方会员（Plus / Pro 200 / Pro 500）时渠道溢价高、黑卡容易掉订的问题。\r\n\r\n定位很垂直：不做低价日抛共享号，只做**充自己账号的官方正规直充**，24 小时自助自动交付。\r\n\r\n### 当前主力现货价格\r\n- **ChatGPT Go（埃及区，适合新手试水）**：¥33.90\r\n- **ChatGPT Plus（菲区官充）**：¥115.00（另有 iOS 渠道 ¥139.90）\r\n- **ChatGPT Pro 200（菲区 20x 额度）**：¥999.00\r\n- **ChatGPT Pro 500（智利区 50x 额度）**：¥3,039.00\r\n*(注：Pro 100 智利区 ¥615 目前上游暂时缺货，补齐后恢复)*\r\n\r\n### 费率透明说明（无隐藏加价）\r\n- **USDT（BSC / Polygon / X Layer / Plasma）**：**0% 手续费**，实付等于页面标价，大额 Pro 套餐比较划算",
+      "url": "https://www.v2ex.com/t/1266328",
+      "author": "Sach",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-21T07:21:34",
+      "fetched_at": "2026-12-25T15:29:14.394099+00:00",
+      "relevance_score": 34,
+      "deal_types": [
+        "拼车/合租",
+        "降价/折扣",
+        "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Group Buy",
+        "Price Drop",
+        "Workaround",
+        "API Deal"
+      ],
+      "products": [
+        "ChatGPT"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ChatGPT",
         "拼车/合租",
         "降价/折扣",
         "薅羊毛/技巧",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T04:44:00.755561+00:00",
+  "last_updated": "2026-12-26T14:44:21.524456+00:00",
   "total_deals": 300,
   "sources": {
     "v2ex": 287,
@@ -322,7 +322,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-09T02:36:58",
-      "fetched_at": "2026-12-26T04:41:49.594703+00:00",
+      "fetched_at": "2026-12-26T14:42:04.061164+00:00",
       "relevance_score": 65,
       "deal_types": [
         "拼车/合租",
@@ -337,22 +337,22 @@
         "Free/Trial"
       ],
       "products": [
+        "Claude",
         "ChatGPT",
         "Gemini",
-        "Cursor",
-        "Claude"
+        "Cursor"
       ],
       "companies": [
-        "Anthropic",
         "OpenAI",
         "Cursor",
+        "Anthropic",
         "Google"
       ],
       "tags": [
+        "Claude",
         "ChatGPT",
         "Gemini",
         "Cursor",
-        "Claude",
         "拼车/合租",
         "学生/教育",
         "礼品卡",
@@ -482,7 +482,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-24T02:20:23",
-      "fetched_at": "2026-12-26T04:41:23.817292+00:00",
+      "fetched_at": "2026-12-26T14:41:37.365173+00:00",
       "relevance_score": 60,
       "deal_types": [
         "优惠码",
@@ -1134,7 +1134,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-12-26T04:41:52.067982+00:00",
+      "fetched_at": "2026-12-26T14:42:06.604218+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -1151,16 +1151,16 @@
         "API Deal"
       ],
       "products": [
-        "Copilot",
-        "Cursor"
+        "Cursor",
+        "Copilot"
       ],
       "companies": [
-        "Cursor",
-        "Microsoft"
+        "Microsoft",
+        "Cursor"
       ],
       "tags": [
-        "Copilot",
         "Cursor",
+        "Copilot",
         "拼车/合租",
         "学生/教育",
         "免费/试用",
@@ -1656,52 +1656,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1265949",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "[茉莉 API] 注册免费送两美刀，276 个模型一个 Key，稳定的官方企业级渠道，36 个月稳定运营",
-      "body": "站点：https://moliapi.com\r\n\r\n\r\n充值：最低 1 美元起，按 token 计费，倍率全部公开；充得多折扣更多\r\n\r\n常用模型（同一个 Key，改 base_url 就能用）\r\ngpt-6.3-astra / gpt-6.1-sol\r\nclaude-opus-5-5 / claude-fable-5-2\r\ngemini-3.8-flash\r\ngpt-image-2.5-sunburst / deepseek-v4.1-flash\r\n全站 276 个模型，24 家上游，对话 145 / 图像 48 / 音视频 76\r\n\r\n协议：OpenAI、Anthropic、Gemini 三种都原生支持。Claude Code、Codex、Cursor 直接换 base_url，不用套转换层；模型名前加 new- 能调到客户端下拉里没有的新模型\r\n\r\n\r\n1、注册 moliapi.com\r\n2、本帖回你的 UID（个人设置那一串 id）\r\n3、看到都会送两美刀额度（充完会 @你）\r\n一个账号限领一次，额度有效期一个月\r\n\r\n低价分组高峰会排队，急用的选标准组",
-      "url": "https://www.v2ex.com/t/1265949",
-      "author": "a5308742",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-19T10:50:46",
-      "fetched_at": "2026-12-26T04:42:01.967833+00:00",
-      "relevance_score": 48,
-      "deal_types": [
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "Price Drop",
-        "API Deal"
-      ],
-      "products": [
-        "ChatGPT",
-        "Gemini",
-        "Cursor",
-        "Claude"
-      ],
-      "companies": [
-        "Anthropic",
-        "OpenAI",
-        "Cursor",
-        "Google"
-      ],
-      "tags": [
-        "ChatGPT",
-        "Gemini",
-        "Cursor",
-        "Claude",
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1265004",
       "source": "v2ex",
       "subreddit": 148,
@@ -2089,6 +2043,52 @@
       "tags": [
         "Cursor",
         "免费/试用"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1265949",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "[茉莉 API] 注册免费送两美刀，276 个模型一个 Key，稳定的官方企业级渠道，36 个月稳定运营",
+      "body": "站点：https://moliapi.com\r\n\r\n\r\n充值：最低 1 美元起，按 token 计费，倍率全部公开；充得多折扣更多\r\n\r\n常用模型（同一个 Key，改 base_url 就能用）\r\ngpt-6.3-astra / gpt-6.1-sol\r\nclaude-opus-5-5 / claude-fable-5-2\r\ngemini-3.8-flash\r\ngpt-image-2.5-sunburst / deepseek-v4.1-flash\r\n全站 276 个模型，24 家上游，对话 145 / 图像 48 / 音视频 76\r\n\r\n协议：OpenAI、Anthropic、Gemini 三种都原生支持。Claude Code、Codex、Cursor 直接换 base_url，不用套转换层；模型名前加 new- 能调到客户端下拉里没有的新模型\r\n\r\n\r\n1、注册 moliapi.com\r\n2、本帖回你的 UID（个人设置那一串 id）\r\n3、看到都会送两美刀额度（充完会 @你）\r\n一个账号限领一次，额度有效期一个月\r\n\r\n低价分组高峰会排队，急用的选标准组",
+      "url": "https://www.v2ex.com/t/1265949",
+      "author": "a5308742",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-19T10:50:46",
+      "fetched_at": "2026-12-26T14:42:16.837137+00:00",
+      "relevance_score": 47,
+      "deal_types": [
+        "免费/试用",
+        "降价/折扣",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Free/Trial",
+        "Price Drop",
+        "API Deal"
+      ],
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Cursor"
+      ],
+      "companies": [
+        "OpenAI",
+        "Cursor",
+        "Anthropic",
+        "Google"
+      ],
+      "tags": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Cursor",
+        "免费/试用",
+        "降价/折扣",
+        "API优惠"
       ],
       "is_deal": true
     },
@@ -8905,7 +8905,7 @@
       "score": 0,
       "num_comments": 1,
       "created_at": "2026-12-23T00:36:07",
-      "fetched_at": "2026-12-26T04:41:21.187035+00:00",
+      "fetched_at": "2026-12-26T14:41:33.690601+00:00",
       "relevance_score": 36,
       "deal_types": [
         "拼车/合租"
@@ -8979,7 +8979,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-12T06:49:53",
-      "fetched_at": "2026-12-26T04:42:11.400990+00:00",
+      "fetched_at": "2026-12-26T14:42:24.440626+00:00",
       "relevance_score": 36,
       "deal_types": [
         "降价/折扣",
@@ -9136,7 +9136,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-12-26T04:41:52.067976+00:00",
+      "fetched_at": "2026-12-26T14:42:06.604216+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -10460,7 +10460,7 @@
       "score": 0,
       "num_comments": 1,
       "created_at": "2026-12-24T08:48:54",
-      "fetched_at": "2026-12-26T04:41:21.187000+00:00",
+      "fetched_at": "2026-12-26T14:41:33.690537+00:00",
       "relevance_score": 35,
       "deal_types": [
         "免费/试用"
@@ -10469,16 +10469,16 @@
         "Free/Trial"
       ],
       "products": [
-        "ChatGPT",
-        "Claude"
+        "Claude",
+        "ChatGPT"
       ],
       "companies": [
-        "Anthropic",
-        "OpenAI"
+        "OpenAI",
+        "Anthropic"
       ],
       "tags": [
-        "ChatGPT",
         "Claude",
+        "ChatGPT",
         "免费/试用"
       ],
       "is_deal": true
@@ -10494,7 +10494,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-21T14:01:58",
-      "fetched_at": "2026-12-26T04:41:23.817322+00:00",
+      "fetched_at": "2026-12-26T14:41:37.365202+00:00",
       "relevance_score": 35,
       "deal_types": [
         "优惠码",
@@ -11628,7 +11628,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-21T09:01:48",
-      "fetched_at": "2026-12-26T04:42:01.967812+00:00",
+      "fetched_at": "2026-12-26T14:42:16.837104+00:00",
       "relevance_score": 34,
       "deal_types": [
         "拼车/合租",
@@ -11668,7 +11668,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-21T07:21:34",
-      "fetched_at": "2026-12-26T04:41:21.187054+00:00",
+      "fetched_at": "2026-12-26T14:41:33.690620+00:00",
       "relevance_score": 34,
       "deal_types": [
         "拼车/合租",

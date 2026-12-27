@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T23:28:00.298039+00:00",
+  "last_updated": "2026-12-27T04:29:45.796141+00:00",
   "total_deals": 300,
   "sources": {
     "v2ex": 287,
@@ -322,7 +322,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-09T02:36:58",
-      "fetched_at": "2026-12-26T23:25:49.509385+00:00",
+      "fetched_at": "2026-12-27T04:27:42.436642+00:00",
       "relevance_score": 65,
       "deal_types": [
         "拼车/合租",
@@ -338,20 +338,20 @@
       ],
       "products": [
         "Gemini",
-        "Claude",
         "ChatGPT",
+        "Claude",
         "Cursor"
       ],
       "companies": [
-        "Anthropic",
-        "Google",
         "OpenAI",
-        "Cursor"
+        "Cursor",
+        "Google",
+        "Anthropic"
       ],
       "tags": [
         "Gemini",
-        "Claude",
         "ChatGPT",
+        "Claude",
         "Cursor",
         "拼车/合租",
         "学生/教育",
@@ -472,52 +472,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1267168",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "[自营 API 中转站] V 友们来领鸡蛋了，免费领取体验额度！",
-      "body": "薅了五年羊毛，这回轮到自己发鸡蛋了\r\n\r\n小站运营快一个月了，感谢各位 V 友的支持。这次准备了一些体验兑换码，进群找客服领取即可。\r\n\r\n目前支持 Claude、Codex、Gemini。\r\n- Codex Pro 20x：0.2x\r\n- Claude Pro：0.9x\r\n- Claude Max：2.1x\r\n先体验，觉得好用再充值。\r\n\r\n网站：https://api.kelaode.si\r\n\r\n邀请码：S9XNBXPL8GH3（使用后邀请人可获得充值返利）\r\n\r\n体验交流群：41558898",
-      "url": "https://www.v2ex.com/t/1267168",
-      "author": "kelaode1",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-24T02:20:23",
-      "fetched_at": "2026-12-26T23:25:25.386050+00:00",
-      "relevance_score": 60,
-      "deal_types": [
-        "优惠码",
-        "礼品卡",
-        "免费/试用",
-        "薅羊毛/技巧",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Promo Code",
-        "Gift Card",
-        "Free/Trial",
-        "Workaround",
-        "API Deal"
-      ],
-      "products": [
-        "Gemini",
-        "Claude"
-      ],
-      "companies": [
-        "Anthropic",
-        "Google"
-      ],
-      "tags": [
-        "Gemini",
-        "Claude",
-        "优惠码",
-        "礼品卡",
-        "免费/试用",
-        "薅羊毛/技巧",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1217722",
       "source": "v2ex",
       "subreddit": 16,
@@ -597,6 +551,52 @@
         "礼品卡",
         "降价/折扣",
         "薅羊毛/技巧"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1267168",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "[自营 API 中转站] V 友们来领鸡蛋了，免费领取体验额度！",
+      "body": "薅了五年羊毛，这回轮到自己发鸡蛋了\r\n\r\n小站运营快一个月了，感谢各位 V 友的支持。这次准备了一些体验兑换码，进群找客服领取即可。\r\n\r\n目前支持 Claude、Codex、Gemini。\r\n- Codex Pro 20x：0.2x\r\n- Claude Pro：0.9x\r\n- Claude Max：2.1x\r\n先体验，觉得好用再充值。\r\n\r\n网站：https://api.kelaode.si\r\n\r\n邀请码：S9XNBXPL8GH3（使用后邀请人可获得充值返利）\r\n\r\n体验交流群：41558898",
+      "url": "https://www.v2ex.com/t/1267168",
+      "author": "kelaode1",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-24T02:20:23",
+      "fetched_at": "2026-12-27T04:27:18.785657+00:00",
+      "relevance_score": 58,
+      "deal_types": [
+        "优惠码",
+        "礼品卡",
+        "免费/试用",
+        "薅羊毛/技巧",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Promo Code",
+        "Gift Card",
+        "Free/Trial",
+        "Workaround",
+        "API Deal"
+      ],
+      "products": [
+        "Gemini",
+        "Claude"
+      ],
+      "companies": [
+        "Google",
+        "Anthropic"
+      ],
+      "tags": [
+        "Gemini",
+        "Claude",
+        "优惠码",
+        "礼品卡",
+        "免费/试用",
+        "薅羊毛/技巧",
+        "API优惠"
       ],
       "is_deal": true
     },
@@ -1134,7 +1134,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-12-26T23:25:51.925477+00:00",
+      "fetched_at": "2026-12-27T04:27:44.564987+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -2057,7 +2057,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-19T10:50:46",
-      "fetched_at": "2026-12-26T23:26:05.730705+00:00",
+      "fetched_at": "2026-12-27T04:27:53.869132+00:00",
       "relevance_score": 47,
       "deal_types": [
         "免费/试用",
@@ -2071,20 +2071,20 @@
       ],
       "products": [
         "Gemini",
-        "Claude",
         "ChatGPT",
+        "Claude",
         "Cursor"
       ],
       "companies": [
-        "Anthropic",
-        "Google",
         "OpenAI",
-        "Cursor"
+        "Cursor",
+        "Google",
+        "Anthropic"
       ],
       "tags": [
         "Gemini",
-        "Claude",
         "ChatGPT",
+        "Claude",
         "Cursor",
         "免费/试用",
         "降价/折扣",
@@ -8905,7 +8905,7 @@
       "score": 0,
       "num_comments": 1,
       "created_at": "2026-12-23T00:36:07",
-      "fetched_at": "2026-12-26T23:25:22.994164+00:00",
+      "fetched_at": "2026-12-27T04:27:16.340241+00:00",
       "relevance_score": 36,
       "deal_types": [
         "拼车/合租"
@@ -8918,8 +8918,8 @@
         "ChatGPT"
       ],
       "companies": [
-        "Google",
-        "OpenAI"
+        "OpenAI",
+        "Google"
       ],
       "tags": [
         "Gemini",
@@ -8979,7 +8979,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-12T06:49:53",
-      "fetched_at": "2026-12-26T23:26:13.532573+00:00",
+      "fetched_at": "2026-12-27T04:28:01.298067+00:00",
       "relevance_score": 36,
       "deal_types": [
         "降价/折扣",
@@ -9136,7 +9136,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-12-26T23:25:51.925476+00:00",
+      "fetched_at": "2026-12-27T04:27:44.564985+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -10460,7 +10460,7 @@
       "score": 0,
       "num_comments": 1,
       "created_at": "2026-12-24T08:48:54",
-      "fetched_at": "2026-12-26T23:25:22.994141+00:00",
+      "fetched_at": "2026-12-27T04:27:16.340198+00:00",
       "relevance_score": 35,
       "deal_types": [
         "免费/试用"
@@ -10469,16 +10469,16 @@
         "Free/Trial"
       ],
       "products": [
-        "Claude",
-        "ChatGPT"
+        "ChatGPT",
+        "Claude"
       ],
       "companies": [
-        "Anthropic",
-        "OpenAI"
+        "OpenAI",
+        "Anthropic"
       ],
       "tags": [
-        "Claude",
         "ChatGPT",
+        "Claude",
         "免费/试用"
       ],
       "is_deal": true
@@ -10494,7 +10494,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-21T14:01:58",
-      "fetched_at": "2026-12-26T23:25:25.386069+00:00",
+      "fetched_at": "2026-12-27T04:27:18.785689+00:00",
       "relevance_score": 35,
       "deal_types": [
         "优惠码",
@@ -11628,7 +11628,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-21T09:01:48",
-      "fetched_at": "2026-12-26T23:26:05.730691+00:00",
+      "fetched_at": "2026-12-27T04:27:53.869103+00:00",
       "relevance_score": 34,
       "deal_types": [
         "拼车/合租",
@@ -11668,7 +11668,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-21T07:21:34",
-      "fetched_at": "2026-12-26T23:25:22.994176+00:00",
+      "fetched_at": "2026-12-27T04:27:16.340261+00:00",
       "relevance_score": 34,
       "deal_types": [
         "拼车/合租",

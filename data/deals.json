@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T20:24:54.883392+00:00",
+  "last_updated": "2026-12-28T04:56:02.368934+00:00",
   "total_deals": 300,
   "sources": {
     "v2ex": 287,
@@ -322,7 +322,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-09T02:36:58",
-      "fetched_at": "2026-12-27T20:22:53.297702+00:00",
+      "fetched_at": "2026-12-28T04:53:56.861059+00:00",
       "relevance_score": 65,
       "deal_types": [
         "拼车/合租",
@@ -337,22 +337,22 @@
         "Free/Trial"
       ],
       "products": [
-        "Gemini",
-        "ChatGPT",
         "Cursor",
-        "Claude"
+        "Claude",
+        "ChatGPT",
+        "Gemini"
       ],
       "companies": [
         "Google",
-        "Cursor",
+        "Anthropic",
         "OpenAI",
-        "Anthropic"
+        "Cursor"
       ],
       "tags": [
-        "Gemini",
-        "ChatGPT",
         "Cursor",
         "Claude",
+        "ChatGPT",
+        "Gemini",
         "拼车/合租",
         "学生/教育",
         "礼品卡",
@@ -565,7 +565,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-24T02:20:23",
-      "fetched_at": "2026-12-27T20:22:33.214384+00:00",
+      "fetched_at": "2026-12-28T04:53:35.224696+00:00",
       "relevance_score": 58,
       "deal_types": [
         "优惠码",
@@ -1134,7 +1134,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-12-27T20:22:55.177777+00:00",
+      "fetched_at": "2026-12-28T04:53:58.913459+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -1151,16 +1151,16 @@
         "API Deal"
       ],
       "products": [
-        "Cursor",
-        "Copilot"
+        "Copilot",
+        "Cursor"
       ],
       "companies": [
         "Microsoft",
         "Cursor"
       ],
       "tags": [
-        "Cursor",
         "Copilot",
+        "Cursor",
         "拼车/合租",
         "学生/教育",
         "免费/试用",
@@ -8905,7 +8905,7 @@
       "score": 0,
       "num_comments": 1,
       "created_at": "2026-12-23T00:36:07",
-      "fetched_at": "2026-12-27T20:22:31.177615+00:00",
+      "fetched_at": "2026-12-28T04:53:33.051985+00:00",
       "relevance_score": 36,
       "deal_types": [
         "拼车/合租"
@@ -8914,16 +8914,16 @@
         "Group Buy"
       ],
       "products": [
-        "ChatGPT",
-        "Gemini"
+        "Gemini",
+        "ChatGPT"
       ],
       "companies": [
-        "OpenAI",
-        "Google"
+        "Google",
+        "OpenAI"
       ],
       "tags": [
-        "ChatGPT",
         "Gemini",
+        "ChatGPT",
         "拼车/合租"
       ],
       "is_deal": true
@@ -9136,7 +9136,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-12-27T20:22:55.177773+00:00",
+      "fetched_at": "2026-12-28T04:53:58.913456+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -11584,6 +11584,43 @@
       "is_deal": true
     },
     {
+      "id": "v2ex_1268102",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "做了一年的 AI 中转站，年底降价，0.1 倍起，给 V 友送 5 刀额度",
+      "body": "各位 V 友好，我是 ChaoyeAPI 的站长。\r\n\r\n不知不觉，中转站已经做了一年了。年底给大家降波价，顺便送点额度，感谢新老用户的支持。\r\n\r\n现在 **GPT、Claude、Gemini、Grok 以及国产大模型** 都有接入，GPT-5.6 也已上线。\r\n\r\n平时写代码、跑 Agent、做项目的朋友，可以来试试。\r\n\r\n## 最新倍率\r\n\r\n| 渠道 | 计费倍率 |\r\n| :--- | :---: |\r\n| Plus 特惠 | **0.1** |\r\n| Plus / Pro 混合号池 | **0.15** |\r\n| 纯血 Pro 号池 | **0.25** |\r\n| 国模分组 | **0.3** |\r\n| 企业不降智分组 | **0.3** |\r\n| 官方 KeyGPT | **1.0** |\r\n\r\nClaude、Gemini、Grok 等模型的具体价格可在站内查看。\r\n\r\n## 给 V 友送点福利\r\n\r\n**添加管理员微信进群，直接送 $5 站内额度。**\r\n\r\n不用抽奖，也不用先充值，拿去跑跑代码、测测模型，觉得合适再用。\r\n\r\n- 中转站地址：[https://cha",
+      "url": "https://www.v2ex.com/t/1268102",
+      "author": "chaoye",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-28T02:38:29",
+      "fetched_at": "2026-12-28T04:53:35.224645+00:00",
+      "relevance_score": 34,
+      "deal_types": [
+        "降价/折扣",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Price Drop",
+        "API Deal"
+      ],
+      "products": [
+        "Claude",
+        "Gemini"
+      ],
+      "companies": [
+        "Google",
+        "Anthropic"
+      ],
+      "tags": [
+        "Claude",
+        "Gemini",
+        "降价/折扣",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1266381",
       "source": "v2ex",
       "subreddit": 1140,
@@ -11594,7 +11631,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-21T09:01:48",
-      "fetched_at": "2026-12-27T20:23:02.958047+00:00",
+      "fetched_at": "2026-12-28T04:54:08.101149+00:00",
       "relevance_score": 34,
       "deal_types": [
         "拼车/合租",
@@ -11634,7 +11671,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-21T07:21:34",
-      "fetched_at": "2026-12-27T20:23:02.958055+00:00",
+      "fetched_at": "2026-12-28T04:54:08.101154+00:00",
       "relevance_score": 34,
       "deal_types": [
         "拼车/合租",
@@ -11659,40 +11696,6 @@
         "拼车/合租",
         "降价/折扣",
         "薅羊毛/技巧",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1267993",
-      "source": "v2ex",
-      "subreddit": 1140,
-      "title": "[拼车] 美区 Gemini Ultra 20X 家庭组，缺 2（210/月，agy family 统计用量）",
-      "body": "美区自用 Gemini Ultra（20 倍 pro 额度） 家庭组，目前 缺 2\r\n\r\n* 要求：自备美区 Google 账号（确保能正常入组）\r\n* 规则：跳车不退，翻车按剩余天数比例退，禁止反代\r\n* Antigravity 额度大家平分，使用 agy family 统计用量\r\n* 210/月\r\n\r\n有意直接联系 TG（备注 V2EX）：@cdancein\r\n\r\n联系\r\n张小龙（base64)：T2lvLWlj",
-      "url": "https://www.v2ex.com/t/1267993",
-      "author": "quanwei309",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-27T12:34:27",
-      "fetched_at": "2026-12-27T20:22:35.046034+00:00",
-      "relevance_score": 33,
-      "deal_types": [
-        "拼车/合租",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Group Buy",
-        "API Deal"
-      ],
-      "products": [
-        "Gemini"
-      ],
-      "companies": [
-        "Google"
-      ],
-      "tags": [
-        "Gemini",
-        "拼车/合租",
         "API优惠"
       ],
       "is_deal": true

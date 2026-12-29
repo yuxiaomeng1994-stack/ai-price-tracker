@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-29T12:04:51.452749+00:00",
+  "last_updated": "2026-12-29T19:54:31.308334+00:00",
   "total_deals": 300,
   "sources": {
-    "v2ex": 284,
+    "v2ex": 283,
     "reddit": 5,
     "smzdm": 2,
     "hackernews": 6,
-    "telegram": 3
+    "telegram": 4
   },
   "llm_filtered": false,
   "deals": [
@@ -323,7 +323,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-09T02:36:58",
-      "fetched_at": "2026-12-29T12:01:05.607457+00:00",
+      "fetched_at": "2026-12-29T19:52:26.756643+00:00",
       "relevance_score": 65,
       "deal_types": [
         "拼车/合租",
@@ -338,22 +338,22 @@
         "Free/Trial"
       ],
       "products": [
-        "ChatGPT",
         "Gemini",
+        "Claude",
         "Cursor",
-        "Claude"
+        "ChatGPT"
       ],
       "companies": [
-        "Cursor",
-        "OpenAI",
+        "Google",
         "Anthropic",
-        "Google"
+        "Cursor",
+        "OpenAI"
       ],
       "tags": [
-        "ChatGPT",
         "Gemini",
-        "Cursor",
         "Claude",
+        "Cursor",
+        "ChatGPT",
         "拼车/合租",
         "学生/教育",
         "礼品卡",
@@ -566,7 +566,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-24T02:20:23",
-      "fetched_at": "2026-12-29T12:01:01.415936+00:00",
+      "fetched_at": "2026-12-29T19:52:22.676560+00:00",
       "relevance_score": 58,
       "deal_types": [
         "优惠码",
@@ -587,8 +587,8 @@
         "Gemini"
       ],
       "companies": [
-        "Anthropic",
-        "Google"
+        "Google",
+        "Anthropic"
       ],
       "tags": [
         "Claude",
@@ -1002,46 +1002,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1268316",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "[7 天免费试用] Acestes Cloud 全新 UI：$20/月含 $50 额度 (Opus 5.6 / GPT 6.3 Astra / Gemini Neon) + 2 核 4G 云电脑",
-      "body": "最近把 **Acestes Cloud**（开源项目 Acestes Agent 的云端托管版）的整体界面做了一轮大改版，换成了全新的无边框哑光暗色 UI，同时开放了 **Pro 套餐 7 天免费试用**，发来推广节点给各位 V 友体验拍砖。\r\n\r\n简单说：**Acestes Cloud** 是目前性价比很高的 **Grok Bot 平替 + 一站式 AI 云工作台**。不用自己折腾多家中转站、API Key 或怕封号，浏览器打开即用：\r\n\r\n![Acestes Cloud 全新无边框哑光 UI：对话、实时云电脑、文件与 HTTPS 预览同屏]( )\r\n\r\n### 核心亮点与最新更新\r\n\r\n#### 1. $20/月 = $50 旗舰模型额度 + 2 核 4G 持久化云电脑（支持 7 天免费试用）\r\n\r\n- **Pro 套餐 $20/月**（年付 $200，相当于送 2 个月），支持 **7 天免费试用**，随时可取消。\r\n- 每月自带 **价值 $50 的 AI 额度**，可在 **Claude Opus 5.6、Claude Sonnet 5.6、GPT 6.3 Astra、Gem",
-      "url": "https://www.v2ex.com/t/1268316",
-      "author": "bradperbs",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-28T14:33:58",
-      "fetched_at": "2026-12-29T12:00:44.048067+00:00",
-      "relevance_score": 53,
-      "deal_types": [
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "Price Drop",
-        "API Deal"
-      ],
-      "products": [
-        "Claude",
-        "Gemini"
-      ],
-      "companies": [
-        "Anthropic",
-        "Google"
-      ],
-      "tags": [
-        "Claude",
-        "Gemini",
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1268264",
       "source": "v2ex",
       "subreddit": 17,
@@ -1052,7 +1012,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-28T09:26:01",
-      "fetched_at": "2026-12-29T12:00:41.822854+00:00",
+      "fetched_at": "2026-12-29T19:52:03.435012+00:00",
       "relevance_score": 53,
       "deal_types": [
         "免费/试用",
@@ -1065,22 +1025,22 @@
         "API Deal"
       ],
       "products": [
-        "ChatGPT",
         "Gemini",
+        "Claude",
         "Cursor",
-        "Claude"
+        "ChatGPT"
       ],
       "companies": [
-        "Cursor",
-        "OpenAI",
+        "Google",
         "Anthropic",
-        "Google"
+        "Cursor",
+        "OpenAI"
       ],
       "tags": [
-        "ChatGPT",
         "Gemini",
-        "Cursor",
         "Claude",
+        "Cursor",
+        "ChatGPT",
         "免费/试用",
         "降价/折扣",
         "API优惠"
@@ -1221,7 +1181,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-20T06:55:08",
-      "fetched_at": "2026-12-29T12:01:07.742355+00:00",
+      "fetched_at": "2026-12-29T19:52:28.696317+00:00",
       "relevance_score": 52,
       "deal_types": [
         "拼车/合租",
@@ -1373,6 +1333,46 @@
         "Gemini",
         "学生/教育",
         "免费/试用"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1268316",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "[7 天免费试用] Acestes Cloud 全新 UI：$20/月含 $50 额度 (Opus 5.6 / GPT 6.3 Astra / Gemini Neon) + 2 核 4G 云电脑",
+      "body": "最近把 **Acestes Cloud**（开源项目 Acestes Agent 的云端托管版）的整体界面做了一轮大改版，换成了全新的无边框哑光暗色 UI，同时开放了 **Pro 套餐 7 天免费试用**，发来推广节点给各位 V 友体验拍砖。\r\n\r\n简单说：**Acestes Cloud** 是目前性价比很高的 **Grok Bot 平替 + 一站式 AI 云工作台**。不用自己折腾多家中转站、API Key 或怕封号，浏览器打开即用：\r\n\r\n![Acestes Cloud 全新无边框哑光 UI：对话、实时云电脑、文件与 HTTPS 预览同屏]( )\r\n\r\n### 核心亮点与最新更新\r\n\r\n#### 1. $20/月 = $50 旗舰模型额度 + 2 核 4G 持久化云电脑（支持 7 天免费试用）\r\n\r\n- **Pro 套餐 $20/月**（年付 $200，相当于送 2 个月），支持 **7 天免费试用**，随时可取消。\r\n- 每月自带 **价值 $50 的 AI 额度**，可在 **Claude Opus 5.6、Claude Sonnet 5.6、GPT 6.3 Astra、Gem",
+      "url": "https://www.v2ex.com/t/1268316",
+      "author": "bradperbs",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-28T14:33:58",
+      "fetched_at": "2026-12-29T19:52:05.609906+00:00",
+      "relevance_score": 51,
+      "deal_types": [
+        "免费/试用",
+        "降价/折扣",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Free/Trial",
+        "Price Drop",
+        "API Deal"
+      ],
+      "products": [
+        "Claude",
+        "Gemini"
+      ],
+      "companies": [
+        "Google",
+        "Anthropic"
+      ],
+      "tags": [
+        "Claude",
+        "Gemini",
+        "免费/试用",
+        "降价/折扣",
+        "API优惠"
       ],
       "is_deal": true
     },
@@ -1710,7 +1710,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-29T03:00:05",
-      "fetched_at": "2026-12-29T12:01:09.860462+00:00",
+      "fetched_at": "2026-12-29T19:52:30.857956+00:00",
       "relevance_score": 49,
       "deal_types": [
         "区域套利",
@@ -3590,6 +3590,49 @@
       "tags": [
         "ChatGPT",
         "Gemini",
+        "优惠码",
+        "礼品卡",
+        "免费/试用",
+        "API优惠"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "tg_4623b78c",
+      "source": "telegram",
+      "subreddit": "@yangmao_daily",
+      "title": "[P1·AI模型/API·绑卡待验证·截止未知] RelayRouter 限时免费用多款模型 条件：原文称限时免费 GPT-6 Luna、GPT-4o、deep",
+      "body": "[P1·AI模型/API·绑卡待验证·截止未知] RelayRouter 限时免费用多款模型 条件：原文称限时免费 GPT-6 Luna、GPT-4o、deepseek-v4.1-flash、gemini-3.5-flash-lite，新模型额度兑换码免费领；额度与绑卡待验证 来源：LINUX DO https://linux.do/t/topic/3442295",
+      "url": "https://t.me/yangmao_daily/19",
+      "author": "yangmao_daily",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-28T08:03:28+00:00",
+      "fetched_at": "2026-12-29T19:53:36.413057+00:00",
+      "relevance_score": 44,
+      "deal_types": [
+        "优惠码",
+        "礼品卡",
+        "免费/试用",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Promo Code",
+        "Gift Card",
+        "Free/Trial",
+        "API Deal"
+      ],
+      "products": [
+        "Gemini",
+        "ChatGPT"
+      ],
+      "companies": [
+        "Google",
+        "OpenAI"
+      ],
+      "tags": [
+        "Gemini",
+        "ChatGPT",
         "优惠码",
         "礼品卡",
         "免费/试用",
@@ -8049,7 +8092,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-28T09:12:05",
-      "fetched_at": "2026-12-29T12:00:59.474146+00:00",
+      "fetched_at": "2026-12-29T19:52:20.681667+00:00",
       "relevance_score": 37,
       "deal_types": [
         "优惠码",
@@ -9272,7 +9315,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-12T06:49:53",
-      "fetched_at": "2026-12-29T12:01:22.472137+00:00",
+      "fetched_at": "2026-12-29T19:52:43.527872+00:00",
       "relevance_score": 36,
       "deal_types": [
         "降价/折扣",
@@ -9429,7 +9472,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-11-21T05:46:23",
-      "fetched_at": "2026-12-29T12:01:07.742352+00:00",
+      "fetched_at": "2026-12-29T19:52:28.696314+00:00",
       "relevance_score": 36,
       "deal_types": [
         "学生/教育",
@@ -10753,7 +10796,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-28T07:37:27",
-      "fetched_at": "2026-12-29T12:00:59.474148+00:00",
+      "fetched_at": "2026-12-29T19:52:20.681672+00:00",
       "relevance_score": 35,
       "deal_types": [
         "降价/折扣",
@@ -10766,19 +10809,19 @@
         "API Deal"
       ],
       "products": [
-        "ChatGPT",
-        "Gemini",
-        "Claude"
-      ],
-      "companies": [
-        "OpenAI",
-        "Anthropic",
-        "Google"
-      ],
-      "tags": [
-        "ChatGPT",
         "Gemini",
         "Claude",
+        "ChatGPT"
+      ],
+      "companies": [
+        "Google",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "tags": [
+        "Gemini",
+        "Claude",
+        "ChatGPT",
         "降价/折扣",
         "薅羊毛/技巧",
         "API优惠"
@@ -11690,43 +11733,6 @@
         "Claude",
         "优惠码",
         "免费/试用",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1223610",
-      "source": "v2ex",
-      "subreddit": 300,
-      "title": "[亲测有效] Codex 赠送的重置机会，有效期查询方法",
-      "body": "🚀教大家一个方法，查询 Codex 赠送的重置机会什么时候到期！\r\n\r\n方法很简单，将下面的提示词发送给 Codex 即可。\r\n\r\n========🔥提示词==========\r\n\r\n请使用本机 Codex 凭证查一下 rate-limit reset credits：\r\n\r\n读取 ~/.codex/auth.json 里的 tokens.access_token ，请求接口：\r\nhttps://chatgpt.com/backend-api/wham/rate-limit-reset-credits\r\n\r\n要求：\r\n\r\n1. 不要打印 access_token 、refresh_token 、cookie 或完整唯一 ID\r\n2. 只汇总 available_count 、每个 credit 的 status/title/granted_at/expires_at\r\n3. 把 granted_at/expires_at 从 UTC 转成本地时间\r\n4. 如果状态码返回 401 ，说明是凭证失效或没带对 Authorization header\r\n\r\n========🔥提示词=====",
-      "url": "https://www.v2ex.com/t/1223610",
-      "author": "LonelyM",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-06-29T03:31:16",
-      "fetched_at": "2026-06-29T15:45:15.807751+00:00",
-      "relevance_score": 35,
-      "deal_types": [
-        "免费/试用",
-        "薅羊毛/技巧",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "Workaround",
-        "API Deal"
-      ],
-      "products": [
-        "ChatGPT"
-      ],
-      "companies": [
-        "OpenAI"
-      ],
-      "tags": [
-        "ChatGPT",
-        "免费/试用",
-        "薅羊毛/技巧",
         "API优惠"
       ],
       "is_deal": true

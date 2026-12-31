@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T11:59:35.966419+00:00",
+  "last_updated": "2026-12-31T19:39:22.104029+00:00",
   "total_deals": 300,
   "sources": {
     "v2ex": 282,
@@ -323,7 +323,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-09T02:36:58",
-      "fetched_at": "2026-12-31T11:57:27.689967+00:00",
+      "fetched_at": "2026-12-31T19:37:23.291723+00:00",
       "relevance_score": 65,
       "deal_types": [
         "拼车/合租",
@@ -338,22 +338,22 @@
         "Free/Trial"
       ],
       "products": [
-        "Claude",
-        "Gemini",
+        "Cursor",
         "ChatGPT",
-        "Cursor"
+        "Gemini",
+        "Claude"
       ],
       "companies": [
-        "Anthropic",
         "Google",
+        "Anthropic",
         "OpenAI",
         "Cursor"
       ],
       "tags": [
-        "Claude",
-        "Gemini",
-        "ChatGPT",
         "Cursor",
+        "ChatGPT",
+        "Gemini",
+        "Claude",
         "拼车/合租",
         "学生/教育",
         "礼品卡",
@@ -726,7 +726,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-24T02:20:23",
-      "fetched_at": "2026-12-31T11:57:23.827023+00:00",
+      "fetched_at": "2026-12-31T19:37:19.721044+00:00",
       "relevance_score": 57,
       "deal_types": [
         "优惠码",
@@ -743,16 +743,16 @@
         "API Deal"
       ],
       "products": [
-        "Claude",
-        "Gemini"
+        "Gemini",
+        "Claude"
       ],
       "companies": [
-        "Anthropic",
-        "Google"
+        "Google",
+        "Anthropic"
       ],
       "tags": [
-        "Claude",
         "Gemini",
+        "Claude",
         "优惠码",
         "礼品卡",
         "免费/试用",
@@ -1291,46 +1291,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1268316",
-      "source": "v2ex",
-      "subreddit": 864,
-      "title": "[7 天免费试用] Acestes Cloud 全新 UI：$20/月含 $50 额度 (Opus 5.6 / GPT 6.3 Astra / Gemini Neon) + 2 核 4G 云电脑",
-      "body": "最近把 **Acestes Cloud**（开源项目 Acestes Agent 的云端托管版）的整体界面做了一轮大改版，换成了全新的无边框哑光暗色 UI，同时开放了 **Pro 套餐 7 天免费试用**，发来推广节点给各位 V 友体验拍砖。\r\n\r\n简单说：**Acestes Cloud** 是目前性价比很高的 **Grok Bot 平替 + 一站式 AI 云工作台**。不用自己折腾多家中转站、API Key 或怕封号，浏览器打开即用：\r\n\r\n![Acestes Cloud 全新无边框哑光 UI：对话、实时云电脑、文件与 HTTPS 预览同屏]( )\r\n\r\n### 核心亮点与最新更新\r\n\r\n#### 1. $20/月 = $50 旗舰模型额度 + 2 核 4G 持久化云电脑（支持 7 天免费试用）\r\n\r\n- **Pro 套餐 $20/月**（年付 $200，相当于送 2 个月），支持 **7 天免费试用**，随时可取消。\r\n- 每月自带 **价值 $50 的 AI 额度**，可在 **Claude Opus 5.6、Claude Sonnet 5.6、GPT 6.3 Astra、Gem",
-      "url": "https://www.v2ex.com/t/1268316",
-      "author": "bradperbs",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-28T14:33:58",
-      "fetched_at": "2026-12-31T11:57:05.839535+00:00",
-      "relevance_score": 51,
-      "deal_types": [
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Free/Trial",
-        "Price Drop",
-        "API Deal"
-      ],
-      "products": [
-        "Claude",
-        "Gemini"
-      ],
-      "companies": [
-        "Anthropic",
-        "Google"
-      ],
-      "tags": [
-        "Claude",
-        "Gemini",
-        "免费/试用",
-        "降价/折扣",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1268264",
       "source": "v2ex",
       "subreddit": 17,
@@ -1341,7 +1301,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-28T09:26:01",
-      "fetched_at": "2026-12-31T11:57:03.656969+00:00",
+      "fetched_at": "2026-12-31T19:37:01.324272+00:00",
       "relevance_score": 51,
       "deal_types": [
         "免费/试用",
@@ -1354,22 +1314,22 @@
         "API Deal"
       ],
       "products": [
-        "Claude",
-        "Gemini",
+        "Cursor",
         "ChatGPT",
-        "Cursor"
+        "Gemini",
+        "Claude"
       ],
       "companies": [
-        "Anthropic",
         "Google",
+        "Anthropic",
         "OpenAI",
         "Cursor"
       ],
       "tags": [
-        "Claude",
-        "Gemini",
-        "ChatGPT",
         "Cursor",
+        "ChatGPT",
+        "Gemini",
+        "Claude",
         "免费/试用",
         "降价/折扣",
         "API优惠"
@@ -1696,6 +1656,46 @@
         "优惠码",
         "礼品卡",
         "降价/折扣"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1268316",
+      "source": "v2ex",
+      "subreddit": 864,
+      "title": "[7 天免费试用] Acestes Cloud 全新 UI：$20/月含 $50 额度 (Opus 5.6 / GPT 6.3 Astra / Gemini Neon) + 2 核 4G 云电脑",
+      "body": "最近把 **Acestes Cloud**（开源项目 Acestes Agent 的云端托管版）的整体界面做了一轮大改版，换成了全新的无边框哑光暗色 UI，同时开放了 **Pro 套餐 7 天免费试用**，发来推广节点给各位 V 友体验拍砖。\r\n\r\n简单说：**Acestes Cloud** 是目前性价比很高的 **Grok Bot 平替 + 一站式 AI 云工作台**。不用自己折腾多家中转站、API Key 或怕封号，浏览器打开即用：\r\n\r\n![Acestes Cloud 全新无边框哑光 UI：对话、实时云电脑、文件与 HTTPS 预览同屏]( )\r\n\r\n### 核心亮点与最新更新\r\n\r\n#### 1. $20/月 = $50 旗舰模型额度 + 2 核 4G 持久化云电脑（支持 7 天免费试用）\r\n\r\n- **Pro 套餐 $20/月**（年付 $200，相当于送 2 个月），支持 **7 天免费试用**，随时可取消。\r\n- 每月自带 **价值 $50 的 AI 额度**，可在 **Claude Opus 5.6、Claude Sonnet 5.6、GPT 6.3 Astra、Gem",
+      "url": "https://www.v2ex.com/t/1268316",
+      "author": "bradperbs",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-28T14:33:58",
+      "fetched_at": "2026-12-31T19:37:03.354586+00:00",
+      "relevance_score": 49,
+      "deal_types": [
+        "免费/试用",
+        "降价/折扣",
+        "API优惠"
+      ],
+      "deal_types_en": [
+        "Free/Trial",
+        "Price Drop",
+        "API Deal"
+      ],
+      "products": [
+        "Gemini",
+        "Claude"
+      ],
+      "companies": [
+        "Google",
+        "Anthropic"
+      ],
+      "tags": [
+        "Gemini",
+        "Claude",
+        "免费/试用",
+        "降价/折扣",
+        "API优惠"
       ],
       "is_deal": true
     },
@@ -2144,7 +2144,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-31T01:59:06",
-      "fetched_at": "2026-12-31T11:57:05.839503+00:00",
+      "fetched_at": "2026-12-31T19:37:03.354556+00:00",
       "relevance_score": 47,
       "deal_types": [
         "优惠码",
@@ -2161,16 +2161,16 @@
         "API Deal"
       ],
       "products": [
-        "Claude",
-        "Gemini"
+        "Gemini",
+        "Claude"
       ],
       "companies": [
-        "Anthropic",
-        "Google"
+        "Google",
+        "Anthropic"
       ],
       "tags": [
-        "Claude",
         "Gemini",
+        "Claude",
         "优惠码",
         "礼品卡",
         "免费/试用",
@@ -2190,7 +2190,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-29T03:00:05",
-      "fetched_at": "2026-12-31T11:57:32.031986+00:00",
+      "fetched_at": "2026-12-31T19:37:27.401667+00:00",
       "relevance_score": 47,
       "deal_types": [
         "区域套利",
@@ -5529,7 +5529,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-31T02:06:00",
-      "fetched_at": "2026-12-31T11:57:08.063799+00:00",
+      "fetched_at": "2026-12-31T19:37:05.378846+00:00",
       "relevance_score": 40,
       "deal_types": [
         "区域套利",
@@ -6364,9 +6364,9 @@
       "url": "https://www.v2ex.com/t/1269115",
       "author": "maiminakamiquq",
       "score": 0,
-      "num_comments": 8,
+      "num_comments": 11,
       "created_at": "2026-12-31T08:42:47+00:00",
-      "fetched_at": "2026-12-31T11:56:54.805172+00:00",
+      "fetched_at": "2026-12-31T19:36:53.124010+00:00",
       "relevance_score": 39,
       "deal_types": [
         "免费/试用"
@@ -11067,7 +11067,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-30T05:53:19",
-      "fetched_at": "2026-12-31T11:57:21.803554+00:00",
+      "fetched_at": "2026-12-31T19:37:17.849532+00:00",
       "relevance_score": 35,
       "deal_types": [
         "区域套利",

@@ -1,12 +1,12 @@
 {
-  "last_updated": "2027-01-02T04:58:45.498602+00:00",
+  "last_updated": "2027-01-02T15:09:08.675376+00:00",
   "total_deals": 300,
   "sources": {
-    "v2ex": 282,
+    "v2ex": 281,
     "reddit": 5,
     "smzdm": 2,
     "hackernews": 6,
-    "telegram": 5
+    "telegram": 6
   },
   "llm_filtered": false,
   "deals": [
@@ -323,7 +323,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-09T02:36:58",
-      "fetched_at": "2027-01-02T04:56:35.223574+00:00",
+      "fetched_at": "2027-01-02T15:06:31.254736+00:00",
       "relevance_score": 65,
       "deal_types": [
         "拼车/合租",
@@ -338,22 +338,22 @@
         "Free/Trial"
       ],
       "products": [
-        "Cursor",
+        "Gemini",
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Cursor",
+        "Claude"
       ],
       "companies": [
         "Google",
-        "OpenAI",
         "Cursor",
+        "OpenAI",
         "Anthropic"
       ],
       "tags": [
-        "Cursor",
-        "ChatGPT",
-        "Claude",
         "Gemini",
+        "ChatGPT",
+        "Cursor",
+        "Claude",
         "拼车/合租",
         "学生/教育",
         "礼品卡",
@@ -726,7 +726,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-24T02:20:23",
-      "fetched_at": "2027-01-02T04:56:31.318947+00:00",
+      "fetched_at": "2027-01-02T15:06:27.228248+00:00",
       "relevance_score": 57,
       "deal_types": [
         "优惠码",
@@ -1301,7 +1301,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-28T09:26:01",
-      "fetched_at": "2027-01-02T04:56:11.935729+00:00",
+      "fetched_at": "2027-01-02T15:06:06.743347+00:00",
       "relevance_score": 51,
       "deal_types": [
         "免费/试用",
@@ -1314,22 +1314,22 @@
         "API Deal"
       ],
       "products": [
-        "Cursor",
+        "Gemini",
         "ChatGPT",
-        "Claude",
-        "Gemini"
+        "Cursor",
+        "Claude"
       ],
       "companies": [
         "Google",
-        "OpenAI",
         "Cursor",
+        "OpenAI",
         "Anthropic"
       ],
       "tags": [
-        "Cursor",
-        "ChatGPT",
-        "Claude",
         "Gemini",
+        "ChatGPT",
+        "Cursor",
+        "Claude",
         "免费/试用",
         "降价/折扣",
         "API优惠"
@@ -1670,7 +1670,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-28T14:33:58",
-      "fetched_at": "2027-01-02T04:56:14.124209+00:00",
+      "fetched_at": "2027-01-02T15:06:11.347331+00:00",
       "relevance_score": 49,
       "deal_types": [
         "免费/试用",
@@ -3081,6 +3081,46 @@
       "is_deal": true
     },
     {
+      "id": "tg_3fce9fb0",
+      "source": "telegram",
+      "subreddit": "@yangmao_daily",
+      "title": "🎁 MLH活动送1个月X Premium + Cursor Pro + Grok Bot 官方合作页已核实：报名1月8–15日 Global Hack Week",
+      "body": "🎁 MLH活动送1个月X Premium + Cursor Pro + Grok Bot 官方合作页已核实：报名1月8–15日 Global Hack Week: Beginners Week，X Premium福利码通过邮件发放；兑换需绑支付方式，首月$0、到期自动续费，记得提前取消。 🔗 领取： https://www.mlh.com/events/global-hack-week-beginners-week-ad 1️⃣ 打开链接注册/登录MLH账号，报名 Beginners Week 2️⃣ 1月8日活动开始后进活动页Check In，留意MLH福利邮件（也可在活动中找MLH Coach要码） 3️⃣ 用邮件里的promo code兑换，结算确认$0再提交 ⚠️ 官方页写的是X Premium免费1个月（非单独Grok Premium订阅），Cursor Pro/Grok Bot为活动访问权限；福利码以邮件实际发放为准，不保证人人有份。 来源：NodeSeek https://www.nodeseek.com/post-1174718-1 ｜官方合作页 https://mlh",
+      "url": "https://t.me/yangmao_daily/71",
+      "author": "yangmao_daily",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2027-01-02T05:29:53+00:00",
+      "fetched_at": "2027-01-02T15:08:09.845926+00:00",
+      "relevance_score": 45,
+      "deal_types": [
+        "优惠码",
+        "礼品卡",
+        "免费/试用",
+        "薅羊毛/技巧"
+      ],
+      "deal_types_en": [
+        "Promo Code",
+        "Gift Card",
+        "Free/Trial",
+        "Workaround"
+      ],
+      "products": [
+        "Cursor"
+      ],
+      "companies": [
+        "Cursor"
+      ],
+      "tags": [
+        "Cursor",
+        "优惠码",
+        "礼品卡",
+        "免费/试用",
+        "薅羊毛/技巧"
+      ],
+      "is_deal": true
+    },
+    {
       "id": "v2ex_1268952",
       "source": "v2ex",
       "subreddit": 864,
@@ -3091,7 +3131,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-31T01:59:06",
-      "fetched_at": "2027-01-02T04:56:14.124196+00:00",
+      "fetched_at": "2027-01-02T15:06:09.073194+00:00",
       "relevance_score": 45,
       "deal_types": [
         "优惠码",
@@ -3137,7 +3177,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-29T03:00:05",
-      "fetched_at": "2027-01-02T04:56:39.582015+00:00",
+      "fetched_at": "2027-01-02T15:06:35.985160+00:00",
       "relevance_score": 45,
       "deal_types": [
         "区域套利",
@@ -7081,7 +7121,7 @@
       "score": 0,
       "num_comments": 0,
       "created_at": "2026-12-31T02:06:00",
-      "fetched_at": "2027-01-02T04:56:16.233116+00:00",
+      "fetched_at": "2027-01-02T15:06:11.347293+00:00",
       "relevance_score": 38,
       "deal_types": [
         "区域套利",
@@ -8208,23 +8248,25 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1269115",
+      "id": "v2ex_1269388",
       "source": "v2ex",
-      "subreddit": "openai",
-      "title": "ChatGPT Plus 免费 1 个月优惠 支付验证过不了 求帮开",
-      "body": "# ChatGPT Plus 免费 1 个月优惠，支付验证过不了，求帮开\r\n\r\n试了 Master 卡和 Apple Pay 皆无法通过验证，页面显示的是 Plus 的 **free offer**（限免 1 个月，之后 $20/月，可随时取消）。\r\n\r\n![ChatGPT 定价页面](https://i.imgur.com/Oj4qPy2.png)\r\n\r\n或者是否有大佬能帮忙代开一个月？实际到账两个月：**体验一个月 + 订阅一个月**，费用我出，感谢！\r\n方便可以留下联系方式 感谢～",
-      "url": "https://www.v2ex.com/t/1269115",
-      "author": "maiminakamiquq",
+      "subreddit": 12,
+      "title": "独立开发 APP 接入大模型，现在有没有靠谱的免费方案？",
+      "body": "如题，自己最近在开发一个个人 APP，核心场景是**图片内容分析**（需要调用多模态/视觉大模型）。\r\n\r\n产品的长期规划是**让用户自己填 API Key 或者登录账号**使用（BYOK 模式），这样后续我不需要承担用户的 Token 成本。但目前还在前期开发和测试验证阶段，想先找一些**免费**或者**低成本白嫖**的方案把流程跑通。\r\n\r\n想请教一下各位大佬，目前针对图片分析/视觉理解，有哪些靠谱的免费路子？比如：\r\n\r\n1. **云厂商 / 平台的免费视觉 API**：例如国内或海外哪些平台的 API 现在有长期免费的多模态模型，或者比较大方的免费额度？\r\n2. **中转 / 聚合平台**：有没有稳定且带免费视觉模型的聚合 API（兼容 OpenAI 格式最好）？\r\n3. **端侧 / 轻量方案**：如果前期只是做基础识别，有没有适合直接集成在端侧或者低配服务器上跑的轻量方案？\r\n\r\n主要诉求是：**支持图片输入、识别准确度别太离谱、稳定**，而且最好接口规范通用（比如兼容 OpenAI 格式），方便后期无缝切换成让用户自己配置 Key。\r\n\r\n感谢各位大佬分享！",
+      "url": "https://www.v2ex.com/t/1269388",
+      "author": "ghmum",
       "score": 0,
-      "num_comments": 11,
-      "created_at": "2026-12-31T08:42:47+00:00",
-      "fetched_at": "2027-01-02T04:56:03.385170+00:00",
+      "num_comments": 0,
+      "created_at": "2027-01-02T04:22:56",
+      "fetched_at": "2027-01-02T15:06:47.138443+00:00",
       "relevance_score": 37,
       "deal_types": [
-        "免费/试用"
+        "免费/试用",
+        "API优惠"
       ],
       "deal_types_en": [
-        "Free/Trial"
+        "Free/Trial",
+        "API Deal"
       ],
       "products": [
         "ChatGPT"
@@ -8234,7 +8276,8 @@
       ],
       "tags": [
         "ChatGPT",
-        "免费/试用"
+        "免费/试用",
+        "API优惠"
       ],
       "is_deal": true
     },
@@ -9421,6 +9464,37 @@
         "拼车/合租",
         "降价/折扣",
         "薅羊毛/技巧"
+      ],
+      "is_deal": true
+    },
+    {
+      "id": "v2ex_1269115",
+      "source": "v2ex",
+      "subreddit": 1135,
+      "title": "ChatGPT Plus 免费 1 个月优惠 支付验证过不了 求帮开",
+      "body": "# ChatGPT Plus 免费 1 个月优惠，支付验证过不了，求帮开\r\n\r\n试了 Master 卡和 Apple Pay 皆无法通过验证，页面显示的是 Plus 的 **free offer**（限免 1 个月，之后 $20/月，可随时取消）。\r\n\r\n![ChatGPT 定价页面]( )\r\n\r\n或者是否有大佬能帮忙代开一个月？实际到账两个月：**体验一个月 + 订阅一个月**，费用我出，感谢！\r\n方便可以留下联系方式 感谢～",
+      "url": "https://www.v2ex.com/t/1269115",
+      "author": "maiminakamiquq",
+      "score": 0,
+      "num_comments": 0,
+      "created_at": "2026-12-31T08:42:47",
+      "fetched_at": "2027-01-02T15:06:06.743300+00:00",
+      "relevance_score": 36,
+      "deal_types": [
+        "免费/试用"
+      ],
+      "deal_types_en": [
+        "Free/Trial"
+      ],
+      "products": [
+        "ChatGPT"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ChatGPT",
+        "免费/试用"
       ],
       "is_deal": true
     },
@@ -11017,46 +11091,6 @@
       "is_deal": true
     },
     {
-      "id": "v2ex_1268755",
-      "source": "v2ex",
-      "subreddit": 69,
-      "title": "github-学生-老师-azure100-autodesk 全家桶",
-      "body": "github  老师  35 核心权益： copilot pro \r\n\r\ngithub  学生  30 核心权益：学生优惠包和 copilot 学生版。满权益\r\n\r\nazure   100  60 核心权益：AI 和免费服务器，区域随机发都是 asia 偶尔带一个欧洲，指定 asia 单个区域+10，欧美+20，服务器优化技术+10(油管保底 10 万+必须和指定区域一起也就是+20)\r\n\r\nautodesk 全家桶 3K 用户 3 年 88  核心权益：全家桶\r\n\r\nnotion  教育 pro 无限账户 100\r\n\r\n质保首登\r\n不提供技术支持，只保证东西没问题\r\n\r\n绿泡泡：c3l4dHMxMjM=  （Base64 解码）",
-      "url": "https://www.v2ex.com/t/1268755",
-      "author": "dnssme",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2026-12-30T05:53:19",
-      "fetched_at": "2027-01-02T04:56:29.343769+00:00",
-      "relevance_score": 35,
-      "deal_types": [
-        "区域套利",
-        "拼车/合租",
-        "学生/教育",
-        "免费/试用"
-      ],
-      "deal_types_en": [
-        "Regional Pricing",
-        "Group Buy",
-        "Student/Edu",
-        "Free/Trial"
-      ],
-      "products": [
-        "Copilot"
-      ],
-      "companies": [
-        "Microsoft"
-      ],
-      "tags": [
-        "Copilot",
-        "区域套利",
-        "拼车/合租",
-        "学生/教育",
-        "免费/试用"
-      ],
-      "is_deal": true
-    },
-    {
       "id": "v2ex_1266443",
       "source": "v2ex",
       "subreddit": 864,
@@ -11699,40 +11733,6 @@
       "tags": [
         "Gemini",
         "降价/折扣",
-        "API优惠"
-      ],
-      "is_deal": true
-    },
-    {
-      "id": "v2ex_1269293",
-      "source": "v2ex",
-      "subreddit": 1140,
-      "title": "[拼车] 美区 Gemini Ultra 20X 家庭组（缺 3）",
-      "body": "美区自用 Gemini Ultra（20 倍 pro 额度） 家庭组，目前 缺 3\r\n\r\n* 要求：自备美区 Google 账号（确保能正常入组）\r\n* 规则：跳车不退，翻车按剩余天数比例退，禁止反代\r\n* Antigravity 额度大家自觉平分\r\n* 210/月\r\n\r\n有意直接联系 TG（备注 V2EX）：@cdancein\r\n\r\n联系\r\n张小龙（base64)：T2lvLWlj",
-      "url": "https://www.v2ex.com/t/1269293",
-      "author": "quanwei309",
-      "score": 0,
-      "num_comments": 0,
-      "created_at": "2027-01-01T10:36:45",
-      "fetched_at": "2027-01-02T04:56:16.233107+00:00",
-      "relevance_score": 33,
-      "deal_types": [
-        "拼车/合租",
-        "API优惠"
-      ],
-      "deal_types_en": [
-        "Group Buy",
-        "API Deal"
-      ],
-      "products": [
-        "Gemini"
-      ],
-      "companies": [
-        "Google"
-      ],
-      "tags": [
-        "Gemini",
-        "拼车/合租",
         "API优惠"
       ],
       "is_deal": true
